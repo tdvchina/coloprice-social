@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-05-why-so-loud",
+  "order": 5,
+  "date": "2026-12-15",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 5,
+  "topic": "Why data centers are so loud",
+  "video": "reels/how-dc-work-05-why-so-loud.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Why are data centers so loud?\n\nEvery server is packed with small fans spinning thousands of times a minute. Thousands of servers in one hall add up to 80–90 dB, about as loud as a lawnmower.\nNIOSH recommends limiting exposure above 85 dB, so long shifts on the floor call for ear protection.\nOutside, rooftop chillers and cooling fans run day and night. That's why some towns now write noise rules specifically for data centers.\n\nPart 5 of How Data Centers Work. Next: what does \"Tier III\" actually mean?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#noise",
+    "#colocation",
+    "#ai",
+    "#infrastructure"
+  ],
+  "note": "CTA teases #6 (Tier III) — make and queue #6 before this airs"
+}

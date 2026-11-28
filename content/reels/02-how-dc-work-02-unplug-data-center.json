@@ -1,0 +1,20 @@
+{
+  "slug": "how-dc-work-02-unplug-data-center",
+  "order": 2,
+  "date": "2026-12-04",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 2,
+  "topic": "What happens if you unplug a data center",
+  "video": "reels/how-dc-work-02-unplug-data-center.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "What happens if you unplug a data center?\n\n0 s: the grid drops. UPS batteries already sit in the power path, so the servers don't even blink.\nThe batteries hold for minutes, not hours. Diesel generators start and take the load in about 10 seconds.\nChillers need a few minutes to restart. Until then, chilled water stored in tanks keeps the halls cold.\nFuel: the Uptime Institute Tier standard requires at least 12 hours on site. Many sites keep 48–72 hours, and supply contracts keep the trucks coming.\n\nPicking a facility? Ask three questions: how many minutes of battery, how many hours of fuel, and when did you last test a full blackout?\n\nPart 2 of How Data Centers Work. Next: why some servers swim in liquid.\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#colocation",
+    "#ups",
+    "#backuppower",
+    "#ai"
+  ]
+}

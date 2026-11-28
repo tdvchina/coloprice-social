@@ -1,0 +1,20 @@
+{
+  "slug": "how-dc-work-01-ai-rack-100-homes",
+  "order": 1,
+  "date": "2026-12-01",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 1,
+  "topic": "One AI rack = 100 homes",
+  "video": "reels/how-dc-work-01-ai-rack-100-homes.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "One AI rack uses as much power as 100 homes.\n\nAn NVIDIA GB200 NVL72 rack draws about 120 kW. A typical server rack: 5–10 kW.\nAn average US home uses 10,791 kWh a year (EIA), about 1.2 kW around the clock. 120 ÷ 1.2 = 100.\n\nAir can't carry that much heat away, so these racks are liquid-cooled straight to the chip.\n\nWhat it costs to host one: at Frankfurt's average wholesale rate ($250 per kW a month, CBRE 2026), about $30,000 a month for power and space.\n\nPart 1 of How Data Centers Work. Next: what happens if you unplug a data center.\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#ai",
+    "#gpu",
+    "#nvidia",
+    "#colocation"
+  ]
+}

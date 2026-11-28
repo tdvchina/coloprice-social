@@ -1,6 +1,6 @@
 name: Instagram post
 
-# Publishes the next ready carousel. Daily limit from config/limits.json (guarded twice:
+# Publishes a due Reel (content/reels, scripts/publish-reel.mjs) or else the next ready carousel. Daily limit from config/limits.json (guarded twice:
 # the guard step below + content/state.json inside publish.mjs). No Claude here: deterministic node.
 on:
   schedule:
@@ -66,8 +66,18 @@ jobs:
       - run: npm ci
         if: steps.guard.outputs.skip != 'true'
 
-      - name: Publish (or dry run)
+      - name: Publish a due Reel (takes the daily slot)
+        id: reel
         if: steps.guard.outputs.skip != 'true'
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.dry_run }}" = "true" ]; then
+            node scripts/publish-reel.mjs --dry-run
+          else
+            node scripts/publish-reel.mjs --wait
+          fi
+
+      - name: Publish carousel (or dry run)
+        if: steps.guard.outputs.skip != 'true' && steps.reel.outputs.published != 'true'
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.dry_run }}" = "true" ]; then
             node scripts/publish.mjs --dry-run

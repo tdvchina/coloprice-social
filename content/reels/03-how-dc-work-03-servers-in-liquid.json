@@ -1,0 +1,20 @@
+{
+  "slug": "how-dc-work-03-servers-in-liquid",
+  "order": 3,
+  "date": "2026-12-08",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 3,
+  "topic": "Why servers swim in liquid",
+  "video": "reels/how-dc-work-03-servers-in-liquid.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Why are these servers swimming in liquid?\n\nIt's immersion cooling. The fluid isn't water: it's a dielectric liquid that doesn't conduct electricity, so the hardware runs fully submerged.\nLiquid holds over a thousand times more heat than the same volume of air. The heat goes into the fluid, then to a heat exchanger and out through a water loop.\nIn two-phase systems the fluid boils at around 50 °C, condenses on a coil and rains back down.\nNo fans inside the servers, so the hall gets almost silent.\n\nPart 3 of How Data Centers Work. Next: from one chip to a gigawatt campus.\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#immersioncooling",
+    "#liquidcooling",
+    "#ai",
+    "#colocation"
+  ]
+}

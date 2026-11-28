@@ -1,0 +1,20 @@
+{
+  "slug": "how-dc-work-04-chip-to-gigawatt",
+  "order": 4,
+  "date": "2026-12-11",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 4,
+  "topic": "From one chip to a gigawatt",
+  "video": "reels/how-dc-work-04-chip-to-gigawatt.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "From one AI chip to a gigawatt campus.\n\n1 GPU: about 1 kW, like a microwave that never turns off.\n1 server (8 GPUs): about 14 kW.\n1 rack (72 GPUs, NVIDIA GB200 NVL72): about 120 kW.\n1 hall of 100 racks: about 12 MW.\n1 campus at 1 GW: the average draw of roughly 800,000 US homes (EIA: 10,791 kWh per home per year).\n\nPart 4 of How Data Centers Work. Next: why data centers are so loud.\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#ai",
+    "#gpu",
+    "#nvidia",
+    "#gigawatt"
+  ]
+}

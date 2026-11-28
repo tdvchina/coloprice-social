@@ -233,3 +233,11 @@ DCD, Data Center Frontier, Data Center Knowledge, Data Center POST, Data Centre 
 | 402 / «credits» | кончились кредиты или достигнут Spending limit | пополнить Billing |
 | 429 | rate limit | ничего: повтор при следующем запуске, время сброса — в сообщении |
 | 403 «duplicate content» | пост уже есть (повтор после сбоя) | ничего: состояние чинится само |
+
+## Reels (видео)
+
+- Очередь: `content/reels/*.json` (slug, order, date, video, caption, hashtags 3–5), видео в `reels/`.
+- Публикует `scripts/publish-reel.mjs` в том же слоте 20:07 пн–пт (workflow «Instagram post»): если на сегодня есть Reel с `date <= сегодня`, выходит он, а карусель в этот день пропускается — общий лимит `config/limits.json` (1 пост в день).
+- Серии выходят строго по `order`: следующий выпуск не опубликуется раньше предыдущего, даже если его дата наступила.
+- Видео отдаётся через jsDelivr, привязанный к коммиту файла (`video/mp4`): `https://cdn.jsdelivr.net/gh/tdvchina/coloprice-social@<sha>/reels/<file>.mp4`. Держать файлы < 95 МБ.
+- Проверка без публикации: `node scripts/publish-reel.mjs --dry-run` или запуск воркфлоу вручную с dry_run.
