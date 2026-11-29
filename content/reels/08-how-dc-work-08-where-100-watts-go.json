@@ -1,7 +1,7 @@
 {
   "slug": "how-dc-work-08-where-100-watts-go",
   "order": 8,
-  "date": "2026-12-08",
+  "date": "2026-12-06",
   "status": "ready",
   "type": "reel",
   "series": "How data centers work",
@@ -17,5 +17,5 @@
     "#colocation",
     "#ai"
   ],
-  "note": "CTA teases #9 (why build data centers in the cold) — make and queue #9 before this airs"
+  "note": "CTA teases #9 (Why build data centers in the cold?) - make and queue #9 before 7 Dec"
 }
