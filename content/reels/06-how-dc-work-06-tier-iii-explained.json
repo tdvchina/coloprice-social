@@ -1,0 +1,20 @@
+{
+  "slug": "how-dc-work-06-tier-iii-explained",
+  "order": 6,
+  "date": "2026-12-06",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 6,
+  "topic": "What does Tier III mean",
+  "video": "reels/how-dc-work-06-tier-iii-explained.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "What does \"Tier III\" actually mean?\n\nIt's the Uptime Institute's design rating for data center infrastructure, from Tier I to Tier IV.\nTier III means concurrently maintainable: any power or cooling component can be taken out for planned maintenance while the servers keep running. That takes redundant capacity (typically N+1) and more than one distribution path.\nThe availability people usually quote for Tier III is 99.982%, about 1.6 hours of downtime a year. It's a commonly cited design figure, not a guarantee: operations still decide how often a site actually goes down.\nTier IV adds fault tolerance: it is designed to ride through an unplanned failure, not just maintenance. Commonly cited: 99.995%, about 26 minutes a year.\n\nComparing facilities? Ask whether the Tier is certified by Uptime Institute (design, constructed facility or operations) or just \"designed to\".\n\nPart 6 of How Data Centers Work. Next: what happens when you ask ChatGPT something?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#tier3",
+    "#uptime",
+    "#colocation",
+    "#infrastructure"
+  ]
+}

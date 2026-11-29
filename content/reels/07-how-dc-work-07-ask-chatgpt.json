@@ -1,0 +1,20 @@
+{
+  "slug": "how-dc-work-07-ask-chatgpt",
+  "order": 7,
+  "date": "2026-12-07",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 7,
+  "topic": "What happens when you ask ChatGPT something",
+  "video": "reels/how-dc-work-07-ask-chatgpt.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "What happens when you ask ChatGPT something?\n\nYour prompt leaves the phone and travels over the internet, mostly fiber, to a data center.\nA load balancer hands it to one GPU server, where the model writes the answer one token at a time: each token is a prediction of what comes next.\nTokens stream back as they are made. That's why the reply seems to type itself out.\nEnergy: Epoch AI estimates a typical GPT-4o query at about 0.3 Wh, and OpenAI's CEO puts the average ChatGPT query at 0.34 Wh, about what an oven uses in a little over a second. Long inputs and reasoning models use more.\n\nPart 7 of How Data Centers Work. Next: where do 100 watts go inside a data center?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#chatgpt",
+    "#ai",
+    "#gpu",
+    "#llm"
+  ]
+}

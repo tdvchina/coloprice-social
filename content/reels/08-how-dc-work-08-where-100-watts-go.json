@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-08-where-100-watts-go",
+  "order": 8,
+  "date": "2026-12-08",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 8,
+  "topic": "Where do 100 watts go (PUE)",
+  "video": "reels/how-dc-work-08-where-100-watts-go.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Where do 100 watts go inside a data center?\n\nPart reaches the servers: that's the IT load. The rest feeds cooling, power conversion losses and lights.\nThe metric is PUE, power usage effectiveness: total facility power divided by IT power. 1.0 would be perfect.\nIndustry average in the Uptime Institute Global Data Center Survey 2026: 1.52. Out of every 100 watts, about 34 never reach a server.\nGoogle reports a fleet-wide PUE of 1.09 for 2024: about 8 watts of overhead per 100.\n\nPUE goes straight into your colocation bill: the overhead is in the price of every kW.\n\nPart 8 of How Data Centers Work. Next: why build data centers in the cold?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#pue",
+    "#energyefficiency",
+    "#colocation",
+    "#ai"
+  ],
+  "note": "CTA teases #9 (why build data centers in the cold) — make and queue #9 before this airs"
+}
