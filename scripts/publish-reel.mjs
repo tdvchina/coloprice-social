@@ -1,7 +1,7 @@
 // Publishes the next DUE Reel (video) to Instagram (Graph API, REELS flow):
 //   REELS container (video_url) -> wait until FINISHED -> media_publish.
 // Reels take the same daily slot as carousels: they share content/state.json → published
-// and config/limits.json perDay, so on a reel day the carousel publisher finds the limit reached.
+// and the daily budget (lib/limits.mjs), so a reel uses up a slot and the carousel waits for the next one.
 //
 //   node scripts/publish-reel.mjs --dry-run      # full check, prints URL + caption, no API writes
 //   node scripts/publish-reel.mjs                # publish the next due reel (date <= today, lowest order)
@@ -21,6 +21,7 @@ import { existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { ROOT, STATE_FILE, loadEnv, parseArgs, bangkokDate } from './lib/env.mjs';
+import { dailyBudget } from './lib/limits.mjs';
 import { loadState } from './validate-carousel.mjs';
 import { notify as tg } from './lib/telegram.mjs';
 
@@ -45,12 +46,9 @@ async function fail(msg, { alert } = {}) {
 const state = await loadState();
 state.published ||= {};
 const saveState = () => writeFile(STATE_FILE, JSON.stringify(state, null, 2) + '\n');
-const limits = JSON.parse(await readFile(new URL('../config/limits.json', import.meta.url), 'utf8'));
-const inBurst = Boolean(limits.burst?.until && today <= limits.burst.until);
-const maxToday = inBurst ? limits.burst.perDay : limits.perDay;
-const todays = Object.values(state.published).filter((p) => p.bangkokDate === today).length;
-if (todays >= maxToday) {
-  console.log(`✓ daily limit reached (${todays}/${maxToday} on ${today}), no reel today`);
+const budget = dailyBudget(state.published);
+if (budget.blocked) {
+  console.log(`✓ ${budget.blocked}, no reel now`);
   await output(false);
   process.exit(0);
 }

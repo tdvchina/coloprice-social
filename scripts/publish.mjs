@@ -8,7 +8,7 @@
 //   node scripts/publish.mjs --no-notify        # skip Telegram
 //
 // Guards (all hard):
-//   * max posts per Asia/Bangkok day from config/limits.json (default 1; dated launch burst 3/day, >=3h apart) — no override flag
+//   * daily budget from config/limits.json via lib/limits.mjs (perDay cap, opening slot by slot; dated burst) — no override flag
 //   * idempotency: slugs in state.published are never re-posted; before media_publish we also
 //     look at the account's recent media for a post with the same first caption line (crash recovery)
 //   * validate-carousel.mjs must pass; slides must exist in out/<slug>/ and be live at
@@ -22,6 +22,7 @@ import { readFile, readdir, writeFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { QUEUE_DIR, OUT_DIR, STATE_FILE, loadEnv, parseArgs, bangkokDate, slideFile } from './lib/env.mjs';
+import { dailyBudget } from './lib/limits.mjs';
 import { validateCarousel, loadState } from './validate-carousel.mjs';
 import { notify as tg } from './lib/telegram.mjs';
 
@@ -47,15 +48,7 @@ const state = await loadState();
 state.published ||= {};
 state.skipped ||= {};
 const saveState = () => writeFile(STATE_FILE, JSON.stringify(state, null, 2) + '\n');
-const limits = JSON.parse(await readFile(new URL('../config/limits.json', import.meta.url), 'utf8'));
-const inBurst = Boolean(limits.burst?.until && today <= limits.burst.until);
-const maxToday = inBurst ? limits.burst.perDay : limits.perDay;
-const minGapMs = (inBurst ? limits.burst.minHoursBetween : 0) * 3600e3;
-const todays = Object.entries(state.published).filter(([, p]) => p.bangkokDate === today);
-const lastAt = Math.max(0, ...Object.values(state.published).map((p) => Date.parse(p.publishedAt) || 0));
-let blocked = null;
-if (todays.length >= maxToday) blocked = `already posted ${todays.length} today (${today}, Asia/Bangkok) — ${maxToday}/day max`;
-else if (minGapMs && Date.now() - lastAt < minGapMs) blocked = `last post was ${((Date.now() - lastAt) / 3600e3).toFixed(1)}h ago — burst needs ${limits.burst.minHoursBetween}h between posts`;
+const { blocked } = dailyBudget(state.published);
 if (blocked) {
   console.log(`✓ ${blocked}, nothing to do`);
   if (!DRY) process.exit(0);
