@@ -1,0 +1,20 @@
+{
+  "slug": "how-dc-work-23-ppa",
+  "order": 23,
+  "date": "2026-12-21",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 23,
+  "topic": "Why sign a 20-year power contract",
+  "video": "reels/how-dc-work-23-ppa.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Why do data centers sign 20-year power contracts?\n\nIt's a PPA, a power purchase agreement: a long-term contract to buy electricity from a specific generation project at agreed prices, typically for 10–20 years.\nData center operators are among the world's largest corporate PPA buyers. Amazon, Microsoft, Meta and Google have each contracted many gigawatts of wind, solar and, increasingly, nuclear.\nA virtual PPA is a financial contract settled against market prices, with the buyer receiving renewable energy certificates.\nIn the AI era the focus is shifting to firm 24/7 sources such as nuclear restarts and geothermal.\n\nPart 23 of How Data Centers Work. Next: how much water does a data center drink?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#ppa",
+    "#renewableenergy",
+    "#energy",
+    "#ai"
+  ]
+}

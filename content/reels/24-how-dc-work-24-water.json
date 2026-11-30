@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-24-water",
+  "order": 24,
+  "date": "2026-12-22",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 24,
+  "topic": "How much water does a data center drink",
+  "video": "reels/how-dc-work-24-water.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "How much water does a data center drink?\n\nIt's measured as WUE, water usage effectiveness: liters of water per kWh of IT energy (ISO/IEC 30134-9).\nIndustry average: about 1.8 L/kWh. Sites with air-cooled chillers or closed-loop liquid cooling can get below 0.2. Large evaporative-cooled sites in hot climates can exceed 2.5.\nWater is now a key siting and permitting question, especially in water-stressed regions like Arizona, Singapore and parts of Southeast Asia, and more operators publish WUE next to PUE.\n\nPart 24 of How Data Centers Work. Next: what happens in a meet-me room?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#water",
+    "#sustainability",
+    "#cooling",
+    "#wue"
+  ],
+  "note": "CTA teases #25 (What happens in a meet-me room?) - make and queue #25 before 23 Dec"
+}

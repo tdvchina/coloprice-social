@@ -1,0 +1,20 @@
+{
+  "slug": "how-dc-work-22-cost-per-mw",
+  "order": 22,
+  "date": "2026-12-20",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 22,
+  "topic": "What does one megawatt cost to build",
+  "video": "reels/how-dc-work-22-cost-per-mw.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "What does one megawatt of data center cost to build?\n\nIndustry cost surveys from brokers and contractors put new-build hyperscale and colocation capacity at roughly $8–15 million per MW of critical IT load in major Western markets. Liquid-cooled AI halls sit at the higher end.\nThat covers land, the building shell, electrical and mechanical systems and commissioning. Servers and GPUs are extra.\nDuring the AI build-out, large transformers and medium-voltage switchgear have commonly taken a year or more to deliver, and in constrained grids the wait for power can add 2–5 years.\n\nPart 22 of How Data Centers Work. Next: why sign a 20-year power contract?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#construction",
+    "#infrastructure",
+    "#ai",
+    "#energy"
+  ]
+}
