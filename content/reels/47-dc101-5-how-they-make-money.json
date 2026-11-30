@@ -1,0 +1,21 @@
+{
+  "slug": "dc101-5-how-they-make-money",
+  "order": 47,
+  "date": "2027-01-14",
+  "status": "ready",
+  "type": "reel",
+  "series": "Data Center 101",
+  "episode": 5,
+  "topic": "Data Center 101: how data centers make money",
+  "video": "reels/dc101-5-how-they-make-money.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "How does a data center actually make money?\n\nIt rents out power, not floor space, priced per kW per month. Lease 10 MW at $173 per kW (Northern Virginia wholesale, CBRE) and that's about $1.73M a month, roughly $21M a year.\nOn top: cross-connects ($100–300 a month each), remote hands ($100–200 an hour) and a fee on power passed through at utility cost.\nBut building those 10 MW costs about $80–150M at $8–15M per MW, before operating costs.\nSo the real business is long, take-or-pay leases and full halls: predictable revenue that lenders will finance.\n\nData Center 101, part 5 of 5. Next: why do AI clusters need InfiniBand?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#business",
+    "#datacenter101",
+    "#investing",
+    "#colocation"
+  ],
+  "note": "CTA teases How Data Centers Work #43 (InfiniBand) - make and queue it (order 48) before 15 Jan"
+}

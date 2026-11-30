@@ -1,0 +1,20 @@
+{
+  "slug": "dc101-2-how-to-build",
+  "order": 44,
+  "date": "2027-01-11",
+  "status": "ready",
+  "type": "reel",
+  "series": "Data Center 101",
+  "episode": 2,
+  "topic": "Data Center 101: how to build a data center",
+  "video": "reels/dc101-2-how-to-build.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "How do you build a data center?\n\nThe order it happens in:\n1. Land with power. In constrained grids a new connection can take 2–5 years, so sites with power already allocated are the scarce asset.\n2. A substation. Large transformers and switchgear have commonly taken a year or more to deliver during the AI build-out.\n3. The shell: the building itself.\n4. Cooling plant, backup power and water.\n5. The racks, then commissioning.\nIndustry cost surveys put new-build capacity at roughly $8–15 million per MW in major Western markets, before servers and GPUs.\n\nData Center 101, part 2 of 5. Next: what land does a data center need?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#construction",
+    "#datacenter101",
+    "#infrastructure",
+    "#energy"
+  ]
+}

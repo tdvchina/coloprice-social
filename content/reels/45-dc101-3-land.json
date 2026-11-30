@@ -1,0 +1,20 @@
+{
+  "slug": "dc101-3-land",
+  "order": 45,
+  "date": "2027-01-12",
+  "status": "ready",
+  "type": "reel",
+  "series": "Data Center 101",
+  "episode": 3,
+  "topic": "Data Center 101: what land does a data center need",
+  "video": "reels/dc101-3-land.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "What land does a data center actually need?\n\n1. High-voltage lines nearby, with capacity to spare.\n2. Room for its own substation on site.\n3. Fiber routes close by, and water for cooling (or a closed-loop design that needs very little).\nThat's why developers now sell sites in megawatts, not acres: a 2026 deal in Bekasi, Indonesia, was described as 240 MW of powered land across four planned 60 MW buildings.\nThe scarce part isn't the land. It's the grid connection: interconnection queues now run 3–7 years in constrained markets.\n\nData Center 101, part 3 of 5. Next: how to choose colocation, in 5 checks.\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#poweredland",
+    "#realestate",
+    "#datacenter101",
+    "#energy"
+  ]
+}

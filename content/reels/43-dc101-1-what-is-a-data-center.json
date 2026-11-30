@@ -1,0 +1,20 @@
+{
+  "slug": "dc101-1-what-is-a-data-center",
+  "order": 43,
+  "date": "2027-01-10",
+  "status": "ready",
+  "type": "reel",
+  "series": "Data Center 101",
+  "episode": 1,
+  "topic": "Data Center 101: what is a data center",
+  "video": "reels/dc101-1-what-is-a-data-center.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "What is a data center, really?\n\nEvery AI answer comes from a building like this. Inside: rows of racks packed with servers. One AI rack can draw about 120 kW, roughly what 100 US homes use.\nAll that power turns into heat, so the building needs cooling: chillers on the roof and, in AI halls, liquid running straight to the chips.\nPower arrives through the site's own substation; a single hyperscale building typically starts at 20–50 MW. Fiber connects it to the rest of the internet.\nThat's a data center: space, power, cooling and connectivity, sold to the companies that run the servers.\n\nData Center 101, part 1 of 5. Next: how do you build one from scratch?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#ai",
+    "#datacenter101",
+    "#cloud",
+    "#infrastructure"
+  ]
+}

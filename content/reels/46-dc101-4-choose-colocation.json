@@ -1,0 +1,20 @@
+{
+  "slug": "dc101-4-choose-colocation",
+  "order": 46,
+  "date": "2027-01-13",
+  "status": "ready",
+  "type": "reel",
+  "series": "Data Center 101",
+  "episode": 4,
+  "topic": "Data Center 101: how to choose colocation",
+  "video": "reels/dc101-4-choose-colocation.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Your servers are ready. Is your colocation ready for them?\n\n5 checks before you sign:\n1. kW per rack. AI racks need 40–100+ kW; legacy halls were built for 10–15.\n2. Uptime. A Tier III design is commonly quoted at 99.982%, about 1.6 hours of downtime a year.\n3. Carriers. Each cross-connect commonly costs $100–300 a month in major hubs.\n4. Remote hands. Usually $100–200 an hour, with a response SLA of 15–60 minutes.\n5. Price. Compare per kW, not per rack: a rack price can hide very different power allowances.\nWe collect published prices and request quotes for you: link in bio.\n\nData Center 101, part 4 of 5. Next: how do data centers make money?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#colocation",
+    "#datacenter",
+    "#datacenter101",
+    "#ai",
+    "#gpu"
+  ]
+}
