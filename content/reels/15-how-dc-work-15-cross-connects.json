@@ -1,0 +1,20 @@
+{
+  "slug": "how-dc-work-15-cross-connects",
+  "order": 15,
+  "date": "2026-12-13",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 15,
+  "topic": "Why can one cable cost $300 a month",
+  "video": "reels/how-dc-work-15-cross-connects.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Why can one cable cost $300 a month?\n\nIt's a cross-connect: a physical cable from your rack straight to another network, a carrier or a cloud on-ramp inside the same data center.\nYou pay a one-time setup fee, then commonly $100–300 a month per fiber pair in major carrier hotels. In return you get a direct, private link with no public internet in between.\nEquinix alone reports over 480,000 cross-connects worldwide.\n\nCount them in your colocation quote: with several carriers and clouds they add up fast.\n\nPart 15 of How Data Centers Work. Next: who fixes your server at 3 a.m.?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#crossconnect",
+    "#interconnection",
+    "#colocation",
+    "#networking"
+  ]
+}

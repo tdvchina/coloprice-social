@@ -1,0 +1,20 @@
+{
+  "slug": "how-dc-work-14-latency",
+  "order": 14,
+  "date": "2026-12-12",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 14,
+  "topic": "Why does distance cost milliseconds",
+  "video": "reels/how-dc-work-14-latency.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Why does distance cost milliseconds?\n\nLight in optical fiber travels at about 200,000 km per second, roughly two thirds of its speed in a vacuum. Cables don't run in straight lines, and every router hop adds a little delay.\nRound trips from Bangkok (AWS inter-region data): Singapore 29 ms, Frankfurt 192 ms, Northern Virginia 254 ms.\n\nThat's why data centers are built close to their users, and why latency belongs in every colocation decision next to price.\n\nPart 14 of How Data Centers Work. Next: why can one cable cost $300 a month?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#latency",
+    "#networking",
+    "#colocation",
+    "#internet"
+  ]
+}

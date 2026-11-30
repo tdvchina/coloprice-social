@@ -1,0 +1,20 @@
+{
+  "slug": "how-dc-work-19-hyperscaler",
+  "order": 19,
+  "date": "2026-12-17",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 19,
+  "topic": "What is a hyperscaler",
+  "video": "reels/how-dc-work-19-hyperscaler.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "What is a hyperscaler, anyway?\n\nThe cloud and internet giants that build or lease data centers at enormous scale: AWS, Microsoft, Google, Meta, Alibaba and their peers.\nA hyperscale building typically starts around 20–50 MW of IT load, and new AI-era campuses are announced at 100 MW up to multi-gigawatt scale.\nIn 2025 their commitments absorbed roughly three quarters of North America's 5,200+ MW development pipeline. Their designs target a PUE near 1.1.\n\nWhen hyperscalers sign, the rest of the market feels it in available capacity and price.\n\nPart 19 of How Data Centers Work. Next: what is a neocloud, and why now?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#hyperscale",
+    "#cloud",
+    "#ai",
+    "#colocation"
+  ]
+}

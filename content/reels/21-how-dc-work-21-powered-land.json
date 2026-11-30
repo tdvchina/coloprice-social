@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-21-powered-land",
+  "order": 21,
+  "date": "2026-12-19",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 21,
+  "topic": "Why developers sell megawatts, not acres",
+  "video": "reels/how-dc-work-21-powered-land.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Why do data center developers sell megawatts, not acres?\n\nPowered land is a site with a confirmed grid connection and electrical capacity allocated to it. Little or nothing is built yet: the asset is the megawatts.\nIn constrained grids a new utility connection can take years, so the power allocation, not the parcel, is the scarce part.\nExample: a 2026 deal in Bekasi, Indonesia, was described by its buyer as 240 MW of powered land across four planned 60 MW buildings.\nOne step up is a powered shell: the building and the power, without the tenant fit-out.\n\nPart 21 of How Data Centers Work. Next: what does one megawatt cost to build?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#poweredland",
+    "#realestate",
+    "#energy",
+    "#infrastructure"
+  ],
+  "note": "CTA teases #22 (cost per MW) - queued for 20 Dec"
+}

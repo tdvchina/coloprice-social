@@ -1,0 +1,20 @@
+{
+  "slug": "how-dc-work-20-neocloud",
+  "order": 20,
+  "date": "2026-12-18",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 20,
+  "topic": "What is a neocloud",
+  "video": "reels/how-dc-work-20-neocloud.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "What is a neocloud?\n\nA new kind of cloud provider built almost entirely around GPU compute for AI: CoreWeave, Lambda, Nebius, Crusoe, Together AI and others.\nThey compete on price, commonly undercutting hyperscaler GPU rates by 50–70%, plus faster access to the newest NVIDIA hardware and AI-tuned networking.\nInstead of building many facilities, they lease large blocks of powered data center capacity, which makes them major wholesale colocation tenants.\nThe risks: a few very large AI customers and fast GPU depreciation.\n\nPart 20 of How Data Centers Work. Next: why do developers sell megawatts, not acres?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#gpu",
+    "#ai",
+    "#neocloud",
+    "#cloudcomputing"
+  ]
+}

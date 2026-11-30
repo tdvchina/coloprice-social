@@ -1,0 +1,20 @@
+{
+  "slug": "how-dc-work-17-power-prices",
+  "order": 17,
+  "date": "2026-12-15",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 17,
+  "topic": "Where is power cheapest for servers",
+  "video": "reels/how-dc-work-17-power-prices.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Where is power cheapest for servers?\n\nBusiness electricity in the Coloprice power index (2026):\nUK: 45.4¢ per kWh\nSingapore: 27.0¢\nGermany: 26.9¢\nSweden: 10.0¢\nTexas: 8.5¢\nOne 10 kW rack running a full month (730 hours) is about 7,300 kWh: roughly $3,300 at UK rates and about $730 in Sweden.\n\nPower is the line that grows with every kW you add, so check how your provider passes it through.\n\nPart 17 of How Data Centers Work. Next: why do batteries cost 3× more in the US?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#electricity",
+    "#energy",
+    "#colocation",
+    "#ai"
+  ]
+}

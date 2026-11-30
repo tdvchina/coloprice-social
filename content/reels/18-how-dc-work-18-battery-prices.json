@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-18-battery-prices",
+  "order": 18,
+  "date": "2026-12-16",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 18,
+  "topic": "Why do batteries cost 3x more in the US",
+  "video": "reels/how-dc-work-18-battery-prices.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Why does the same battery storage cost about 3× more in the US?\n\nChina, average tender price for 4-hour storage (CNESA data via EnergyTrend, Aug 2026): about $83 per kWh.\nGlobal turnkey average (BNEF): about $117 per kWh.\nInstalled in the US by an EPC: $230–320 per kWh.\nThe gap comes from duties, shipping, labor and grid connection work.\n\nData centers use battery storage for backup and to shave expensive demand peaks.\n\nPart 18 of How Data Centers Work. Next: what is a hyperscaler, anyway?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#bess",
+    "#energystorage",
+    "#datacenter",
+    "#batteries",
+    "#energy"
+  ],
+  "note": "CTA teases #19 (hyperscaler) - queued for 17 Dec"
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "how-dc-work-13-northern-virginia",
+  "order": 13,
+  "date": "2026-12-11",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 13,
+  "topic": "Why is Northern Virginia full of data centers",
+  "video": "reels/how-dc-work-13-northern-virginia.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Why is Northern Virginia full of data centers?\n\nIt started with the internet itself: MAE-East, one of the first internet exchanges, opened in the area in 1992. Networks moved in next to it, and fiber followed.\nPower helps too: Virginia commercial electricity runs about 11.7¢ per kWh (EIA), against about 27¢ in Singapore.\nVirginia also waives sales tax on qualifying data center equipment.\nToday our catalog lists 95 data centers in the Northern Virginia metro, and wholesale colocation there averages about $173 per kW per month (CBRE, H1 2026).\n\nPart 13 of How Data Centers Work. Next: why does distance cost milliseconds?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#northernvirginia",
+    "#ashburn",
+    "#colocation",
+    "#cloud"
+  ]
+}

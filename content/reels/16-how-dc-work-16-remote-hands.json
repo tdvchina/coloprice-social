@@ -1,0 +1,20 @@
+{
+  "slug": "how-dc-work-16-remote-hands",
+  "order": 16,
+  "date": "2026-12-14",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 16,
+  "topic": "Who fixes your server at 3 a.m.",
+  "video": "reels/how-dc-work-16-remote-hands.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Who fixes your server at 3 a.m.?\n\nThe data center's own technicians. The service is called remote hands: rebooting servers, swapping drives and cables, reading indicator lights, racking equipment, patching cross-connects.\nSmart hands go further: device configuration, troubleshooting, hardware installs.\nIt's usually billed by the hour, commonly $100–200, with monthly included hours in higher service tiers. The contract sets a response time, often 15–60 minutes, 24/7.\n\nBefore you sign, check the hourly rate, the included hours and the response SLA.\n\nPart 16 of How Data Centers Work. Next: where is power cheapest for servers?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#remotehands",
+    "#colocation",
+    "#itops",
+    "#sla"
+  ]
+}
