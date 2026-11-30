@@ -1,0 +1,20 @@
+{
+  "slug": "how-dc-work-10-priciest-city",
+  "order": 10,
+  "date": "2026-12-08",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 10,
+  "topic": "The priciest city to plug in a server",
+  "video": "reels/how-dc-work-10-priciest-city.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "The priciest city to plug in a server: Singapore.\n\nWholesale colocation in Singapore costs about $403 per kW of IT load per month (range $330–475). Northern Virginia, the world's biggest data center market: $173. That's 2.3 times less.\nWhy so high? Little land, tight power, and a pause on new data centers from 2019 to 2022.\nNext in our index: Hong Kong $295, Tokyo $280, Frankfurt $250.\n\nSource: Coloprice Index Q3 2026, built on CBRE Global Data Center Trends 2026 and North America Data Center Trends H1 2026. Full index: link in bio.\n\nPart 10 of How Data Centers Work. Next: how much does it cost to rent one GPU?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#colocation",
+    "#singapore",
+    "#cloud",
+    "#ai"
+  ]
+}

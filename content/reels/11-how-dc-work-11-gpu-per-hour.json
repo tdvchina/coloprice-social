@@ -1,0 +1,20 @@
+{
+  "slug": "how-dc-work-11-gpu-per-hour",
+  "order": 11,
+  "date": "2026-12-09",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 11,
+  "topic": "How much does one GPU cost per hour",
+  "video": "reels/how-dc-work-11-gpu-per-hour.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "How much does it cost to rent one GPU?\n\nMedian on-demand prices in the Compute Census GPU index, November 2026:\nRTX 4090: $0.42 an hour\nH100 80GB: $3.90 an hour\nGB200: $13.25 an hour per GPU\nThe same H100 costs anywhere from $1.30 to $12.29 an hour, depending on the cloud. On a 1-year contract the median drops to about $3.26.\nOne H100 running a full month (730 hours) at the median: about $2,850.\n\nPart 11 of How Data Centers Work. Next: how many locks stand between you and a server?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#gpu",
+    "#nvidia",
+    "#ai",
+    "#cloudcomputing",
+    "#datacenter"
+  ]
+}

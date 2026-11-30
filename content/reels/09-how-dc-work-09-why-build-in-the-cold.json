@@ -1,0 +1,20 @@
+{
+  "slug": "how-dc-work-09-why-build-in-the-cold",
+  "order": 9,
+  "date": "2026-12-07",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 9,
+  "topic": "Why build data centers in the cold",
+  "video": "reels/how-dc-work-09-why-build-in-the-cold.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Why build data centers in the cold?\n\nServers like their intake air at 18–27 °C: the recommended range in ASHRAE's thermal guidelines. In a cold climate, outside air can do that cooling for free most of the year, so chillers run fewer hours and PUE drops.\nGoogle's data center in Hamina, Finland, cools its servers with seawater from the Gulf of Finland.\nMeta's data center in Luleå, northern Sweden, runs on cold outside air and hydropower.\n\nCold alone isn't enough: a site still needs power, fiber and land. But it cuts the cooling bill every single year.\n\nPart 9 of How Data Centers Work. Next: the priciest city to plug in a server.\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#cooling",
+    "#energyefficiency",
+    "#nordics",
+    "#colocation"
+  ]
+}

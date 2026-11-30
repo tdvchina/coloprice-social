@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-12-security-layers",
+  "order": 12,
+  "date": "2026-12-10",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 12,
+  "topic": "How many locks between you and a server",
+  "video": "reels/how-dc-work-12-security-layers.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "How many locks stand between you and a server?\n\nIn a typical colocation data center, five layers:\n1. Perimeter: fence, cameras, a guarded gate.\n2. Lobby: your ID checked against a pre-approved visitor list.\n3. Mantrap: one door must close before the next one opens.\n4. Biometrics, like a palm or fingerprint scan, to enter the data hall.\n5. Your own locked cage and a locked rack.\n\nThe exact layers differ by site. Before you sign, ask for the physical security section of the provider's SOC 2 report or ISO 27001 scope.\n\nPart 12 of How Data Centers Work. Next: why is Northern Virginia full of data centers?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#security",
+    "#colocation",
+    "#physicalsecurity",
+    "#infrastructure"
+  ],
+  "note": "CTA teases #13 (Why is Northern Virginia full of data centers?) - make and queue #13 before 11 Dec"
+}
