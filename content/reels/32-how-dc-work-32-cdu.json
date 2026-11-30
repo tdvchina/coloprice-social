@@ -1,0 +1,20 @@
+{
+  "slug": "how-dc-work-32-cdu",
+  "order": 32,
+  "date": "2026-12-30",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 32,
+  "topic": "What is a CDU",
+  "video": "reels/how-dc-work-32-cdu.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "What is a CDU, and why should you care?\n\nA coolant distribution unit is the module that separates a data center's facility water loop from the technology cooling loop. It controls flow, pressure and temperature of the coolant going to direct-to-chip cold plates or rear-door heat exchangers, and uses heat exchangers so facility water never mixes with server coolant.\nIn-row and in-rack CDUs typically handle 70 kW to about 2.5 MW of heat; facility-scale units reach 8–14 MW for dense AI clusters.\nWhen you evaluate AI-ready colocation, check CDU capacity and redundancy next to PUE and kW per rack.\n\nPart 32 of How Data Centers Work. Next: why build your own power plant?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#liquidcooling",
+    "#cdu",
+    "#ai",
+    "#colocation"
+  ]
+}

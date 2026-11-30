@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-37-demand-response",
+  "order": 37,
+  "date": "2027-01-04",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 37,
+  "topic": "Why would a data center switch itself off",
+  "video": "reels/how-dc-work-37-demand-response.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Why would a data center switch part of itself off?\n\nIt's demand response: reducing or shifting electricity use when the grid operator asks, like a \"ghost battery\" for the grid.\nEmerald AI demonstrated 25% load curtailment without interrupting GPU workloads. A 2025 Duke University study found that curtailing just 0.25–1% of annual consumption during critical hours could let the grid absorb up to 100 GW of new load.\nTexas's SB6 now requires large loads over 75 MW to curtail on instruction during grid emergencies.\nUtilities increasingly offer faster interconnection in exchange for flexibility, so demand response has become a way to jump grid queues.\n\nPart 37 of How Data Centers Work. Next: what does a colocation contract hide?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#demandresponse",
+    "#grid",
+    "#energy",
+    "#ai"
+  ],
+  "note": "CTA teases #38 (contract) - queued for 5 Jan"
+}

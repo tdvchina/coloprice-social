@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-34-nuclear-smr",
+  "order": 34,
+  "date": "2027-01-01",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 34,
+  "topic": "Will nuclear reactors power AI",
+  "video": "reels/how-dc-work-34-nuclear-smr.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Will nuclear reactors power AI?\n\nSmall modular reactors (SMRs) are under 300 MW per unit, built in factories and assembled on site. By May 2026, the four largest US hyperscalers had committed over 9.8 GW of nuclear capacity to AI data center supply deals, led by Meta's up to 6.6 GW targeting 2032–2035.\nGoogle-backed Kairos Power signed the first PPA between a US utility and an advanced Gen IV SMR: 50 MW with TVA.\nMost SMR capacity won't be online before 2030, so near-term deals lean on existing reactors, like Microsoft's 20-year PPA for all 835 MW of Three Mile Island Unit 1.\n\nPart 34 of How Data Centers Work. Next: what is stranded power, and who buys it?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#nuclear",
+    "#smr",
+    "#datacenter",
+    "#ai",
+    "#energy"
+  ],
+  "note": "CTA teases #35 (stranded power) - queued for 2 Jan"
+}

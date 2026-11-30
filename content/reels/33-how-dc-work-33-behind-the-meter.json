@@ -1,0 +1,20 @@
+{
+  "slug": "how-dc-work-33-behind-the-meter",
+  "order": 33,
+  "date": "2026-12-31",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 33,
+  "topic": "Why build your own power plant",
+  "video": "reels/how-dc-work-33-behind-the-meter.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Why do data centers build their own power plants?\n\nIt's called behind-the-meter (BTM) power: electricity generated at or next to the site that never passes through the public grid. On-site gas turbines, fuel cells, solar plus storage, or campuses built right at power plants.\nBTM avoids grid interconnection queues, now 3–7 years in constrained markets, plus transmission charges and congestion. That's why AI campuses that need hundreds of megawatts fast are turning to it.\nIt faces regulatory friction, as in the 2024–25 FERC disputes over the Talen–Amazon nuclear arrangement. BTM plus grid backup is a growing hybrid.\n\nPart 33 of How Data Centers Work. Next: will nuclear reactors power AI?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#energy",
+    "#behindthemeter",
+    "#ai",
+    "#power"
+  ]
+}
