@@ -1,0 +1,101 @@
+{
+  "slug": "index-weekly-move-2026-11-30",
+  "theme": "dark",
+  "format": "index-weekly-move",
+  "status": "ready",
+  "created": "2026-11-30",
+  "publishBy": "2026-12-14",
+  "topic": "Index Weekly Move: US colo metros, Chicago +14.7% YoY vs Northern Virginia $173",
+  "sources": [],
+  "dataHooks": [
+    {
+      "id": "colo-us",
+      "dataset": "Coloprice Colocation Index",
+      "url": "https://coloprice.com/data/colocation-price-index.json",
+      "asOf": "2026-10-01",
+      "facts": [
+        "Silicon Valley: wholesale $238/kW/month (CBRE, North America Data Center Trends H1 2026, 250–500 kW asking rates)",
+        "Chicago: wholesale $215/kW/month, +14.7% YoY, range $200–230 (CBRE, Global Data Center Trends 2026, 17 June 2026)",
+        "Los Angeles: wholesale $213/kW/month; New York Tri-State: $213/kW/month",
+        "Hillsboro (Portland): wholesale $205/kW/month",
+        "Phoenix: wholesale $195/kW/month",
+        "Atlanta: wholesale $193/kW/month, +2% YoY",
+        "Northern Virginia (Ashburn): wholesale $173/kW/month, +1.5% YoY, range $160–185 (CBRE, North America Data Center Trends H1 2026, 10MW+ blocks)",
+        "Dallas–Fort Worth: wholesale $173/kW/month, +0% YoY",
+        "North America (avg): wholesale $196/kW/month, +6.5% YoY (CBRE, North America Data Center Trends H2 2025)"
+      ]
+    }
+  ],
+  "derived": [
+    { "value": "$42", "how": "215 - 173 = 42" },
+    { "value": "1.2x", "how": "215 / 173 = 1.24, rounded to 1.2x" }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "layout": "photo",
+      "image": "dc-ashburn-data-center-alley-aerial",
+      "focus": "center",
+      "kicker": "Coloprice Index",
+      "headline": "US colo: Ashburn $173, Chicago +14.7%",
+      "figure": { "value": "$173", "label": "Northern Virginia, per kW per month, wholesale" },
+      "refs": ["colo-us"]
+    },
+    {
+      "type": "chart",
+      "kind": "hbar",
+      "title": "Wholesale colo, US metros",
+      "unit": "USD per kW per month · Coloprice Index",
+      "data": [
+        { "label": "Silicon Valley", "value": 238 },
+        { "label": "Chicago", "value": 215 },
+        { "label": "Los Angeles", "value": 213 },
+        { "label": "New York", "value": 213 },
+        { "label": "Hillsboro", "value": 205 },
+        { "label": "Phoenix", "value": 195 },
+        { "label": "Atlanta", "value": 193 },
+        { "label": "N. Virginia", "value": 173 }
+      ],
+      "highlight": 1,
+      "valueFormat": { "prefix": "$", "decimals": 0 },
+      "caption": "Mostly 250–500 kW asking rates; Northern Virginia is 10MW+ blocks.",
+      "refs": ["colo-us"]
+    },
+    {
+      "type": "stat",
+      "label": "Biggest mover, US metros",
+      "value": "+14.7%",
+      "unit": "Chicago, year on year",
+      "context": "Wholesale colo at $215 per kW per month, range $200–230. The North America average rose +6.5%.",
+      "refs": ["colo-us"]
+    },
+    {
+      "type": "list",
+      "title": "Year-on-year change, wholesale colo",
+      "unit": "Coloprice Index",
+      "rows": [
+        { "label": "Chicago", "value": "+14.7%", "highlight": true },
+        { "label": "North America (avg)", "value": "+6.5%" },
+        { "label": "Atlanta", "value": "+2%" },
+        { "label": "Northern Virginia", "value": "+1.5%" },
+        { "label": "Dallas–Fort Worth", "value": "+0%" }
+      ],
+      "footnote": "Different CBRE editions and block sizes; compare with care.",
+      "refs": ["colo-us"]
+    },
+    {
+      "type": "compare",
+      "title": "Chicago vs Northern Virginia",
+      "unit": "Wholesale · USD per kW per month",
+      "items": [
+        { "label": "Chicago", "value": "$215", "note": "+14.7% YoY", "highlight": true },
+        { "label": "N. Virginia", "value": "$173", "note": "+1.5% YoY" }
+      ],
+      "verdict": { "value": "$42", "text": "more per kW in Chicago" },
+      "refs": ["colo-us"]
+    },
+    { "type": "closing", "text": "Independent, sourced numbers on the price of data centres and AI compute.", "cta": "Full index and history: link in bio" }
+  ],
+  "caption": "$173 per kW per month: wholesale colo in Northern Virginia, the bottom of the US ladder.\n\nIt is level with Dallas–Fort Worth.\n\nChicago reads $215 and +14.7% year on year, the biggest move among US metros. Silicon Valley tops the ladder at $238, Atlanta is $193 at +2%, and the North America average rose +6.5%. Note that CBRE's block sizes differ: Northern Virginia is 10MW+ blocks, most other metros are 250–500 kW asking rates.\n\nData: Coloprice Colocation Index, Oct 2026 (CBRE underlying). Sources on the last slide.\n\nIs Chicago's jump a one-off or the start of a Midwest repricing? Tell us below. Full table: link in bio.",
+  "hashtags": ["#datacenter", "#colocation", "#AIinfrastructure", "#Chicago"]
+}
