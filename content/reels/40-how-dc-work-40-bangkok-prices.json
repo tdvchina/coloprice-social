@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-40-bangkok-prices",
+  "order": 40,
+  "date": "2027-01-07",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 40,
+  "topic": "What does colocation cost in Bangkok",
+  "video": "reels/how-dc-work-40-bangkok-prices.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "What does colocation cost in Bangkok?\n\nPublished rate cards (checked October 2026):\n1U, one server: about ฿2,000–3,000 a month.\nA full 42U rack with 12 A: ฿38,000 a month.\nFrom Bangkok, Singapore is about 29 ms round trip (AWS inter-region data).\nMost operators in Thailand and Southeast Asia don't publish prices at all, which is why we collect rate cards and request quotes on your behalf.\n\nPart 40 of How Data Centers Work. Next: is Thailand the next data center hub?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#bangkok",
+    "#thailand",
+    "#colocation",
+    "#datacenter",
+    "#southeastasia"
+  ],
+  "note": "CTA teases #41 (Thailand hub) - queued for 8 Jan"
+}

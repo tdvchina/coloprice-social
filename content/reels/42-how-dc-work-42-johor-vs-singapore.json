@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-42-johor-vs-singapore",
+  "order": 42,
+  "date": "2027-01-09",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 42,
+  "topic": "Johor or Singapore, who wins",
+  "video": "reels/how-dc-work-42-johor-vs-singapore.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Johor or Singapore: who wins?\n\nSingapore: wholesale colocation at about $403 per kW per month (range $330–475, CBRE Global Data Center Trends 2026), business power around 27¢ per kWh, and 62 data centers in our catalog.\nJohor, across the causeway: power in Malaysia runs about 13.5¢ per kWh. In November 2026, Princeton Digital Group announced about $1.3B of green financing for its 200 MW JH1 campus; in October, DayOne reported billings in Malaysia above 1 GW.\nThe catch is time to power: several 2026 Johor campuses saw ready-for-service dates slip when utility schedules moved.\n\nPart 42 of How Data Centers Work. Next: why do AI clusters need InfiniBand?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#johor",
+    "#singapore",
+    "#datacenter",
+    "#malaysia",
+    "#southeastasia"
+  ],
+  "note": "CTA teases #43 (Why do AI clusters need InfiniBand?) - make and queue #43 before 10 Jan"
+}
