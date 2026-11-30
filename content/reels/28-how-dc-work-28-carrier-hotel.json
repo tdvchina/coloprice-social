@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-28-carrier-hotel",
+  "order": 28,
+  "date": "2026-12-26",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 28,
+  "topic": "The building where the internet meets",
+  "video": "reels/how-dc-work-28-carrier-hotel.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "The building where the internet meets.\n\nA carrier hotel is a highly interconnected, carrier-neutral building where telecom carriers, ISPs and enterprises physically meet to exchange traffic, usually around a meet-me room.\nIt's often a converted multi-story building in a city center. Classic examples: 60 Hudson Street and 32 Avenue of the Americas in New York, One Wilshire in Los Angeles. They predate the modern colocation industry and are still critical hubs.\nIts value comes from carrier density, not power, which also makes it a single point of failure for a metro's fiber routes.\n\nPart 28 of How Data Centers Work. Next: what is sovereign AI, and who builds it?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#carrierhotel",
+    "#interconnection",
+    "#telecom",
+    "#colocation"
+  ],
+  "note": "CTA teases #29 (sovereign AI) - queued for 27 Dec"
+}

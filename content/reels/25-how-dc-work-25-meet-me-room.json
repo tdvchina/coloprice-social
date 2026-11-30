@@ -1,0 +1,20 @@
+{
+  "slug": "how-dc-work-25-meet-me-room",
+  "order": 25,
+  "date": "2026-12-23",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 25,
+  "topic": "What happens in a meet-me room",
+  "video": "reels/how-dc-work-25-meet-me-room.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "What happens in a meet-me room?\n\nA meet-me room (MMR) is a secure space inside a data center where networks physically interconnect through cross-connects: carriers, ISPs, cloud providers and tenants.\nCarriers terminate their fiber in the MMR, and the operator runs structured cabling from there to customer cages and racks. Large carrier hotels can host dozens to hundreds of carriers, and cross-connects are installed only by facility technicians.\nA rich MMR shortens provisioning and cuts connectivity costs, so the number of on-net carriers is a key reason to pick one facility over another.\n\nPart 25 of How Data Centers Work. Next: why do networks swap traffic for free?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#interconnection",
+    "#networking",
+    "#colocation",
+    "#telecom"
+  ]
+}

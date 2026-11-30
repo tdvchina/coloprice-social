@@ -1,0 +1,20 @@
+{
+  "slug": "how-dc-work-26-peering",
+  "order": 26,
+  "date": "2026-12-24",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 26,
+  "topic": "Why networks swap traffic for free",
+  "video": "reels/how-dc-work-26-peering.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Why do networks swap traffic for free?\n\nIt's called peering, and it happens at an internet exchange (IX): a shared switching fabric where ISPs, content providers, CDNs and enterprises interconnect.\nInstead of paying transit providers, members connect one port, commonly 10G, 100G or 400G, and peer with many networks at once, cutting cost and latency.\nMajor exchanges like DE-CIX Frankfurt, AMS-IX and LINX carry double-digit terabits per second at peak. In Southeast Asia, think Equinix SG in Singapore and BKNIX in Bangkok.\nAn IX node in the building raises a facility's connectivity value.\n\nPart 26 of How Data Centers Work. Next: how does the internet cross oceans?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#peering",
+    "#internetexchange",
+    "#networking",
+    "#internet"
+  ]
+}

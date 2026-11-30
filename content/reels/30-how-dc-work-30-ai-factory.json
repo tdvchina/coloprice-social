@@ -1,0 +1,20 @@
+{
+  "slug": "how-dc-work-30-ai-factory",
+  "order": 30,
+  "date": "2026-12-28",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 30,
+  "topic": "What is an AI factory",
+  "video": "reels/how-dc-work-30-ai-factory.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "What is an AI factory, exactly?\n\nA data center engineered end to end to turn electricity and data into AI training and inference. The term was popularized by NVIDIA.\nIt's built around dense GPU clusters, often tens of thousands of accelerators tied together over NVLink and InfiniBand or Ethernet fabrics. Racks draw 100–140+ kW, which makes direct-to-chip or immersion cooling the default.\nPower, frequently at gigawatt scale and sometimes behind the meter, is a first-order design constraint: during training, GPU clusters can swing load by tens of megawatts in seconds.\n\nPart 30 of How Data Centers Work. Next: how dense can one rack get?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#aifactory",
+    "#ai",
+    "#gpu",
+    "#datacenter",
+    "#liquidcooling"
+  ]
+}
