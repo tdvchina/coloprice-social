@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-50-landlords",
+  "order": 55,
+  "date": "2027-01-22",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 50,
+  "topic": "Who are the landlords of the internet",
+  "video": "reels/how-dc-work-50-landlords.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Who are the landlords of the internet?\n\nData center REITs own the buildings; tenants rent space and power, priced per kW.\nEquinix runs about 280 data centers in 77 markets and reported $9.2B of revenue for 2025.\nDigital Realty counted 310 data centers across 31 countries at the end of 2025, with about $6.1B of revenue.\nAs US REITs, both must distribute at least 90% of taxable income to shareholders, which is why they are dividend stocks.\nSources: company 10-K and Q4 2025 results. Not investment advice.\n\nPart 50 of How Data Centers Work. Next: why put a data center inside a mountain?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#reit",
+    "#equinix",
+    "#digitalrealty",
+    "#colocation"
+  ],
+  "note": "City skyline / property deeds / revenue bars design"
+}
