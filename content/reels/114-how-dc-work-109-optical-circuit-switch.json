@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-109-optical-circuit-switch",
+  "order": 114,
+  "date": "2027-01-07",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 109,
+  "topic": "What is an optical circuit switch",
+  "video": "reels/how-dc-work-109-optical-circuit-switch.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "What is an optical circuit switch?\n\nA normal packet switch converts incoming light into electrical signals, processes every packet, and converts it back to light. An optical circuit switch (OCS) skips that: tiny 3D MEMS mirrors physically steer the light beam from one fiber to another.\nGoogle runs this at scale. Its Apollo paper describes the first large-scale production deployment of optical circuit switches in datacenter networking, with the OCS layer taking the place of spine blocks. In Google's TPU v4 supercomputer paper, the OCSes and their optics account for under 5% of system cost and under 3% of system power.\nThe trade-off is speed of change: the mirrors re-aim in milliseconds (Google), so an OCS rewires the network's topology rather than routing individual packets.\n\nPart 109 of How Data Centers Work. Next: will data centers move to space?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#networking",
+    "#photonics",
+    "#google",
+    "#AI"
+  ],
+  "note": "CTA teases #110 (will data centers move to space) - make before its slot (3 reels/day)"
+}
