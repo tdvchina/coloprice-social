@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-66-hbm-memory",
+  "order": 71,
+  "date": "2027-02-07",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 66,
+  "topic": "Why does AI need stacked memory",
+  "video": "reels/how-dc-work-66-hbm-memory.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Why does AI need stacked memory?\n\nTo answer a single prompt, an AI chip has to stream the model's weights from memory again and again, so memory speed often matters as much as raw compute.\nHigh-bandwidth memory (HBM) stacks DRAM chips on top of each other, links the layers with tiny vertical wires called through-silicon vias, and sits right next to the GPU on the same package.\nNVIDIA's B200 carries 192 GB of HBM3e with about 8 TB/s of bandwidth (AnandTech).\nOnly three companies make HBM at scale: SK hynix, Samsung and Micron.\n\nPart 66 of How Data Centers Work. Next: who actually builds AI chips?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#hbm",
+    "#ai",
+    "#gpu",
+    "#semiconductors",
+    "#datacenter"
+  ],
+  "note": "GPU + HBM towers / TSVs / makers; CTA teases #67 (who builds AI chips) - make before 8 Feb"
+}

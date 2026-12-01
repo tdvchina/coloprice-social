@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-65-generator-tests",
+  "order": 70,
+  "date": "2027-02-06",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 65,
+  "topic": "Why run generators when nothing is wrong",
+  "video": "reels/how-dc-work-65-generator-tests.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Why do data centers run their generators when nothing is wrong?\n\nBecause a generator that never runs might not start when the grid fails.\nSo backup generators are exercised every month. In the US, NFPA 110 calls for monthly runs of at least 30 minutes under load for emergency systems.\nOnce a year, many sites hook up load banks, giant electric heaters that fake a full building of servers, to prove the generators can carry the real thing.\nAnd stored diesel is filtered and polished so it doesn't degrade in the tank.\n\nPart 65 of How Data Centers Work. Next: why does AI need stacked memory?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#generators",
+    "#uptime",
+    "#facilities",
+    "#backuppower"
+  ],
+  "note": "Generator / calendar / 30:00 timer / load bank / fuel polishing"
+}

@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-63-seawater-cooling",
+  "order": 68,
+  "date": "2027-02-04",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 63,
+  "topic": "Can you cool servers with seawater",
+  "video": "reels/how-dc-work-63-seawater-cooling.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Can you cool servers with seawater?\n\nGoogle does it in Hamina, Finland. In 2009 it bought the former Summa paper mill and opened a data center there in 2011.\nThe mill already had a tunnel bringing in seawater from the Gulf of Finland. That seawater cools heat exchangers; it never touches the servers, which sit on a separate loop.\nSalt water corrodes metal, so every part on the sea side has to be built to resist it.\nBefore the warm water returns to the Gulf, it is mixed with colder water to bring it closer to the intake temperature (Google, DCD).\n\nPart 63 of How Data Centers Work. Next: how do you put out a fire without water?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#google",
+    "#finland",
+    "#cooling",
+    "#seawater"
+  ],
+  "note": "Coast cross-section / tunnel / heat exchanger / mix"
+}
