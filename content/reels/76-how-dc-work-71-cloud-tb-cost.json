@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-71-cloud-tb-cost",
+  "order": 76,
+  "date": "2027-02-12",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 71,
+  "topic": "How much does 1 TB in the cloud cost",
+  "video": "reels/how-dc-work-71-cloud-tb-cost.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "How much does 1 TB in the cloud cost?\n\nOn Amazon S3 Standard in US East, about $0.023 per GB per month: roughly $23 per terabyte.\nRarely touched data can go to S3 Glacier Deep Archive at about $0.00099 per GB, roughly $1 per terabyte a month. The catch: restores take hours, and you pay for at least 180 days.\nMoving data out to the internet is billed separately; only the first 100 GB a month are free. Requests (PUT, GET) are billed too.\nSo the real bill is storage + requests + egress. Check the current AWS price list for your region before you budget.\n\nPart 71 of How Data Centers Work. Next: how does a cooling tower actually work?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#cloud",
+    "#aws",
+    "#s3",
+    "#storage",
+    "#datacenter"
+  ],
+  "note": "Cube / price shelves / egress gate / receipt"
+}
