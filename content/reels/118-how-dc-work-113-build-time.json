@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-113-build-time",
+  "order": 118,
+  "date": "2027-01-09",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 113,
+  "topic": "How long does it take to build a data center",
+  "video": "reels/how-dc-work-113-build-time.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "How long does it take to build a data center?\n\nThe building itself is the quick part: about 18–24 months in most US markets from groundbreaking to a finished shell.\nPower is the slow part. JLL's 2026 Global Data Center Outlook puts the average wait for a grid connection at around four years, and in congested markets interconnection can take longer. Delays are common too: about 57% of projects worldwide slipped by three months or more last year (JLL data via CoStar).\nThe speed record proves the point: xAI's Colossus 1 in Memphis went up in 122 days, but it moved into an existing building with power infrastructure already in place.\n\nPart 113 of How Data Centers Work. Next: what is a grid interconnection queue?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#construction",
+    "#energy",
+    "#powergrid",
+    "#AI"
+  ],
+  "note": "CTA teases #114 (what is a grid interconnection queue) - make before its slot (3 reels/day)"
+}
