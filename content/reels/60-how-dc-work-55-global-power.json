@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-55-global-power",
+  "order": 60,
+  "date": "2027-01-27",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 55,
+  "topic": "How much power do data centers use worldwide",
+  "video": "reels/how-dc-work-55-global-power.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "How much power do data centers use worldwide?\n\nAbout 415 TWh in 2024, roughly 1.5% of the world's electricity, after growing about 12% a year for five years.\nThe IEA now estimates about 485 TWh for 2025 and around 950 TWh by 2030, slightly more than Japan's entire electricity use today.\nThe United States and China account for nearly 80% of that growth.\nSource: IEA, Energy and AI (2025) and its 2026 update.\n\nPart 55 of How Data Centers Work. Next: what is an availability zone in the cloud?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#energy",
+    "#iea",
+    "#ai",
+    "#electricity"
+  ],
+  "note": "Bar chart / Japan comparison / share donut"
+}

@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-56-availability-zone",
+  "order": 61,
+  "date": "2027-01-28",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 56,
+  "topic": "What is an availability zone",
+  "video": "reels/how-dc-work-56-availability-zone.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "What is an availability zone in the cloud?\n\nA cloud region is split into several zones. Each availability zone is one or more separate data centers with their own power, cooling and networking, in separate facilities.\nZones sit kilometers apart, linked by fast private fiber, so a fire, flood or power failure takes out one zone, not the whole region.\nThat's why resilient apps run in at least two zones.\nAWS lists 120+ availability zones across 39 regions (AWS Global Infrastructure).\n\nPart 56 of How Data Centers Work. Next: why does every server have two power cords?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#cloud",
+    "#aws",
+    "#datacenter",
+    "#availabilityzone",
+    "#resilience"
+  ],
+  "note": "Region / zones / failover diagram"
+}
