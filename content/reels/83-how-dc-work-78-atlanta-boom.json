@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-78-atlanta-boom",
+  "order": 83,
+  "date": "2027-02-19",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 78,
+  "topic": "Why is Atlanta suddenly booming",
+  "video": "reels/how-dc-work-78-atlanta-boom.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Why is Atlanta suddenly booming?\n\nData center builders go where power is cheap and reliable, and Georgia has offered both.\nAtlanta now has about 2.9 GW under construction, up 52% in a year, more than Northern Virginia (CBRE H1 2026).\nRequests to connect large loads to Georgia Power reached about 69 GW by December 2025, up from 16 GW in 2023; roughly 80% of them are data centers (Georgia PSC staff). Its parent, Southern Company, reported more than 11 GW of contracted large-load agreements.\nThe catch: many requests will never be built, and regulators are still working out who pays for the grid upgrades.\n\nPart 78 of How Data Centers Work. Next: who pays for the new power lines data centers need?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#atlanta",
+    "#georgia",
+    "#energy",
+    "#grid"
+  ],
+  "note": "CTA teases #79 (who pays for new power lines) - make before 20 Feb"
+}
