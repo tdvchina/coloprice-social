@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-104-ethernet-vs-infiniband",
+  "order": 109,
+  "date": "2027-01-06",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 104,
+  "topic": "Can Ethernet replace InfiniBand for AI",
+  "video": "reels/how-dc-work-104-ethernet-vs-infiniband.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Can Ethernet replace InfiniBand for AI?\n\nIn AI back-end networks, it largely already has. Per Dell'Oro Group (as cited by IP Infusion), InfiniBand held roughly 80% of AI back-end switching in late 2023, while Ethernet passed it and reached about two-thirds of that market by early 2026.\nHyperscalers led the shift: Meta has described training its largest models on a 24,576-GPU cluster using a RoCE (RDMA over Converged Ethernet) fabric. The Ultra Ethernet Consortium, whose steering members include AMD, Arista, Broadcom, Cisco, HPE, Intel, Meta, Microsoft and Oracle, released its Specification 1.0 in June 2025, and NVIDIA sells its own Spectrum-X Ethernet for AI.\nInfiniBand isn't gone: tightly coupled HPC clusters with the strictest latency requirements still favor it. Many of these share claims come from vendors, so treat them as directional.\n\nPart 104 of How Data Centers Work. Next: what is NVLink, and why should you care?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#networking",
+    "#ethernet",
+    "#infiniband",
+    "#AI"
+  ],
+  "note": "CTA teases #105 (what is NVLink and why care) - make before its slot (3 reels/day)"
+}
