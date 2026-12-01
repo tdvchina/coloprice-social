@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-69-singapore-pause",
+  "order": 74,
+  "date": "2027-02-10",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 69,
+  "topic": "Why did Singapore pause new data centers",
+  "video": "reels/how-dc-work-69-singapore-pause.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Why did Singapore pause new data centers?\n\nIt's a small island with limited land and limited power. From 2019, approvals for new large data centers were effectively put on hold.\nWhen the door reopened through a pilot call for applications, about 80 MW went to just four operators (2023).\nIn May 2024, the Green Data Centre Roadmap promised at least 300 MW more, for highly efficient builds with a PUE target below 1.3.\nMeanwhile, demand spilled across the border to Johor in Malaysia and Batam in Indonesia.\nSingapore wholesale colocation still runs around $403 per kW per month (CBRE, Coloprice index).\n\nPart 69 of How Data Centers Work. Next: what happens when a hard drive dies?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#singapore",
+    "#datacenter",
+    "#johor",
+    "#batam",
+    "#southeastasia"
+  ],
+  "note": "Island / lock / 4 winners / +300 MW / spillover map; CTA teases #70 (hard drive dies) - make before 11 Feb"
+}
