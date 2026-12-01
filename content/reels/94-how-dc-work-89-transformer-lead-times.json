@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-89-transformer-lead-times",
+  "order": 94,
+  "date": "2027-01-01",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 89,
+  "topic": "Why do transformers take years to get",
+  "video": "reels/how-dc-work-89-transformer-lead-times.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Why do transformers take years to get?\n\nIn Wood Mackenzie's Q2 2025 survey, the average lead time for a power transformer was 128 weeks, and 144 weeks for generator step-up (GSU) units. Averages have stayed above 100 weeks since 2023.\nFor 2025, Wood Mackenzie projected a supply deficit of about 30% for power transformers and 10% for distribution transformers, with roughly 80% of US power transformer supply expected to come from imports.\nDemand keeps climbing with data centers and grid upgrades, and Wood Mackenzie expects most transformer specifications to remain in at least marginal shortage through 2030. That's why developers and utilities now order grid equipment years in advance.\n\nPart 89 of How Data Centers Work. Next: can batteries replace diesel generators?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#energy",
+    "#grid",
+    "#supplychain",
+    "#power"
+  ],
+  "note": "CTA teases #90 (can batteries replace diesel generators) - make before its slot (3 reels/day)"
+}

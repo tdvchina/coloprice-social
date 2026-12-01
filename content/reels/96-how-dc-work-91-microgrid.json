@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-91-microgrid",
+  "order": 96,
+  "date": "2027-01-01",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 91,
+  "topic": "What is a microgrid for a data center",
+  "video": "reels/how-dc-work-91-microgrid.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "What is a microgrid for a data center?\n\nA data center microgrid is a localized electrical system that manages on-site power generation, energy storage and facility loads behind the utility meter, coordinated by a central controller.\nIts key feature is islanding: during a grid outage it can disconnect and keep critical loads running on its own. In a Capgemini survey cited by Microgrid Knowledge, 86% of data center executives globally said the ability to island is an important competitive advantage.\nOn-site generation typically uses natural gas, solar, battery storage, fuel cells or a mix (Willkie). Microsoft's San Jose data center, for example, uses a natural-gas microgrid. Some developers now treat on-site power as a primary source rather than only backup, partly to avoid long grid interconnection queues.\n\nPart 91 of How Data Centers Work. Next: why are data centers turning to fuel cells?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#microgrid",
+    "#energy",
+    "#onsitepower",
+    "#grid"
+  ],
+  "note": "CTA teases #92 (why are data centers turning to fuel cells) - make before its slot (3 reels/day)"
+}
