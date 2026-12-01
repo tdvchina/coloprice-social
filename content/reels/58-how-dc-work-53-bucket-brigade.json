@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-53-bucket-brigade",
+  "order": 58,
+  "date": "2027-01-25",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 53,
+  "topic": "How did engineers carry diesel up 17 floors",
+  "video": "reels/how-dc-work-53-bucket-brigade.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "How did engineers carry diesel up 17 floors?\n\nOctober 2012: Hurricane Sandy flooded Lower Manhattan. At 75 Broad Street, the water knocked out the basement fuel pumps.\nPeer 1's generator sat up top at the 17th-floor level, still working, but with no way to refuel it.\nSo staff from Peer 1, Squarespace and Fog Creek Software formed a bucket brigade, passing 5-gallon cans of diesel up the stairwell for days.\nThe servers stayed online through the storm (Computerworld, Data Center Knowledge).\n\nPart 53 of How Data Centers Work. Next: how does light carry the internet through glass?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#hurricanesandy",
+    "#nyc",
+    "#outage",
+    "#engineering"
+  ],
+  "note": "Building cross-section / flood / bucket stairs design"
+}

@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-52-heatwave",
+  "order": 57,
+  "date": "2027-01-24",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 52,
+  "topic": "What happens to a data center in a heatwave",
+  "video": "reels/how-dc-work-52-heatwave.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "What happens to a data center in a heatwave?\n\nChillers dump heat into the outside air, and the hotter that air gets, the harder their job becomes.\nOn 19 July 2022, London hit a record 40 °C. At one Google data center hosting the europe-west2-a zone, multiple redundant cooling systems failed at the same time; engineers powered down machines to protect the hardware, and services were restored the next day (Google Cloud incident report).\nOracle's London region lost cooling units too, after they were pushed past their design limits.\nThe lesson: cooling is sized for a 'design day', and climate keeps moving that line.\n\nPart 52 of How Data Centers Work. Next: how did engineers carry diesel up 17 floors?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#heatwave",
+    "#cloud",
+    "#cooling",
+    "#outage"
+  ],
+  "note": "Thermometer / chillers / status board design"
+}
