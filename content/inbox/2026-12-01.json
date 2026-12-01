@@ -1,0 +1,421 @@
+{
+  "generated": "2026-12-01T02:39:16.069Z",
+  "windowHours": 72,
+  "feeds": [
+    {
+      "id": "aws",
+      "ok": true,
+      "items": 100,
+      "kept": 4
+    },
+    {
+      "id": "capacity",
+      "ok": true,
+      "items": 10,
+      "kept": 3
+    },
+    {
+      "id": "dcd",
+      "ok": true,
+      "items": 20,
+      "kept": 15
+    },
+    {
+      "id": "dcf",
+      "ok": true,
+      "items": 25,
+      "kept": 1
+    },
+    {
+      "id": "dck",
+      "ok": true,
+      "items": 50,
+      "kept": 1
+    },
+    {
+      "id": "dcpost",
+      "ok": true,
+      "items": 100,
+      "kept": 2
+    },
+    {
+      "id": "dcr",
+      "ok": true,
+      "items": 20,
+      "kept": 1
+    },
+    {
+      "id": "equinix",
+      "ok": true,
+      "items": 6,
+      "kept": 0
+    },
+    {
+      "id": "nextplatform",
+      "ok": true,
+      "items": 87,
+      "kept": 1
+    },
+    {
+      "id": "nvidia",
+      "ok": true,
+      "items": 20,
+      "kept": 1
+    },
+    {
+      "id": "register",
+      "ok": true,
+      "items": 50,
+      "kept": 0
+    },
+    {
+      "id": "sth",
+      "ok": true,
+      "items": 6,
+      "kept": 1
+    },
+    {
+      "id": "uptime",
+      "ok": true,
+      "items": 10,
+      "kept": 1
+    },
+    {
+      "id": "wmedia",
+      "ok": true,
+      "items": 10,
+      "kept": 7
+    }
+  ],
+  "items": [
+    {
+      "id": "e64f5f3a1b30",
+      "title": "Ausgrid identifies major network upgrades for proposed 300MW NSW data centre",
+      "url": "https://w.media/ausgrid-identifies-major-network-upgrades-for-proposed-300mw-nsw-data-centre",
+      "date": "2026-12-01T02:21:50.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Ausgrid, the electricity distribution network operator for Sydney and much of New South Wales, has identified a likely third transformer at Tomago and substantial network augmentation requirements to accommodate the proposed Hunter Horizon Park development, which is seeking a grid connection with up to 450MW of import capacity. Ausgrid has outlined significant network infrastructure requirements […]",
+      "figures": [
+        "300MW",
+        "450MW"
+      ],
+      "score": 11
+    },
+    {
+      "id": "b747cbe8860f",
+      "title": "AWS Interconnect - last mile is now generally available with AT&T",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/interconnect-last-mile-ga-att",
+      "date": "2026-11-30T19:30:00.000Z",
+      "publisher": "AWS What's New",
+      "feed": "aws",
+      "kind": "general",
+      "summary": "Today, AWS announced the general availability of AWS Interconnect - last mile with AT&T. You can now connect your data center, branch office, or colocation facility to AWS through AT&T's network. AWS Interconnect - last mile gives you managed, private, resilient connections to AWS, so you don't have to order cross-connects or configure routers. Every connection is provisioned by default across two physically diverse locations with four redundant links. It is backed by a 99.99% availability SLA up to the Direct Connect port, with zero downtime maintenance. Traffic between AWS and partner edge d",
+      "figures": [],
+      "score": 10
+    },
+    {
+      "id": "5213659d717e",
+      "title": "300MW data center and energy campus proposed outside Newcastle, Australia",
+      "url": "https://www.datacenterdynamics.com/en/news/300mw-data-center-and-energy-campus-proposed-outside-newcastle-australia",
+      "date": "2026-11-30T14:30:30.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Hunter Horizon Park proposed by Energy Development Corporation and CABP",
+      "figures": [
+        "300MW"
+      ],
+      "score": 10
+    },
+    {
+      "id": "012c906da9ee",
+      "title": "Keppel breaks ground on 60MW data center outside Seoul, South Korea",
+      "url": "https://www.datacenterdynamics.com/en/news/keppel-breaks-ground-on-60mw-data-center-outside-seoul-south-korea",
+      "date": "2026-11-30T12:56:45.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "KT Cloud anchor tenant on facility, due live 2030",
+      "figures": [
+        "60MW"
+      ],
+      "score": 10
+    },
+    {
+      "id": "ab27e0af64eb",
+      "title": "Granite attracts $1.6 million backing from Danish sovereign investment fund",
+      "url": "https://www.datacenterdynamics.com/en/news/granite-attracts-16-million-backing-from-danish-sovereign-investment-fund",
+      "date": "2026-11-30T17:30:29.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Funding will be used to build out its modular sovereign AI infrastructure",
+      "figures": [
+        "$1.6 million"
+      ],
+      "score": 8
+    },
+    {
+      "id": "06e0c427d2c9",
+      "title": "Core Scientific closes $1 billion+ credit agreement",
+      "url": "https://www.datacenterdynamics.com/en/news/core-scientific-closes-1-billion-credit-agreement",
+      "date": "2026-11-30T16:38:29.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "New financing to fuel company's data center build-out",
+      "figures": [
+        "$1 billion"
+      ],
+      "score": 8
+    },
+    {
+      "id": "76437fb80ffb",
+      "title": "EIA opens consultation on mandatory data center energy reporting in US market",
+      "url": "https://www.datacenterdynamics.com/en/news/eia-opens-consultation-on-mandatory-data-center-energy-reporting-in-us-market",
+      "date": "2026-11-30T12:50:34.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Would apply to data centers with a capacity of 1MW or more",
+      "figures": [
+        "1MW"
+      ],
+      "score": 8
+    },
+    {
+      "id": "773abc18983c",
+      "title": "Is AI infrastructure a bubble, and who keeps building if it corrects?",
+      "url": "https://capacityglobal.com/news/is-ai-infrastructure-a-bubble",
+      "date": "2026-11-30T13:05:04.000Z",
+      "publisher": "Capacity Media",
+      "feed": "capacity",
+      "kind": "general",
+      "summary": "Compute rental prices have fallen by up to 75% in 18 months, according to AlixPartners, and nearly two-thirds of data centre executives expect distress to rise. The post Is AI infrastructure a bubble, and who keeps building if it corrects? appeared first on Capacity .",
+      "figures": [],
+      "score": 7
+    },
+    {
+      "id": "4058949258d2",
+      "title": "ITW Asia 2026: 8 sessions to watch in Singapore",
+      "url": "https://capacityglobal.com/news/itw-asia-2026-8-sessions-to-watch-in-singapore",
+      "date": "2026-11-30T12:06:04.000Z",
+      "publisher": "Capacity Media",
+      "feed": "capacity",
+      "kind": "general",
+      "summary": "Power, capital and resilience dominate the agenda as more than 1,700 connectivity and data centre leaders head to Singapore for ITW Asia and Datacloud Asia, 1-3 December 2026. The post ITW Asia 2026: 8 sessions to watch in Singapore appeared first on Capacity .",
+      "figures": [],
+      "score": 7
+    },
+    {
+      "id": "f4ce9000108d",
+      "title": "Liquid-cooled load simulation for DLC commissioning",
+      "url": "https://journal.uptimeinstitute.com/liquid-cooled-load-simulation-for-dlc-commissioning",
+      "date": "2026-11-30T23:00:00.000Z",
+      "publisher": "Uptime Institute Journal",
+      "feed": "uptime",
+      "kind": "trade",
+      "summary": "Data center commissioning typically concludes with an integrated system test, using load banks in place of IT equipment to verify the performance of power and cooling infrastructure. A facility designed to support direct liquid cooling (DLC) at scale introduces changes to virtually every stage of the data center life cycle, and commissioning is no exception: […] The post Liquid-cooled load simulation for DLC commissioning appeared first on Uptime Institute Blog .",
+      "figures": [],
+      "score": 6
+    },
+    {
+      "id": "65ce99fca83c",
+      "title": "What Goes Into Developing Critical Communications Infrastructure?",
+      "url": "https://datacenterpost.com/what-goes-into-developing-critical-communications-infrastructure",
+      "date": "2026-11-30T13:00:18.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR Align site selection, power, connectivity, and funding early. Evaluate commercial viability and the complete network path. Coordinate permitting, construction, and stakeholder requirements. Plan for maintenance, resiliency, and future growth before launch. ### Originally published by Assured Communications. Developing fiber routes, cable landing stations, and communications facilities requires more than selecting a location and completing […] The post What Goes Into Developing Critical Communications Infrastructure? appeared first on Data Center POST .",
+      "figures": [],
+      "score": 6
+    },
+    {
+      "id": "3b86a8a84dd8",
+      "title": "Iron Mountain breaks ground on second data center at Chennai campus, India",
+      "url": "https://www.datacenterdynamics.com/en/news/iron-mountain-breaks-ground-on-second-data-center-at-chennai-campus-india",
+      "date": "2026-11-30T12:58:38.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "First building at campus due live this year",
+      "figures": [],
+      "score": 6
+    },
+    {
+      "id": "ae39a8a50090",
+      "title": "Freezer Hacks Should Be a Wake-Up Call for Data Centers",
+      "url": "https://www.datacenterknowledge.com/cybersecurity/freezer-hacks-should-be-a-wake-up-call-for-data-centers",
+      "date": "2026-11-30T21:40:17.000Z",
+      "publisher": "Data Center Knowledge",
+      "feed": "dck",
+      "kind": "trade",
+      "summary": "Hacks targeting supermarket freezers show how exposed OT can be, warning data center operators to secure cooling, power, remote access, and legacy systems before attackers strike.",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "39a86e72edfc",
+      "title": "NVIDIA and Partners Power Israel’s AI Infrastructure Buildout",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+      "date": "2026-11-30T17:00:00.000Z",
+      "publisher": "NVIDIA Newsroom",
+      "feed": "nvidia",
+      "kind": "press",
+      "summary": "NVIDIA today announced a massive AI infrastructure buildout in Israel, working with local and global partners Crusoe, Highrise AI, Nebius and SDS AI.",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "2d36221d78b4",
+      "title": "Fort Worth's Data Center Test: Engineering the Right to Build",
+      "url": "https://www.datacenterfrontier.com/site-selection/article/55418546/fort-worths-data-center-test-engineering-the-right-to-build",
+      "date": "2026-11-30T16:44:06.000Z",
+      "publisher": "Data Center Frontier",
+      "feed": "dcf",
+      "kind": "trade",
+      "summary": "From setbacks and acoustic performance to cooling architecture and grid accountability, Fort Worth's proposed regulatory framework could make community compatibility a measurable engineering and operational requirement for data center developers nationwide.",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "e801c4c358b3",
+      "title": "The Data Center Industry’s Next Growth Phase Demands More Than Megawatts",
+      "url": "https://datacenterpost.com/the-data-center-industrys-next-growth-phase-demands-more-than-megawatts",
+      "date": "2026-11-30T13:00:30.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR Power procurement is becoming a more complex undertaking. Operators must evaluate alternative energy sources, grid limitations, and flexible power architectures to support increasingly demanding AI workloads. Modular construction is gaining strategic importance. Prefabrication and standardized designs offer opportunities to accelerate deployment while addressing labor shortages and supply chain constraints. Artificial intelligence is changing data […] The post The Data Center Industry’s Next Growth Phase Demands More Than Megawatts appeared first on Data Center POST .",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "d1a7f7b3ef1a",
+      "title": "SK ecoplant and Hyosung Heavy Industries sign MoU to develop power systems for AI data centers",
+      "url": "https://www.datacenterdynamics.com/en/news/south-koreas",
+      "date": "2026-11-30T12:19:30.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Will cover 800VDC distribution technologies",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "703811d4da42",
+      "title": "Optimizing AI Infrastructure for Token Economics",
+      "url": "https://intelligence.theregister.com/paper/view/21392",
+      "date": "2026-12-01T00:00:00.000Z",
+      "publisher": "The Next Platform",
+      "feed": "nextplatform",
+      "kind": "general",
+      "summary": "This Analyst Brief shows how tech leaders can use token economics to evaluate AI infrastructure design choices and costs for optimal cost performance.",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "6a08d2ad1622",
+      "title": "Microchip Technology to spin out data center unit into standalone company dubbed PMCS",
+      "url": "https://www.datacenterdynamics.com/en/news/microchip-technology-to-spin-out-data-center-unit-into-standalone-company-dubbed-pmcs",
+      "date": "2026-11-30T17:40:24.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Plans to take new company public in the next 18 months",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "c84ff63de745",
+      "title": "From servers to racks: how agentic AI is reshaping data centers",
+      "url": "https://www.datacenterdynamics.com/en/opinions/from-servers-to-racks-how-agentic-ai-is-reshaping-data-centers",
+      "date": "2026-11-30T17:00:54.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Infrastructure investments must translate into reliable AI performance",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "16e9f17267a9",
+      "title": "Latos proposes £120m AI data center in Cumbria, UK",
+      "url": "https://www.datacenterdynamics.com/en/news/latos-proposes-120m-ai-data-center-in-cumbria-uk",
+      "date": "2026-11-30T17:00:53.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Part of plan for network of 40 data centers in Britain",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "5cb7bbe96120",
+      "title": "Ark's £2bn data center scheme in Watford, UK, rejected by planners",
+      "url": "https://www.datacenterdynamics.com/en/news/arks-2bn-data-center-scheme-in-watford-uk-rejected-by-planners",
+      "date": "2026-11-30T16:37:07.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Concerns about impact on local traveler community",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "52ae36b5f524",
+      "title": "AI data centers force network operators to wait up to 18 months for equipment",
+      "url": "https://www.datacenterdynamics.com/en/news/ai-data-centers-force-network-operators-to-wait-up-to-18-months-for-equipment",
+      "date": "2026-11-30T14:29:58.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Surging optical demand drives 50 percent surge in prices, Retn report warns",
+      "figures": [
+        "50 percent"
+      ],
+      "score": 4
+    },
+    {
+      "id": "93081d695228",
+      "title": "Orange suffers data center fire in France - no reported impact to operations",
+      "url": "https://www.datacenterdynamics.com/en/news/orange-suffers-data-center-fire-in-france-no-reported-impact-to-operations",
+      "date": "2026-11-30T14:27:00.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Telco sees 100+ staff temporarily evacuated at Val-de-Reuil campus",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "0d1456d5d4c4",
+      "title": "Vodafone opens sixth sovereign data center in Türkiye, eyes facilities in Egypt and Kenya",
+      "url": "https://w.media/vodafone-opens-sixth-sovereign-data-center-in-turkiye-eyes-facilities-in-egypt-and-kenya",
+      "date": "2026-11-30T13:20:40.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Vodafone, the British multinational telecommunications company, announced its H1 results for the 2027 financial year earlier this month and revealed that it was making targeted investments in data centers in Egypt, Kenya, and Türkiye, having just opened its sixth sovereign data center in Türkiye, in Izmir. The telecommunications company said in the results presentation that […]",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "22db7b18db13",
+      "title": "Verizon in talks over $6bn acquisition of fiber provider Fidium - report",
+      "url": "https://www.datacenterdynamics.com/en/news/verizon-in-talks-over-6bn-acquisition-of-fiber-provider-fidium-report",
+      "date": "2026-11-30T12:40:30.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Would be a further boost to the carrier's fiber buildout goals",
+      "figures": [
+        "$6bn"
+      ],
+      "score": 4
+    }
+  ]
+}

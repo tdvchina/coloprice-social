@@ -1,0 +1,140 @@
+{
+  "slug": "gpu-rent-check-2026-12-01",
+  "theme": "paper",
+  "format": "gpu-rent-check",
+  "status": "ready",
+  "created": "2026-12-01",
+  "publishBy": "2026-12-15",
+  "topic": "GPU Rent Check: H100 on-demand median up 90% from Oct 2025 low, vs AlixPartners 'rents fell 60-75%'",
+  "photoGap": "Photo for a market-wide GPU rental story (e.g. a GPU cloud campus with H100 clusters, or GPU server racks at a named provider)",
+  "sources": [
+    {
+      "id": "capacity",
+      "publisher": "Capacity Media",
+      "title": "Is AI infrastructure a bubble, and who keeps building if it corrects?",
+      "url": "https://capacityglobal.com/news/is-ai-infrastructure-a-bubble",
+      "date": "2026-11-30",
+      "facts": [
+        "Compute rental prices have fallen by up to 75% in 18 months, according to AlixPartners",
+        "AlixPartners' 2027 Data Center Market Outlook estimates that compute rental costs fell 60–75% in 18 months"
+      ]
+    }
+  ],
+  "dataHooks": [
+    {
+      "id": "gpu",
+      "dataset": "Coloprice GPU index",
+      "url": "https://coloprice.com/data/gpu-price-index.json",
+      "asOf": "2026-11-27",
+      "facts": [
+        "NVIDIA GB200 (per GPU, NVL72): on-demand median $13.25/GPU-hr",
+        "NVIDIA B200 (180GB): on-demand median $7.4/GPU-hr",
+        "AMD MI355X (288GB): on-demand median $7/GPU-hr",
+        "NVIDIA H200 (141GB): on-demand median $4.8/GPU-hr",
+        "NVIDIA H100 (80GB): on-demand median $3.7/GPU-hr, low $1.3, high $12.29, 1-year contract $3.26",
+        "AMD MI300X (192GB): on-demand median $2.99/GPU-hr",
+        "NVIDIA A100 (80GB): on-demand median $1.75/GPU-hr",
+        "NVIDIA L40S (48GB): on-demand median $1.53/GPU-hr"
+      ]
+    },
+    {
+      "id": "hist",
+      "dataset": "Coloprice GPU price history",
+      "url": "https://coloprice.com/api/history/gpu-prices.json",
+      "asOf": "2026-11-27",
+      "facts": [
+        "H100 median $/GPU-hr: 2023-06-01 8; 2024-01-01 4.7; 2024-07-01 3.2; 2025-01-01 2.6; 2025-06-01 2.15; 2025-10-01 1.95; 2026-03-01 3.1; 2026-08-28 3.3; 2026-09-28 3.29; 2026-10-26 3.49; 2026-11-27 3.7"
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "layout": "compare",
+      "kicker": "GPU Rent Check",
+      "headline": "H100 rent is up 90% from its low",
+      "items": [
+        { "label": "Oct 2025", "value": "$1.95", "note": "H100 on-demand median" },
+        { "label": "Nov 2026", "value": "$3.70", "note": "H100 on-demand median", "highlight": true }
+      ],
+      "verdict": { "value": "+90%", "text": "per GPU-hour, Coloprice index" },
+      "refs": ["hist", "gpu"]
+    },
+    {
+      "type": "chart",
+      "kind": "line",
+      "title": "H100 on-demand median",
+      "unit": "USD per GPU-hour",
+      "data": [
+        { "label": "Jun 23", "value": 8 },
+        { "label": "Jan 24", "value": 4.7 },
+        { "label": "Jul 24", "value": 3.2 },
+        { "label": "Jan 25", "value": 2.6 },
+        { "label": "Jun 25", "value": 2.15 },
+        { "label": "Oct 25", "value": 1.95 },
+        { "label": "Mar 26", "value": 3.1 },
+        { "label": "Aug 26", "value": 3.3 },
+        { "label": "Sep 26", "value": 3.29 },
+        { "label": "Oct 26", "value": 3.49 },
+        { "label": "Nov 26", "value": 3.7 }
+      ],
+      "valueFormat": { "prefix": "$", "decimals": 2 },
+      "caption": "Down from $8 in 2023, bottomed at $1.95 in Oct 2025, back to $3.70.",
+      "refs": ["hist"]
+    },
+    {
+      "type": "stat",
+      "label": "In the news · AlixPartners via Capacity",
+      "value": "60–75%",
+      "unit": "fall in 18 months",
+      "context": "AlixPartners' 2027 Data Center Market Outlook estimates compute rental costs fell 60–75% in 18 months. Our H100 median has risen since Oct 2025: a different window and a different measure.",
+      "refs": ["capacity", "hist"]
+    },
+    {
+      "type": "chart",
+      "kind": "hbar",
+      "title": "On-demand median by chip",
+      "unit": "USD per GPU-hour",
+      "data": [
+        { "label": "GB200", "value": 13.25 },
+        { "label": "B200", "value": 7.4 },
+        { "label": "MI355X", "value": 7 },
+        { "label": "H200", "value": 4.8 },
+        { "label": "H100", "value": 3.7 },
+        { "label": "MI300X", "value": 2.99 },
+        { "label": "A100", "value": 1.75 },
+        { "label": "L40S", "value": 1.53 }
+      ],
+      "highlight": "H100",
+      "valueFormat": { "prefix": "$", "decimals": 2 },
+      "caption": "Median of listed on-demand offers.",
+      "refs": ["gpu"]
+    },
+    {
+      "type": "list",
+      "title": "One chip, a wide spread: H100",
+      "unit": "USD per GPU-hr",
+      "rows": [
+        { "label": "Lowest listing", "value": "$1.30" },
+        { "label": "1-year contract", "value": "$3.26" },
+        { "label": "On-demand median", "value": "$3.70", "highlight": true },
+        { "label": "Highest listing", "value": "$12.29" }
+      ],
+      "footnote": "Same chip, nearly 10x between low and high.",
+      "refs": ["gpu"]
+    },
+    { "type": "closing", "text": "Independent GPU rental prices, tracked weekly.", "cta": "Full index: link in bio" }
+  ],
+  "caption": "+90%: the H100 on-demand median has climbed from $1.95 per GPU-hour in Oct 2025 to $3.70 now.\n\nThe long view is still down from $8 in Jun 2023. Capacity Media reports AlixPartners estimating that compute rental costs fell 60–75% in 18 months, so the index tells a more mixed story for this chip.\n\nThe spread is wide: H100 listings run from $1.30 to $12.29, with the 1-year contract median at $3.26.\n\nData: Coloprice GPU index and price history, 27 Nov 2026. Sources on the last slide.\n\nAre you seeing rents rise or fall on the GPUs you buy? Tell us below. Full index: link in bio.",
+  "hashtags": ["#GPU", "#AIinfrastructure", "#datacenter"],
+  "derived": [
+    { "value": "90", "how": "3.7/1.95 - 1 = 0.897" },
+    { "value": "$1.95", "how": "as in history facts (1.95)" },
+    { "value": "$3.70", "how": "3.7 written with two decimals" },
+    { "value": "$8", "how": "history 2023-06-01 = 8" },
+    { "value": "$1.30", "how": "1.3 with two decimals" },
+    { "value": "$3.26", "how": "as in facts" },
+    { "value": "10", "how": "12.29/1.3 = 9.45, 'nearly 10x'" },
+    { "value": "1", "how": "1-year contract / 1-year" }
+  ]
+}

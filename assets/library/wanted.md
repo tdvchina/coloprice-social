@@ -14,3 +14,4 @@ Format: `YYYY-MM-DD · <slug> · <missing photo>`
 2026-11-20 · deal-sheet-nvidia-neocloud-2026-11-20 · Hut 8 River Bend / Texas AI campus, or OpenAI Abilene-type AI campus in the US
 2026-11-24 gpu-rent-check-2026-11-24: LTN Compute / Vyoma.AI Chennai data center campus, India (or Chennai / Tamil Nadu substation)
 2026-11-25 · megawatt-watch-2026-11-25 · Thailand data center campus (Bangkok / Chonburi / Rayong) or Thai transmission substation
+2026-12-01 gpu-rent-check-2026-12-01: Photo for a market-wide GPU rental story (GPU cloud campus with H100 clusters at a named provider)
