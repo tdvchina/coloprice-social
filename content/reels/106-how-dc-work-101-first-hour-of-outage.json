@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-101-first-hour-of-outage",
+  "order": 106,
+  "date": "2027-01-05",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 101,
+  "topic": "What happens in the first hour of an outage",
+  "video": "reels/how-dc-work-101-first-hour-of-outage.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "What happens in the first hour of a power outage?\n\nSecond zero: the UPS picks up the load instantly from its batteries or flywheels. Its stored energy only has to bridge the gap until the generators are running, with margin for a failed start.\nWithin roughly 10–30 seconds (EPA figures; the real interval depends on the equipment), standby generators start, and automatic transfer switches move the load from the utility feed onto the generator bus.\nAfter that, it's about fuel: as long as the tanks are refilled, generators can keep running (TechTarget). Fuel contracts and tanker logistics matter as much as the engines.\nWhen this chain breaks, it hurts: in Uptime Institute's 2025 survey, 54% of respondents said power was the cause of their most recent impactful outage, with UPS failures the most common culprit, followed by transfer switches and generators.\n\nPart 101 of How Data Centers Work. Next: why are data centers switching to lithium UPS batteries?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#outage",
+    "#backuppower",
+    "#ups",
+    "#resilience"
+  ],
+  "note": "CTA teases #102 (why are data centers switching to lithium UPS batteries) - make before its slot (3 reels/day)"
+}
