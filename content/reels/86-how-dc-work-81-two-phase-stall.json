@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-81-two-phase-stall",
+  "order": 86,
+  "date": "2027-02-22",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 81,
+  "topic": "Why did two-phase cooling stall",
+  "video": "reels/how-dc-work-81-two-phase-stall.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Why did two-phase immersion cooling stall?\n\nIn two-phase systems, servers sit in a dielectric fluid that boils right on the hot chips, then condenses on a coil and drips back. Many commercial systems relied on 3M's Novec fluorinated fluids.\nOn 20 December 2022, 3M announced it would exit PFAS manufacturing and discontinue PFAS across its portfolio by the end of 2025, including fluorinated fluids (3M News Center).\nSchneider Electric notes there is no outright ban on PFAS immersion cooling yet, but PFAS regulation plus the end of Novec production halted the growth of two-phase immersion; US operators also face PFAS reporting under TSCA.\nVendors are now working on PFAS-free fluids, for example ZutaCore has pledged to eliminate forever chemicals from its products (DCD). Single-phase immersion, where the fluid stays liquid, was not hit the same way.\n\nPart 81 of How Data Centers Work. Next: what is a rear-door heat exchanger?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#immersioncooling",
+    "#PFAS",
+    "#liquidcooling",
+    "#sustainability"
+  ],
+  "note": "CTA teases #82 (what is a rear-door heat exchanger) - make before 23 Feb"
+}

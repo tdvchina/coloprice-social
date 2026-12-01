@@ -9,7 +9,7 @@
   "topic": "Can old data centers handle AI racks",
   "video": "reels/how-dc-work-80-old-dc-ai-racks.mp4",
   "thumbOffsetMs": 2500,
-  "caption": "Can old data centers handle AI racks?\n\nMany halls were built around legacy enterprise racks that average 10–15 kW. AI training racks already run 40–100+ kW, and current GPU platforms push toward 130 kW.\nAt that density, cooling moves to liquid: direct-to-chip cold plates fed by coolant distribution units, typically 70 kW to about 2.5 MW of heat per in-row unit. Per JLL's 2026 Global Data Center Outlook, liquid cooling is expected in about 80% of new facilities.\nWeight is the other wall. A fully loaded NVIDIA GB200 NVL72 rack weighs about 1.36 tonnes, while many raised floors are rated around 1,000 kg per square meter, so AI racks often go straight on the slab or need steel reinforcement.\nThat's why an old hall usually needs new power, cooling and floor work before it can host AI, and why some operators build new instead. Figures vary by vendor and site; check the floor-loading and cooling specs.\n\nPart 80 of How Data Centers Work. Next: what is immersion cooling?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "caption": "Can old data centers handle AI racks?\n\nMany halls were built around legacy enterprise racks that average 10–15 kW. AI training racks already run 40–100+ kW, and current GPU platforms push toward 130 kW.\nAt that density, cooling moves to liquid: direct-to-chip cold plates fed by coolant distribution units, typically 70 kW to about 2.5 MW of heat per in-row unit. Per JLL's 2026 Global Data Center Outlook, liquid cooling is expected in about 80% of new facilities.\nWeight is the other wall. A fully loaded NVIDIA GB200 NVL72 rack weighs about 1.36 tonnes, while many raised floors are rated around 1,000 kg per square meter, so AI racks often go straight on the slab or need steel reinforcement.\nThat's why an old hall usually needs new power, cooling and floor work before it can host AI, and why some operators build new instead. Figures vary by vendor and site; check the floor-loading and cooling specs.\n\nPart 80 of How Data Centers Work. Next: why did two-phase cooling stall?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
   "hashtags": [
     "#datacenter",
     "#AI",
@@ -17,5 +17,5 @@
     "#gpu",
     "#infrastructure"
   ],
-  "note": "CTA teases #81 (what is immersion cooling) - make before 22 Feb"
+  "note": "CTA teases #81 (why did two-phase cooling stall) - built, order 86"
 }
