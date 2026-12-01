@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-79-who-pays-power-lines",
+  "order": 84,
+  "date": "2027-02-20",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 79,
+  "topic": "Who pays for the new power lines data centers need",
+  "video": "reels/how-dc-work-79-who-pays-power-lines.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Who pays for the new power lines data centers need?\n\nThat's one of the hottest fights in US energy. Option one: the utility adds the cost of new lines and substations to its rate base, so every customer pays a share. Option two: the data center pays upfront and gets credits later if other customers benefit.\nBy May 2026, 23 states had at least one approved tariff for very large loads, with seven more pending (Edison Electric Institute, via Columbia Law).\nIn Ohio, after regulators approved AEP Ohio's data center tariff (25 MW minimum), the utility's large-load forecast fell from about 30 GW to 13 GW, as speculative requests dropped out (Utility Dive).\nAnd in May 2026, Maryland's consumer advocates filed a complaint over sharing regional transmission costs driven by data center growth.\n\nPart 79 of How Data Centers Work. Next: can old data centers handle AI racks?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#energy",
+    "#grid",
+    "#utilities",
+    "#policy"
+  ],
+  "note": "CTA teases #80 (can old DCs handle AI racks) - make before 21 Feb"
+}
