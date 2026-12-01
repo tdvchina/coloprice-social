@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-105-nvlink",
+  "order": 110,
+  "date": "2027-01-06",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 105,
+  "topic": "What is NVLink",
+  "video": "reels/how-dc-work-105-nvlink.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "What is NVLink, and why should you care?\n\nNVLink is NVIDIA's direct GPU-to-GPU interconnect. Instead of sending data through the CPU and PCIe, GPUs exchange it directly, which is what lets many GPUs act like one big accelerator.\nFifth-generation NVLink gives each Blackwell GPU 1.8 TB/s of bidirectional bandwidth (18 links at 100 GB/s), about 14 times PCIe Gen5, according to NVIDIA.\nIn a GB200 NVL72 rack, NVLink Switch connects all 72 GPUs all-to-all in a single hop, for about 130 TB/s of aggregate GPU-to-GPU bandwidth, so the whole rack behaves like one coherent domain (NVIDIA). That scale-up network sits inside the rack; Ethernet or InfiniBand then connects racks to each other (part 104).\n\nPart 105 of How Data Centers Work. Next: what is co-packaged optics?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#nvidia",
+    "#gpu",
+    "#networking",
+    "#AI"
+  ],
+  "note": "CTA teases #106 (what is co-packaged optics) - make before its slot (3 reels/day)"
+}
