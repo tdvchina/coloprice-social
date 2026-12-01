@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-74-earthquakes",
+  "order": 79,
+  "date": "2027-02-15",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 74,
+  "topic": "How do data centers survive earthquakes",
+  "video": "reels/how-dc-work-74-earthquakes.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "How do data centers survive earthquakes?\n\nIn Japan, many data centers sit on base isolation: laminated rubber bearings between the foundation and the building. When the ground shakes, the building glides above it instead of shaking with it.\nOne Tokyo operator, NTT, says its isolation devices can reduce the impact by up to 80% (operator's claim).\nInside, every rack is anchored to the floor so equipment can't tip or walk.\nDuring the 2011 Tohoku earthquake, Japan's data centers largely stayed online, according to industry reports at the time (Data Center Knowledge, Computerworld).\n\nPart 74 of How Data Centers Work. Next: what does a data center technician do all day?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#earthquake",
+    "#japan",
+    "#engineering",
+    "#resilience"
+  ],
+  "note": "Building on bearings / shaking ground / bolts / ONLINE; CTA teases #75 (technician day) - make before 16 Feb"
+}

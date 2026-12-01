@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-76-no-windows",
+  "order": 81,
+  "date": "2027-02-17",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 76,
+  "topic": "Why do data centers have no windows",
+  "video": "reels/how-dc-work-76-no-windows.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Why do data centers have no windows?\n\nSecurity first: a window is a way in, and a way to look in. Fewer openings means fewer weak points and no line of sight to the equipment.\nHeat second: sunlight through glass adds heat that the cooling plant then has to remove, all year.\nAnd servers don't need daylight; people rarely stay long in the halls. Many sites are deliberately unmarked, with no sign on the door.\nIf a building has windows at all, they're in the offices and lobby, not the server halls.\n\nPart 76 of How Data Centers Work. Next: where is the world's biggest data center market?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#security",
+    "#architecture",
+    "#cooling",
+    "#infrastructure"
+  ],
+  "note": "CTA teases #77 (world's biggest DC market) - make before 18 Feb"
+}
