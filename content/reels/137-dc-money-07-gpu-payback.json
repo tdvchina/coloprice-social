@@ -1,0 +1,21 @@
+{
+  "slug": "dc-money-07-gpu-payback",
+  "order": 137,
+  "date": "2027-01-15",
+  "status": "ready",
+  "type": "reel",
+  "series": "Data center money",
+  "episode": 7,
+  "topic": "Can a GPU pay for itself",
+  "video": "reels/dc-money-07-gpu-payback.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Can a GPU pay for itself?\n\nCard-only math (our estimate): one Nvidia H100 sells for roughly $25,000–35,000 in market listings. The Coloprice H100 on-demand median was about $3.90 per GPU-hour in November 2026. Rented 70% of the time, that's about $24,000 a year, so the card alone pays back in roughly 1–1.5 years.\nReal life is slower: add the server, networking, power, data center space and financing, and on-demand rates move. Longer contracts trade lower prices for certainty: our 1-year contract median was about $3.26.\n\nPart 7 of Data Center Money. Next: how does money flow into data centers?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#gpu",
+    "#nvidia",
+    "#AI",
+    "#cloud",
+    "#datacenter"
+  ],
+  "note": "CTA teases next (how does money flow into data centers) - make before its slot (3 reels/day)"
+}

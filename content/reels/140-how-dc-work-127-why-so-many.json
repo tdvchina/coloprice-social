@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-127-why-so-many",
+  "order": 140,
+  "date": "2027-01-16",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 127,
+  "topic": "Why are so many data centers being built",
+  "video": "reels/how-dc-work-127-why-so-many.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Why are so many data centers being built?\n\nBecause the biggest buyers are spending at record levels. Google, Amazon, Microsoft and Meta together plan roughly $725 billion of capital spending in 2026, up about 77% from a record $410 billion in 2025 (first-quarter guidance compiled by the Financial Times). Company guidance: Amazon about $200B, Microsoft about $190B, Alphabet $180–190B, Meta $125–145B.\nDemand is showing up in contracts: Google's cloud backlog passed $460 billion. And AI sites are costly: S&P estimates $25–30 billion of capital per gigawatt, partly because memory and other components got more expensive.\nThe open question is the payoff: analysts still can't draw a clear line from this spending to returns.\n\nPart 127 of How Data Centers Work. Next: is there a data center near you?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#AI",
+    "#bigtech",
+    "#capex",
+    "#cloud"
+  ],
+  "note": "CTA teases #128 (is there a data center near you) - make before its slot (3 reels/day)"
+}

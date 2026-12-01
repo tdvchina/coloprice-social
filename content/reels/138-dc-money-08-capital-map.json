@@ -1,0 +1,21 @@
+{
+  "slug": "dc-money-08-capital-map",
+  "order": 138,
+  "date": "2027-01-15",
+  "status": "ready",
+  "type": "reel",
+  "series": "Data center money",
+  "episode": 8,
+  "topic": "How does money flow into data centers",
+  "video": "reels/dc-money-08-capital-map.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "How does money flow into data centers?\n\nPublic REITs such as Equinix and Digital Realty own data centers and rent space and power to customers. Infrastructure and private equity funds buy whole platforms, like the $40 billion Aligned deal. Banks and private credit lend for construction, secured by the leases: in Malaysia, DayOne put together an upsized financing of about $7.2 billion.\nThis is a map of who holds what, not investment advice.\n\nPart 8 of Data Center Money, the last in this series. Next in How Data Centers Work: which state has the most data centers?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#investing",
+    "#REIT",
+    "#infrastructure",
+    "#finance"
+  ],
+  "note": "CTA teases next (which state has the most data centers) - make before its slot (3 reels/day)"
+}

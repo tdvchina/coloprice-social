@@ -1,0 +1,21 @@
+{
+  "slug": "dc-money-05-rent-per-mw",
+  "order": 135,
+  "date": "2027-01-14",
+  "status": "ready",
+  "type": "reel",
+  "series": "Data center money",
+  "episode": 5,
+  "topic": "How much rent does one megawatt earn",
+  "video": "reels/dc-money-05-rent-per-mw.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "How much rent does one megawatt earn?\n\nThe Coloprice index tracks wholesale colocation prices across 23 markets: the median is about $200 per kW per month. One megawatt is 1,000 kW, so that's roughly $2.4 million a year in rent (our arithmetic).\nMarkets differ a lot: Northern Virginia sits around $173 per kW per month, Singapore around $403.\nRents have been rising: JLL says data center rental rates are up nearly 70% since 2020. In wholesale deals, electricity is usually billed on top of the rent.\n\nPart 5 of Data Center Money. Next: how long does a data center take to pay back?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#colocation",
+    "#pricing",
+    "#realestate",
+    "#investing"
+  ],
+  "note": "CTA teases next (how long to pay back) - make before its slot (3 reels/day)"
+}

@@ -1,0 +1,21 @@
+{
+  "slug": "dc-money-03-developer-math",
+  "order": 133,
+  "date": "2027-01-14",
+  "status": "ready",
+  "type": "reel",
+  "series": "Data center money",
+  "episode": 3,
+  "topic": "How do data center developers make money",
+  "video": "reels/dc-money-03-developer-math.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "How do data center developers make money?\n\nThey build at one yield and sell at a lower one. In RCLCO's model, construction costs about $10–12 million per megawatt, and a leased data center yields about 8–10% a year on that cost. Investors buy stabilized data centers at cap rates of about 5.5–6.5%.\nOur illustration (estimate): one megawatt costing $11 million and earning 9% produces about $0.99 million a year. Valued at a 6% cap rate, that's about $16.5 million, so roughly $5.5 million of value created per megawatt.\nThe risk: construction delays and higher interest rates (which push cap rates up) can erase much of that margin.\n\nPart 3 of Data Center Money. Next: what do investors pay for data centers?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#realestate",
+    "#investing",
+    "#development",
+    "#finance"
+  ],
+  "note": "CTA teases next (what do investors pay) - make before its slot (3 reels/day)"
+}

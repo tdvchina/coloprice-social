@@ -1,0 +1,21 @@
+{
+  "slug": "dc-money-04-investor-deals",
+  "order": 134,
+  "date": "2027-01-14",
+  "status": "ready",
+  "type": "reel",
+  "series": "Data center money",
+  "episode": 4,
+  "topic": "What do investors pay for data centers",
+  "video": "reels/dc-money-04-investor-deals.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "What do investors pay for data centers?\n\nThe biggest cheque so far: a consortium led by BlackRock's Global Infrastructure Partners, with MGX, agreed in October 2025 to buy Aligned Data Centers for $40 billion, the largest data center deal on record, covering about 5 GW of operating and planned capacity.\nA cleaner pricing example: Blackstone's BXDC agreed to buy 75% of 13 newly built Amazon powered shells at a $5.0 billion aggregate gross value and a 7.0% initial cap rate, with a 12-year triple-net lease to Amazon.\nWhat investors are really buying is long leases to tenants that reliably pay.\n\nPart 4 of Data Center Money. Next: how much rent does one megawatt earn?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#investing",
+    "#privateequity",
+    "#realestate",
+    "#infrastructure"
+  ],
+  "note": "CTA teases next (how much rent does a megawatt earn) - make before its slot (3 reels/day)"
+}

@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-126-states-ranking",
+  "order": 139,
+  "date": "2027-01-16",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 126,
+  "topic": "Which state has the most data centers",
+  "video": "reels/how-dc-work-126-states-ranking.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Which state has the most data centers?\n\nVirginia, still. Pew Research, using Data Center Map counts as of February 2026, puts Virginia at 685 data centers operating or planned (398 operating, 287 planned). Texas is second with 466 (296 operating, 170 planned), California third with 331, and Georgia has 235.\nVirginia also leads in planned sites, but Texas is closing the gap quickly, helped by land, power and its own grid.\nThere's no official government count, so totals differ by tracker and by whether planned sites and small server rooms are included.\n\nPart 126 of How Data Centers Work. Next: why are so many data centers being built?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#virginia",
+    "#texas",
+    "#AI",
+    "#infrastructure"
+  ],
+  "note": "CTA teases #127 (why are so many data centers being built) - make before its slot (3 reels/day)"
+}

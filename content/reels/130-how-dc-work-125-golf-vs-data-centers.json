@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-125-golf-vs-data-centers",
+  "order": 130,
+  "date": "2027-01-13",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 125,
+  "topic": "Do golf courses use more water than data centers",
+  "video": "reels/how-dc-work-125-golf-vs-data-centers.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Do golf courses use more water than data centers?\n\nIn the US, yes, for now. The Golf Course Superintendents Association of America estimates US courses use about 2.08 billion gallons of water a day for irrigation, roughly 760 billion gallons a year (our annualization).\nLawrence Berkeley National Laboratory estimated US data centers used about 17 billion gallons directly for cooling in 2023, plus roughly 211 billion gallons indirectly through the power plants that supply their electricity.\nSo golf still uses several times more, even counting the power plants. But data center demand is growing fast, and water stress is local: one big site can matter a lot in a dry region.\n\nPart 125 of How Data Centers Work. Next, a new series: who makes money on data centers?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#water",
+    "#golf",
+    "#sustainability",
+    "#AI"
+  ],
+  "note": "CTA teases #126 (new series: data center money) - make before its slot (3 reels/day)"
+}

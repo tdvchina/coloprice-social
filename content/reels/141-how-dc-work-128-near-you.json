@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-128-near-you",
+  "order": 141,
+  "date": "2027-01-16",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 128,
+  "topic": "Is there a data center near you",
+  "video": "reels/how-dc-work-128-near-you.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Is there a data center near you?\n\nProbably closer than you think. The Coloprice catalog tracks 6,176 data centers in 184 countries. The US has the most in our catalog (1,355), followed by India (316) and Germany (274).\nThey're easy to miss: most look like large windowless warehouses with high fences, rows of backup generators and often their own substation.\nTo find the nearest one, search the map on coloprice.com: each facility page shows the operator, location, power and certifications where known.\n\nPart 128 of How Data Centers Work. More soon: follow for the next series.\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#map",
+    "#colocation",
+    "#infrastructure",
+    "#AI"
+  ],
+  "note": "CTA teases #129 (none (series pause)) - make before its slot (3 reels/day)"
+}
