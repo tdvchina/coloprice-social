@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-47-desert",
+  "order": 52,
+  "date": "2027-01-19",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 47,
+  "topic": "Why build data centers in the desert",
+  "video": "reels/how-dc-work-47-desert.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Why build data centers in the desert?\n\nLand is cheap and huge: one planned Phoenix campus covers 1,700 acres. In West Texas, the Abilene AI campus is built for 1.2 GW across eight buildings.\nThe catch is water. Abilene cools its chips with a closed loop: filled once with roughly a million gallons, then recirculated instead of evaporated.\nAnd since April 2026, Phoenix's Ordinance 26-09 requires a Special Use Authorization with detailed water plans before a data center is built.\n\nPart 47 of How Data Centers Work. Next: why does a data center need its own substation?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#phoenix",
+    "#texas",
+    "#water",
+    "#ai"
+  ],
+  "note": "Desert landscape design"
+}

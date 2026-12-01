@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-46-hot-cold-aisle",
+  "order": 51,
+  "date": "2027-01-18",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 46,
+  "topic": "Why is one aisle freezing and the next one hot",
+  "video": "reels/how-dc-work-46-hot-cold-aisle.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Why is one aisle freezing and the next one hot?\n\nServers pull cool air in through the front and push hot air out the back. So racks are lined up front to front across a cold aisle, and back to back across a hot aisle.\nThe cold side is held around 18–27 °C, ASHRAE's recommended inlet range; the hot side often runs above 35 °C.\nAdd doors and a roof (containment) and hot and cold air can't mix, so the cooling plant wastes far less energy.\n\nPart 46 of How Data Centers Work. Next: why build data centers in the desert?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#cooling",
+    "#hotaisle",
+    "#coldaisle",
+    "#ashrae"
+  ],
+  "note": "Cross-section airflow design"
+}

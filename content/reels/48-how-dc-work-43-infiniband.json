@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-43-infiniband",
+  "order": 48,
+  "date": "2027-01-15",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 43,
+  "topic": "Why do AI clusters need InfiniBand",
+  "video": "reels/how-dc-work-43-infiniband.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Why do AI clusters need InfiniBand?\n\nTraining splits one model across thousands of GPUs, and after every step they all swap results. The whole cluster moves at the speed of its slowest link, so the network matters as much as the chips.\nInfiniBand moves data straight from GPU memory to GPU memory; NVIDIA's Quantum-X800 switches run 800 Gb/s per port.\nInside a single NVIDIA GB200 NVL72 rack, over 5,000 copper cables (about 2 miles) link 72 GPUs. Between racks, the fabric is InfiniBand or AI-tuned Ethernet: Meta built two 24K-GPU clusters, one of each.\n\nPart 43 of How Data Centers Work. Next: how often do AI GPUs break?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#infiniband",
+    "#aicluster",
+    "#datacenter",
+    "#nvidia",
+    "#networking"
+  ],
+  "note": "Answers CTA of #42 and DC101-5; network-graph design"
+}
