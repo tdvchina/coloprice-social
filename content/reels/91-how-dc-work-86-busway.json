@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-86-busway",
+  "order": 91,
+  "date": "2026-12-31",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 86,
+  "topic": "What is a busway and why use it",
+  "video": "reels/how-dc-work-86-busway.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "What is a busway, and why use it?\n\nA track busway is an overhead power rail that runs above the rows of racks. Plug-in tap-off boxes drop power down to each rack, instead of a separate cable (a \"whip\") running from a panel to every rack.\nVendors highlight flexibility: the backbone goes in first and tap-offs are added or moved as racks change, without working on live panels or scheduling an outage (Starline/Legrand). Starline lists its track busway from 40 to 1,250 amps.\nGetting cables out from under a raised floor also keeps cooling airflow unobstructed, and busway has a lower voltage drop than cable and conduit (Eaton).\nCost-savings claims come mostly from vendors, so compare full installed cost for your layout.\n\nPart 86 of How Data Centers Work. Next: why is AI moving to 800-volt DC?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#power",
+    "#electrical",
+    "#infrastructure",
+    "#colocation"
+  ],
+  "note": "CTA teases #87 (why is AI moving to 800-volt DC) - make before its slot (3 reels/day)"
+}

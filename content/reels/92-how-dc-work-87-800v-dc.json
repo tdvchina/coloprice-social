@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-87-800v-dc",
+  "order": 92,
+  "date": "2026-12-31",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 87,
+  "topic": "Why is AI moving to 800-volt DC",
+  "video": "reels/how-dc-work-87-800v-dc.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Why is AI moving to 800-volt DC?\n\nToday's AI racks distribute power inside the rack at 54 V DC. NVIDIA estimates that for a single 1 MW rack this would need up to 200 kg of copper busbar.\nAt 800 V DC, NVIDIA says the same conductor carries about 85% more power than at 415 V AC. Its design converts 13.8 kV grid power to 800 V DC at the facility perimeter and removes rack-level AC/DC power shelves.\nNVIDIA's roadmap covers racks from 100 kW to 1 MW on the same infrastructure, with full-scale 800 V DC data centers expected alongside its Kyber rack systems in 2027. These are NVIDIA's targets and estimates; partners like Vertiv and Eaton are building the ecosystem.\n\nPart 87 of How Data Centers Work. Next: what is a solid-state transformer?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#AI",
+    "#power",
+    "#nvidia",
+    "#infrastructure"
+  ],
+  "note": "CTA teases #88 (what is a solid-state transformer) - make before its slot (3 reels/day)"
+}
