@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-118-commissioning",
+  "order": 123,
+  "date": "2027-01-10",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 118,
+  "topic": "How is a new data center tested before go-live",
+  "video": "reels/how-dc-work-118-commissioning.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "How is a new data center tested before go-live?\n\nThe process is called commissioning, and it's usually described in five levels.\nL1 is factory acceptance testing: generators, UPS units and switchgear are tested before they ship. L2 checks them again after delivery and installation on site. L3 is start-up and pre-functional checks, and L4 is functional performance testing of each system on its own.\nL5, the integrated systems test, runs everything together and includes failure scenarios such as a simulated blackout: the UPS has to carry the load and the generators have to start as designed.\nSince there are no customer servers yet, load banks stand in for them, producing the heat and power draw of IT equipment so the system can be tested at high load, up to 100%.\n\nPart 118 of How Data Centers Work. Next: what is rack-scale integration?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#commissioning",
+    "#engineering",
+    "#construction",
+    "#infrastructure"
+  ],
+  "note": "CTA teases #119 (what is rack-scale integration) - make before its slot (3 reels/day)"
+}

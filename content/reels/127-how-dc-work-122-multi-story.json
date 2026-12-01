@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-122-multi-story",
+  "order": 127,
+  "date": "2027-01-12",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 122,
+  "topic": "Why are data centers going multi-story",
+  "video": "reels/how-dc-work-122-multi-story.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Why are data centers going multi-story?\n\nMost data centers are wide one- or two-story boxes. But near big cities, land with enough power and fiber is scarce, and that is pushing designs from broad single-story buildings toward compact multi-story ones (CoStar).\nSingapore is the classic case: Meta designed an 11-story data center there, and operators such as Digital Realty and Singtel run multi-story sites. In Manhattan, the 32-story former Verizon building was converted into a data center.\nGoing up is hard: every floor must carry heavy racks plus its own power and cooling equipment, and moving heat and heavy gear vertically costs more. So operators stack up where land is expensive and spread out where it's cheap.\n\nPart 122 of How Data Centers Work. Next: how many jobs does a data center create?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#architecture",
+    "#singapore",
+    "#realestate",
+    "#infrastructure"
+  ],
+  "note": "CTA teases #123 (how many jobs does a data center create) - make before its slot (3 reels/day)"
+}

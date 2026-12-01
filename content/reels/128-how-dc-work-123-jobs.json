@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-123-jobs",
+  "order": 128,
+  "date": "2027-01-12",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 123,
+  "topic": "How many jobs does a data center create",
+  "video": "reels/how-dc-work-123-jobs.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "How many jobs does a data center create?\n\nMostly during construction. Virginia's legislative research commission (JLARC, 2024) used the example of a 250,000 sq ft facility: up to about 1,500 workers on site at peak construction over 12–18 months, then about 50 permanent on-site jobs, roughly half of them contractors.\nProject announcements show the same pattern: one Nevada campus announced 4,242 construction jobs and 73 permanent ones. State-level counts are less extreme but still lopsided: Georgia reported about 28,350 construction jobs against 5,471 permanent operations jobs.\nSo builders outnumber permanent staff roughly 5 to 30 times, depending on the project and how jobs are counted (direct vs. contractors vs. indirect). Bigger claims usually include indirect and supply-chain jobs.\n\nPart 123 of How Data Centers Work. Next: are data centers bad for the environment?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#jobs",
+    "#economy",
+    "#construction",
+    "#AI"
+  ],
+  "note": "CTA teases #124 (are data centers bad for the environment) - make before its slot (3 reels/day)"
+}

@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-120-ai-server-odms",
+  "order": 125,
+  "date": "2027-01-11",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 120,
+  "topic": "Who actually builds AI servers",
+  "video": "reels/how-dc-work-120-ai-server-odms.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Who actually builds AI servers?\n\nNvidia designs the chips and the reference systems, but most AI servers and racks are assembled by contract manufacturers known as ODMs (original design manufacturers), most of them Taiwanese.\nFoxconn is the biggest: its chairman has said the company holds more than 40% of the AI server market. One brokerage channel survey (reported by TechNews) counted about 3,700 AI racks shipped by Foxconn in April 2026, ahead of Quanta at about 2,100 and Wistron at about 1,300–1,400. These are survey estimates for one month, not official full-year shares.\nSo the same Nvidia chips can come out of different factories, and which ODM a cloud uses shapes lead times, rack testing and support.\n\nPart 120 of How Data Centers Work. Next: why are raised floors disappearing?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#AI",
+    "#servers",
+    "#foxconn",
+    "#supplychain"
+  ],
+  "note": "CTA teases #121 (why are raised floors disappearing) - make before its slot (3 reels/day)"
+}
