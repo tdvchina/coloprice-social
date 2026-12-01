@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-115-capacity-prices",
+  "order": 120,
+  "date": "2027-01-09",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 115,
+  "topic": "Why did grid capacity prices jump 9x",
+  "video": "reels/how-dc-work-115-capacity-prices.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Why did grid capacity prices jump 9×?\n\nPJM, the largest US grid operator, runs a capacity auction: it pays power plants to be available when demand peaks, years in advance.\nFor the 2024/25 delivery year that price cleared at $28.92 per MW-day. For 2025/26 it cleared at $269.92, about nine times higher. The next two auctions (2026/27 and 2027/28) cleared at the price cap, $333.44 per MW-day for 2027/28; PJM says that without the cap it would have been close to $530.\nThe driver is load growth: PJM attributes nearly 5,100 MW of the 5,250 MW rise in its 2027/28 peak forecast to data centers, and the 2027/28 auction fell short of the reliability target for the first time.\n\nPart 115 of How Data Centers Work. Next: what is a large-load tariff?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#powergrid",
+    "#energy",
+    "#electricity",
+    "#AI"
+  ],
+  "note": "CTA teases #116 (what is a large-load tariff) - make before its slot (3 reels/day)"
+}
