@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-96-ai-rack-cost",
+  "order": 101,
+  "date": "2027-01-03",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 96,
+  "topic": "How much does one AI rack cost",
+  "video": "reels/how-dc-work-96-ai-rack-cost.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "How much does one AI rack cost?\n\nNVIDIA doesn't publish list prices for its rack-scale systems, so all figures here are analyst estimates and real deals vary by buyer and configuration.\nA GB200 NVL72 rack (72 Blackwell GPUs) is commonly estimated at about $3 million: Wolfe Research put it near $3 million (January 2026), and SemiAnalysis estimated $3.1 million for a typical hyperscaler, about $3.9 million with networking and storage (August 2025).\nThe newer GB300 NVL72 is estimated at roughly $4 million or more (Wolfe Research: ~$4.3M), and Morgan Stanley reportedly estimates a Vera Rubin NVL72 rack at around $7.8 million (Tom's Hardware).\nThat's before the building, power and cooling needed to run it.\n\nPart 96 of How Data Centers Work. Next: how do neoclouds pay for all those GPUs?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#AI",
+    "#gpu",
+    "#nvidia",
+    "#infrastructure"
+  ],
+  "note": "CTA teases #97 (how do neoclouds pay for all those GPUs) - make before its slot (3 reels/day)"
+}

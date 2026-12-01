@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-95-cool-1000w-chip",
+  "order": 100,
+  "date": "2027-01-03",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 95,
+  "topic": "How do you cool a 1000-watt chip",
+  "video": "reels/how-dc-work-95-cool-1000w-chip.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "How do you cool a 1,000-watt chip?\n\nNVIDIA's B200 GPU is rated at about 1 kW and the GB200 at about 1.2 kW, while Blackwell Ultra parts such as the GB300 push toward roughly 1.4 kW (Naddod; final specs vary by configuration).\nAt those power levels, air cooling is close to impossible within a standard rack-mount form factor (Tom's Hardware), and NVIDIA's top Blackwell systems are designed for liquid cooling. GB300 boards give each GPU its own liquid cold plate rather than one large shared plate (Naddod).\nAt rack level, Vertiv's guidance puts air cooling as viable below about 20 kW per rack, hybrid air-liquid between 20 and 75 kW, and direct liquid cooling as the only option above 75 kW.\n\nPart 95 of How Data Centers Work. Next: how much does one AI server cost?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#gpu",
+    "#liquidcooling",
+    "#nvidia",
+    "#AI"
+  ],
+  "note": "CTA teases #96 (how much does one AI server cost) - make before its slot (3 reels/day)"
+}

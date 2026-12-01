@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-92-fuel-cells",
+  "order": 97,
+  "date": "2027-01-02",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 92,
+  "topic": "Why are data centers turning to fuel cells",
+  "video": "reels/how-dc-work-92-fuel-cells.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Why are data centers turning to fuel cells?\n\nSolid-oxide fuel cells, like Bloom Energy's, turn natural gas, biogas or hydrogen directly into electricity without combustion, with low local air emissions, minimal water use and quiet operation (Bloom Energy).\nThe main driver is speed to power: grid connections can take years, so developers treat on-site generation as part of the plan. Oracle expanded its arrangement with Bloom to as much as 2.8 GW of fuel cells, with an initial 1.2 GW contracted (The Register). In November 2026, NTT DATA agreed to deploy 900 MW of Bloom fuel cells across data center projects, with initial shipments in 2027 (NTT DATA).\nThe catch: fuel cells can be expensive to deploy, and most deal sizes are company-reported.\n\nPart 92 of How Data Centers Work. Next: why are gas turbines sold out?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#fuelcells",
+    "#energy",
+    "#AI",
+    "#onsitepower"
+  ],
+  "note": "CTA teases #93 (why are gas turbines sold out) - make before its slot (3 reels/day)"
+}
