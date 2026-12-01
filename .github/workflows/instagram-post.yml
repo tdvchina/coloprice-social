@@ -4,9 +4,9 @@ name: Instagram post
 # scripts/lib/limits.mjs (guarded twice: the guard step below + inside the publishers). No Claude here: deterministic node.
 on:
   schedule:
-    # Every day (29.11.2026: at least one post a day, ramp to 3/day later). Slot runs at 10:07, 15:07, 20:07
+    # Every day (01.12.2026: 3 reels + 1 carousel a day). Slot runs at 08:07, 12:07, 16:07, 20:07
     # Asia/Bangkok; config/limits.json (perDay + slots) decides which of them may post — the rest are no-ops.
-    - cron: '7 3,8,13 * * *'
+    - cron: '7 1,5,9,13 * * *'
   workflow_dispatch:
     inputs:
       dry_run:
