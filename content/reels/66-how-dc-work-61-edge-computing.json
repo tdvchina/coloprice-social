@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-61-edge-computing",
+  "order": 66,
+  "date": "2027-02-02",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 61,
+  "topic": "What is edge computing",
+  "video": "reels/how-dc-work-61-edge-computing.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "What is edge computing?\n\nBig cloud campuses can sit hundreds or even thousands of kilometers from you, and light in fiber covers only about 200 km per millisecond one way, before any routing or processing.\nEdge sites are small data centers placed close to users: in cities, at network hubs, even inside telecom buildings.\nNetflix's Open Connect program goes further, placing its own cache servers inside internet providers so shows start instantly.\nLess distance means faster games, video and factory automation.\n\nPart 61 of How Data Centers Work. Next: what is dark fiber, and who rents it?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#edgecomputing",
+    "#latency",
+    "#datacenter",
+    "#cdn",
+    "#networking"
+  ],
+  "note": "Map: far cloud vs near edge, ISP cache"
+}
