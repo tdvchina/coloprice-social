@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-58-solar-alone",
+  "order": 63,
+  "date": "2027-01-30",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 58,
+  "topic": "Can a data center run on solar alone",
+  "video": "reels/how-dc-work-58-solar-alone.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Can a data center run on solar alone?\n\nServers need power 24/7; the sun only works days. Over a year, utility solar typically delivers only about a quarter of its rated output.\nRough math (estimate): 100 MW of servers needs on the order of 400 MW of panels, plus about 1.4 GWh of batteries to ride through ~14 dark hours, and more for cloudy weeks.\nThat's why most operators pair solar with grid power, gas or nuclear, and buy clean energy through long-term contracts.\n\nPart 58 of How Data Centers Work. Next: what happens when a GPU gets too hot?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#solar",
+    "#datacenter",
+    "#energy",
+    "#batteries",
+    "#renewables"
+  ],
+  "note": "24h solar curve / panels x4 / batteries / mix"
+}

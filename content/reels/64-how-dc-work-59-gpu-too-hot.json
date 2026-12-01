@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-59-gpu-too-hot",
+  "order": 64,
+  "date": "2027-01-31",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 59,
+  "topic": "What happens when a GPU gets too hot",
+  "video": "reels/how-dc-work-59-gpu-too-hot.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "What happens when a GPU gets too hot?\n\nA Blackwell-class AI GPU can draw around 1,000 W, and almost all of it turns into heat on a chip smaller than your palm.\nWhen it hits its temperature limit, it lowers its clock speed to cool down: thermal throttling.\nIn synchronous training, one throttled GPU can slow the whole cluster, because everyone waits for the slowest chip.\nIf it still runs too hot, it shuts itself down to avoid damage. That's why AI racks moved to liquid cooling.\n\nPart 59 of How Data Centers Work. Next: what's inside one AI server tray?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#gpu",
+    "#ai",
+    "#datacenter",
+    "#cooling",
+    "#nvidia"
+  ],
+  "note": "Heat-map chip / thermometer + clock gauge / cluster / shutdown"
+}

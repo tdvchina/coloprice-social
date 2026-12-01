@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-57-two-power-cords",
+  "order": 62,
+  "date": "2027-01-29",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 57,
+  "topic": "Why does every server have two power cords",
+  "video": "reels/how-dc-work-57-two-power-cords.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Why does every server have two power cords?\n\nInside are two power supplies, and either one can run the server alone.\nOne cord goes to power feed A, the other to feed B, and A and B run through separate UPS batteries, switchgear and breakers (a 2N design).\nIf feed A fails, or is shut down for maintenance, the server doesn't even notice.\nThe catch: each feed is kept under about half loaded, so it can take the whole load when its twin drops.\n\nPart 57 of How Data Centers Work. Next: can a data center run on solar alone?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#redundancy",
+    "#power",
+    "#uptime",
+    "#colocation"
+  ],
+  "note": "A/B feed diagram with failover"
+}
