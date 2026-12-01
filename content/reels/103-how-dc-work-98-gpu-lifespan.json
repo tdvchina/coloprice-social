@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-98-gpu-lifespan",
+  "order": 103,
+  "date": "2027-01-04",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 98,
+  "topic": "How long does an AI GPU really last",
+  "video": "reels/how-dc-work-98-gpu-lifespan.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "How long does an AI GPU really last?\n\nOn the books, longer than you might think. Microsoft and Alphabet depreciate servers over six years; Meta moved to 5.5 years in 2025, while Amazon went back to five years in 2025 (company filings via SiliconANGLE).\nCritics such as Michael Burry argue the economic life of AI GPUs is closer to two to three years, which would mean profits are overstated today. Defenders, including Nvidia and CoreWeave, point out that most customer contracts run about five years and that older A100 and H100 units keep their value: an H100 system in its third year was resold for about 45% of the price of a new one.\nThe pressure is real, though: H100 rental rates fell from over $8 an hour in 2023 to $1–2 an hour by late 2024 at auction prices. The honest answer is that nobody has a full cycle of data yet.\n\nPart 98 of How Data Centers Work. Next: training vs inference, why different chips?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#gpu",
+    "#AI",
+    "#finance",
+    "#nvidia"
+  ],
+  "note": "CTA teases #99 (training vs inference, why different chips) - make before its slot (3 reels/day)"
+}

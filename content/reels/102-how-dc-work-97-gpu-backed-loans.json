@@ -1,0 +1,21 @@
+{
+  "slug": "how-dc-work-97-gpu-backed-loans",
+  "order": 102,
+  "date": "2027-01-03",
+  "status": "ready",
+  "type": "reel",
+  "series": "How data centers work",
+  "episode": 97,
+  "topic": "How do neoclouds pay for GPUs",
+  "video": "reels/how-dc-work-97-gpu-backed-loans.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "How do neoclouds pay for all those GPUs?\n\nMostly with debt. GPU clouds (neoclouds) raise asset-backed loans through special-purpose vehicles that pledge the GPUs as collateral, together with the service contracts from customers that will pay for them (Wing VC; Quartz).\nThe customer matters more than the borrower: debt can earn investment-grade ratings when the contract is with a highly rated buyer. CoreWeave's $8.5 billion loan in 2026, the largest chip-backed deal of its kind, was backed by contracts with Meta worth at least $19 billion (Bloomberg).\nMore than $20 billion of GPU-backed facilities have been announced across the sector. Smaller neoclouds without an investment-grade customer face much wider pricing.\n\nPart 97 of How Data Centers Work. Next: how long does an AI GPU really last?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#gpu",
+    "#AI",
+    "#finance",
+    "#neocloud"
+  ],
+  "note": "CTA teases #98 (how long does an AI GPU really last) - make before its slot (3 reels/day)"
+}
