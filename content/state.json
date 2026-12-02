@@ -305,6 +305,15 @@
       "publishedAt": "2026-12-02T09:25:05.463Z",
       "bangkokDate": "2026-12-02",
       "mentionsDomain": false
+    },
+    "gpu-rent-check-2026-12-01": {
+      "id": "18132577981919736",
+      "permalink": "https://www.instagram.com/p/Dgcp1FAmvuN/",
+      "format": "gpu-rent-check",
+      "topic": "GPU Rent Check: H100 on-demand median up 90% from Oct 2025 low, vs AlixPartners 'rents fell 60-75%'",
+      "publishedAt": "2026-12-02T13:23:47.120Z",
+      "bangkokDate": "2026-12-02",
+      "mentionsDomain": false
     }
   },
   "skipped": {},
