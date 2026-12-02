@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T02:39:16.947Z",
+ "generated": "2026-12-02T02:38:58.016Z",
  "base": "https://coloprice.com",
  "mode": "remote",
  "license": "Coloprice data: CC BY 4.0 (own data). Read-only snapshot.",
@@ -1302,14 +1302,14 @@
    "citeAs": "Coloprice pipeline tracker",
    "url": "https://coloprice.com/data/data-center-pipeline.csv",
    "page": "https://coloprice.com/pipeline/",
-   "asOf": "2026-12-01",
+   "asOf": "2026-12-02",
    "note": "Coloprice — Data Center Construction Pipeline · published capacity only · CC BY 4.0 · cite coloprice.com/pipeline/",
    "rows": [
     {
      "level": "total",
      "name": "World",
-     "projects": 629,
-     "underConstructionMw": 53531,
+     "projects": 632,
+     "underConstructionMw": 54130,
      "announcedMw": 51525
     },
     {
@@ -1385,8 +1385,15 @@
     {
      "level": "country",
      "name": "Brazil",
-     "projects": 21,
-     "underConstructionMw": 1094,
+     "projects": 22,
+     "underConstructionMw": 1310,
+     "announcedMw": 0
+    },
+    {
+     "level": "country",
+     "name": "Finland",
+     "projects": 5,
+     "underConstructionMw": 1038,
      "announcedMw": 0
     },
     {
@@ -1395,13 +1402,6 @@
      "projects": 13,
      "underConstructionMw": 682,
      "announcedMw": 350
-    },
-    {
-     "level": "country",
-     "name": "Finland",
-     "projects": 4,
-     "underConstructionMw": 1015,
-     "announcedMw": 0
     },
     {
      "level": "country",
@@ -1451,6 +1451,13 @@
      "projects": 11,
      "underConstructionMw": 82,
      "announcedMw": 305
+    },
+    {
+     "level": "country",
+     "name": "Mexico",
+     "projects": 4,
+     "underConstructionMw": 362,
+     "announcedMw": 0
     },
     {
      "level": "country",
@@ -1678,13 +1685,6 @@
     },
     {
      "level": "country",
-     "name": "Mexico",
-     "projects": 3,
-     "underConstructionMw": 2,
-     "announcedMw": 0
-    },
-    {
-     "level": "country",
      "name": "Guyana",
      "projects": 1,
      "underConstructionMw": 0,
@@ -1802,7 +1802,7 @@
    "citeAs": "Coloprice M&A tracker",
    "url": "https://coloprice.com/data/transactions.csv",
    "page": "https://coloprice.com/transactions/",
-   "asOf": "2026-12-01",
+   "asOf": "2026-12-02",
    "deals": [
     {
      "target": "Aligned Data Centers",
@@ -2049,8 +2049,20 @@
    "citeAs": "Coloprice incident database",
    "url": "https://coloprice.com/data/data-center-incidents.csv",
    "page": "https://coloprice.com/incidents/",
-   "asOf": "2026-11-17",
+   "asOf": "2026-12-01",
    "recent": [
+    {
+     "date": "2026-11-26",
+     "title": "Cloudflare Dashboard and API disrupted for about two hours",
+     "operator": "Cloudflare",
+     "location": "Global",
+     "cause": "unknown",
+     "durationHours": 2.2,
+     "source": {
+      "label": "Cloudflare Status — Cloudflare Dashboard and Cloudflare API service issues",
+      "url": "https://www.cloudflarestatus.com/incidents/xiqj67vl5pqm"
+     }
+    },
     {
      "date": "2026-11-12",
      "title": "Microsoft 365 outage disrupts Exchange Online, Teams, SharePoint and Copilot worldwide",
@@ -2218,21 +2230,9 @@
       "label": "Google Cloud Service Health — incident summary",
       "url": "https://status.cloud.google.com/summary"
      }
-    },
-    {
-     "date": "2026-08-31",
-     "title": "Microsoft 365: authentication-configuration fault disrupts Exchange Online, Teams, SharePoint and Defender XDR for multiple days",
-     "operator": "Microsoft",
-     "location": "Global (Microsoft 365 cloud services)",
-     "cause": "",
-     "durationHours": null,
-     "source": {
-      "label": "Microsoft 365 Status (official) — incident update",
-      "url": "https://x.com/MSFT365Status/status/2094455556454920701"
-     }
     }
    ],
-   "total": 142
+   "total": 143
   },
   "capacityWatch": {
    "title": "Coloprice Capacity Watch (public MW statements)",
@@ -2447,11 +2447,11 @@
    "url": "https://coloprice.com/data/operator-rankings.json",
    "page": "https://coloprice.com/companies/",
    "license": "CC BY 4.0 — free to use with a visible link to https://coloprice.com",
-   "asOf": "2026-11-30",
+   "asOf": "2026-12-01",
    "method": "Counts of facilities tracked in the Coloprice catalogue per operator (one company = one canonical name; joint ventures counted separately). MW = sum of published capacity only; mwCount = how many of the operator’s sites publish MW.",
    "totals": {
-    "operators": 2323,
-    "facilities": 6186,
+    "operators": 2324,
+    "facilities": 6189,
     "countries": 184
    },
    "global": {
@@ -2523,8 +2523,8 @@
       "page": "https://coloprice.com/providers/cologix/",
       "facilities": 49,
       "countries": 2,
-      "mw": 121,
-      "mwCount": 7
+      "mw": 124,
+      "mwCount": 8
      },
      {
       "rank": 8,
@@ -3137,8 +3137,8 @@
     },
     "brazil": {
      "countryName": "Brazil",
-     "facilities": 245,
-     "operatorsTotal": 126,
+     "facilities": 246,
+     "operatorsTotal": 127,
      "page": "https://coloprice.com/companies/brazil/",
      "operators": [
       {
@@ -3495,8 +3495,8 @@
        "slug": "cologix",
        "page": "https://coloprice.com/providers/cologix/",
        "facilities": 23,
-       "mw": 65,
-       "mwCount": 3,
+       "mw": 68,
+       "mwCount": 4,
        "cities": 7
       },
       {
@@ -3949,8 +3949,8 @@
     },
     "mexico": {
      "countryName": "Mexico",
-     "facilities": 72,
-     "operatorsTotal": 35,
+     "facilities": 73,
+     "operatorsTotal": 36,
      "page": "https://coloprice.com/companies/mexico/",
      "operators": [
       {
@@ -5165,6 +5165,64 @@
       }
      ]
     },
+    "finland": {
+     "countryName": "Finland",
+     "facilities": 33,
+     "operatorsTotal": 19,
+     "page": "https://coloprice.com/companies/finland/",
+     "operators": [
+      {
+       "rank": 1,
+       "name": "Elisa",
+       "slug": "elisa",
+       "page": "https://coloprice.com/providers/elisa/",
+       "facilities": 6,
+       "mw": 10,
+       "mwCount": 1,
+       "cities": 4
+      },
+      {
+       "rank": 2,
+       "name": "Equinix",
+       "slug": "equinix",
+       "page": "https://coloprice.com/providers/equinix/",
+       "facilities": 5,
+       "mw": 0,
+       "mwCount": 0,
+       "cities": 3
+      },
+      {
+       "rank": 3,
+       "name": "atNorth",
+       "slug": "atnorth",
+       "page": "https://coloprice.com/providers/atnorth/",
+       "facilities": 3,
+       "mw": 472,
+       "mwCount": 3,
+       "cities": 2
+      },
+      {
+       "rank": 4,
+       "name": "DNA Oyj",
+       "slug": "dna-oyj",
+       "page": "https://coloprice.com/providers/dna-oyj/",
+       "facilities": 2,
+       "mw": 0,
+       "mwCount": 0,
+       "cities": 2
+      },
+      {
+       "rank": 5,
+       "name": "GleSYS",
+       "slug": "glesys",
+       "page": "https://coloprice.com/providers/glesys/",
+       "facilities": 2,
+       "mw": 0,
+       "mwCount": 0,
+       "cities": 2
+      }
+     ]
+    },
     "belgium": {
      "countryName": "Belgium",
      "facilities": 32,
@@ -5220,64 +5278,6 @@
        "mw": 0,
        "mwCount": 0,
        "cities": 1
-      }
-     ]
-    },
-    "finland": {
-     "countryName": "Finland",
-     "facilities": 32,
-     "operatorsTotal": 18,
-     "page": "https://coloprice.com/companies/finland/",
-     "operators": [
-      {
-       "rank": 1,
-       "name": "Elisa",
-       "slug": "elisa",
-       "page": "https://coloprice.com/providers/elisa/",
-       "facilities": 6,
-       "mw": 10,
-       "mwCount": 1,
-       "cities": 4
-      },
-      {
-       "rank": 2,
-       "name": "Equinix",
-       "slug": "equinix",
-       "page": "https://coloprice.com/providers/equinix/",
-       "facilities": 5,
-       "mw": 0,
-       "mwCount": 0,
-       "cities": 3
-      },
-      {
-       "rank": 3,
-       "name": "atNorth",
-       "slug": "atnorth",
-       "page": "https://coloprice.com/providers/atnorth/",
-       "facilities": 3,
-       "mw": 472,
-       "mwCount": 3,
-       "cities": 2
-      },
-      {
-       "rank": 4,
-       "name": "DNA Oyj",
-       "slug": "dna-oyj",
-       "page": "https://coloprice.com/providers/dna-oyj/",
-       "facilities": 2,
-       "mw": 0,
-       "mwCount": 0,
-       "cities": 2
-      },
-      {
-       "rank": 5,
-       "name": "GleSYS",
-       "slug": "glesys",
-       "page": "https://coloprice.com/providers/glesys/",
-       "facilities": 2,
-       "mw": 0,
-       "mwCount": 0,
-       "cities": 2
       }
      ]
     },
@@ -7245,14 +7245,14 @@
     }
    },
    "facts": [
-    "Catalogue: 2323 operators, 6186 facilities in 184 countries (as of 2026-11-30)",
+    "Catalogue: 2324 operators, 6189 facilities in 184 countries (as of 2026-12-01)",
     "Largest by tracked facilities — #1 Equinix: 269 tracked facilities in 37 countries, 125 MW published (5 of 269 sites publish MW)",
     "Largest by tracked facilities — #2 Digital Realty: 231 tracked facilities in 29 countries, 290 MW published (13 of 231 sites publish MW)",
     "Largest by tracked facilities — #3 NTT Global Data Centers: 82 tracked facilities in 17 countries, 1,756 MW published (64 of 82 sites publish MW)",
     "Largest by tracked facilities — #4 DataBank: 76 tracked facilities in 2 countries, 1,023 MW published (76 of 76 sites publish MW)",
     "Largest by tracked facilities — #5 EdgeConneX: 56 tracked facilities in 16 countries, 575 MW published (26 of 56 sites publish MW)",
     "Largest by tracked facilities — #6 STACK Infrastructure: 49 tracked facilities in 11 countries, 5,673 MW published (48 of 49 sites publish MW)",
-    "Largest by tracked facilities — #7 Cologix: 49 tracked facilities in 2 countries, 121 MW published (7 of 49 sites publish MW)",
+    "Largest by tracked facilities — #7 Cologix: 49 tracked facilities in 2 countries, 124 MW published (8 of 49 sites publish MW)",
     "Largest by tracked facilities — #8 Iron Mountain: 48 tracked facilities in 7 countries, 1,000 MW published (44 of 48 sites publish MW)",
     "Largest by tracked facilities — #9 Colt DCS: 48 tracked facilities in 13 countries, 969 MW published (26 of 48 sites publish MW)",
     "Largest by tracked facilities — #10 QTS Data Centers: 46 tracked facilities in 2 countries, 2,513 MW published (25 of 46 sites publish MW)",
@@ -7281,11 +7281,11 @@
     "Germany (274 facilities, top 5) — #3 Equinix: 13 tracked facilities in undefined countries",
     "Germany (274 facilities, top 5) — #4 NTT Global Data Centers: 9 tracked facilities in undefined countries, 196 MW published (8 of 9 sites publish MW)",
     "Germany (274 facilities, top 5) — #5 Colt DCS: 9 tracked facilities in undefined countries, 174 MW published (4 of 9 sites publish MW)",
-    "Brazil (245 facilities, top 5) — #1 Ascenty (Digital Realty): 30 tracked facilities in undefined countries, 475 MW published (28 of 30 sites publish MW)",
-    "Brazil (245 facilities, top 5) — #2 Scala Data Centers: 20 tracked facilities in undefined countries, 254 MW published (17 of 20 sites publish MW)",
-    "Brazil (245 facilities, top 5) — #3 BR.Digital: 12 tracked facilities in undefined countries",
-    "Brazil (245 facilities, top 5) — #4 Elea Data Centers: 10 tracked facilities in undefined countries, 26 MW published (7 of 10 sites publish MW)",
-    "Brazil (245 facilities, top 5) — #5 Equinix: 9 tracked facilities in undefined countries",
+    "Brazil (246 facilities, top 5) — #1 Ascenty (Digital Realty): 30 tracked facilities in undefined countries, 475 MW published (28 of 30 sites publish MW)",
+    "Brazil (246 facilities, top 5) — #2 Scala Data Centers: 20 tracked facilities in undefined countries, 254 MW published (17 of 20 sites publish MW)",
+    "Brazil (246 facilities, top 5) — #3 BR.Digital: 12 tracked facilities in undefined countries",
+    "Brazil (246 facilities, top 5) — #4 Elea Data Centers: 10 tracked facilities in undefined countries, 26 MW published (7 of 10 sites publish MW)",
+    "Brazil (246 facilities, top 5) — #5 Equinix: 9 tracked facilities in undefined countries",
     "Indonesia (217 facilities, top 5) — #1 neuCentrIX (Telkom Indonesia): 14 tracked facilities in undefined countries",
     "Indonesia (217 facilities, top 5) — #2 Asosiasi Penyelenggara Jasa Internet Indonesia: 13 tracked facilities in undefined countries",
     "Indonesia (217 facilities, top 5) — #3 STT GDC Indonesia: 9 tracked facilities in undefined countries, 374 MW published (9 of 9 sites publish MW)",
@@ -7311,7 +7311,7 @@
     "Australia (176 facilities, top 5) — #3 CDC Data Centres: 14 tracked facilities in undefined countries, 3,210 MW published (10 of 14 sites publish MW)",
     "Australia (176 facilities, top 5) — #4 Vocus: 10 tracked facilities in undefined countries",
     "Australia (176 facilities, top 5) — #5 Macquarie Data Centres: 8 tracked facilities in undefined countries, 267 MW published (5 of 8 sites publish MW)",
-    "Canada (163 facilities, top 5) — #1 Cologix: 23 tracked facilities in undefined countries, 65 MW published (3 of 23 sites publish MW)",
+    "Canada (163 facilities, top 5) — #1 Cologix: 23 tracked facilities in undefined countries, 68 MW published (4 of 23 sites publish MW)",
     "Canada (163 facilities, top 5) — #2 eStruxture: 16 tracked facilities in undefined countries, 127 MW published (12 of 16 sites publish MW)",
     "Canada (163 facilities, top 5) — #3 Qu Data Centres: 10 tracked facilities in undefined countries, 27 MW published (7 of 10 sites publish MW)",
     "Canada (163 facilities, top 5) — #4 Equinix: 9 tracked facilities in undefined countries",
@@ -7351,11 +7351,11 @@
     "Thailand (79 facilities, top 5) — #3 NTT Global Data Centers: 5 tracked facilities in undefined countries, 112 MW published (2 of 5 sites publish MW)",
     "Thailand (79 facilities, top 5) — #4 Arise IDC Company Limited, Thailand: 4 tracked facilities in undefined countries",
     "Thailand (79 facilities, top 5) — #5 CS Loxinfo: 4 tracked facilities in undefined countries",
-    "Mexico (72 facilities, top 5) — #1 KIO Networks: 16 tracked facilities in undefined countries, 46 MW published (3 of 16 sites publish MW)",
-    "Mexico (72 facilities, top 5) — #2 Ascenty (Digital Realty): 5 tracked facilities in undefined countries, 81 MW published (3 of 5 sites publish MW)",
-    "Mexico (72 facilities, top 5) — #3 Scala Data Centers: 4 tracked facilities in undefined countries, 7 MW published (2 of 4 sites publish MW)",
-    "Mexico (72 facilities, top 5) — #4 Aligned Data Centers: 4 tracked facilities in undefined countries",
-    "Mexico (72 facilities, top 5) — #5 Equinix: 4 tracked facilities in undefined countries",
+    "Mexico (73 facilities, top 5) — #1 KIO Networks: 16 tracked facilities in undefined countries, 46 MW published (3 of 16 sites publish MW)",
+    "Mexico (73 facilities, top 5) — #2 Ascenty (Digital Realty): 5 tracked facilities in undefined countries, 81 MW published (3 of 5 sites publish MW)",
+    "Mexico (73 facilities, top 5) — #3 Scala Data Centers: 4 tracked facilities in undefined countries, 7 MW published (2 of 4 sites publish MW)",
+    "Mexico (73 facilities, top 5) — #4 Aligned Data Centers: 4 tracked facilities in undefined countries",
+    "Mexico (73 facilities, top 5) — #5 Equinix: 4 tracked facilities in undefined countries",
     "South Korea (68 facilities, top 5) — #1 KT Cloud: 15 tracked facilities in undefined countries, 100 MW published (2 of 15 sites publish MW)",
     "South Korea (68 facilities, top 5) — #2 LG Uplus: 6 tracked facilities in undefined countries, 200 MW published (1 of 6 sites publish MW)",
     "South Korea (68 facilities, top 5) — #3 Samsung SDS: 6 tracked facilities in undefined countries",
@@ -7456,16 +7456,16 @@
     "Saudi Arabia (34 facilities, top 5) — #3 stc / Center3: 3 tracked facilities in undefined countries",
     "Saudi Arabia (34 facilities, top 5) — #4 Gulf Data Hub: 2 tracked facilities in undefined countries, 20 MW published (2 of 2 sites publish MW)",
     "Saudi Arabia (34 facilities, top 5) — #5 NourNet: 2 tracked facilities in undefined countries",
+    "Finland (33 facilities, top 5) — #1 Elisa: 6 tracked facilities in undefined countries, 10 MW published (1 of 6 sites publish MW)",
+    "Finland (33 facilities, top 5) — #2 Equinix: 5 tracked facilities in undefined countries",
+    "Finland (33 facilities, top 5) — #3 atNorth: 3 tracked facilities in undefined countries, 472 MW published (3 of 3 sites publish MW)",
+    "Finland (33 facilities, top 5) — #4 DNA Oyj: 2 tracked facilities in undefined countries",
+    "Finland (33 facilities, top 5) — #5 GleSYS: 2 tracked facilities in undefined countries",
     "Belgium (32 facilities, top 5) — #1 Datacenter United: 4 tracked facilities in undefined countries",
     "Belgium (32 facilities, top 5) — #2 DCStar NV: 3 tracked facilities in undefined countries",
     "Belgium (32 facilities, top 5) — #3 Digital Realty: 3 tracked facilities in undefined countries",
     "Belgium (32 facilities, top 5) — #4 LCL: 3 tracked facilities in undefined countries",
     "Belgium (32 facilities, top 5) — #5 Connect4: 2 tracked facilities in undefined countries",
-    "Finland (32 facilities, top 5) — #1 Elisa: 6 tracked facilities in undefined countries, 10 MW published (1 of 6 sites publish MW)",
-    "Finland (32 facilities, top 5) — #2 Equinix: 5 tracked facilities in undefined countries",
-    "Finland (32 facilities, top 5) — #3 atNorth: 3 tracked facilities in undefined countries, 472 MW published (3 of 3 sites publish MW)",
-    "Finland (32 facilities, top 5) — #4 DNA Oyj: 2 tracked facilities in undefined countries",
-    "Finland (32 facilities, top 5) — #5 GleSYS: 2 tracked facilities in undefined countries",
     "Ukraine (32 facilities, top 5) — #1 Omega Telecom: 3 tracked facilities in undefined countries",
     "Ukraine (32 facilities, top 5) — #2 Giganet IXN - Ukrainian Backbone Networks: 2 tracked facilities in undefined countries",
     "Ukraine (32 facilities, top 5) — #3 SerinIX: 2 tracked facilities in undefined countries",

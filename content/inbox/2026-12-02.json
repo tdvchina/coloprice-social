@@ -1,0 +1,522 @@
+{
+  "generated": "2026-12-02T02:38:57.106Z",
+  "windowHours": 72,
+  "feeds": [
+    {
+      "id": "aws",
+      "ok": true,
+      "items": 100,
+      "kept": 7
+    },
+    {
+      "id": "capacity",
+      "ok": true,
+      "items": 10,
+      "kept": 4
+    },
+    {
+      "id": "dcd",
+      "ok": true,
+      "items": 20,
+      "kept": 12
+    },
+    {
+      "id": "dcf",
+      "ok": true,
+      "items": 25,
+      "kept": 2
+    },
+    {
+      "id": "dck",
+      "ok": true,
+      "items": 50,
+      "kept": 4
+    },
+    {
+      "id": "dcpost",
+      "ok": true,
+      "items": 100,
+      "kept": 5
+    },
+    {
+      "id": "dcr",
+      "ok": true,
+      "items": 20,
+      "kept": 2
+    },
+    {
+      "id": "equinix",
+      "ok": true,
+      "items": 6,
+      "kept": 0
+    },
+    {
+      "id": "nextplatform",
+      "ok": true,
+      "items": 86,
+      "kept": 2
+    },
+    {
+      "id": "nvidia",
+      "ok": true,
+      "items": 20,
+      "kept": 2
+    },
+    {
+      "id": "register",
+      "ok": true,
+      "items": 50,
+      "kept": 1
+    },
+    {
+      "id": "sth",
+      "ok": true,
+      "items": 6,
+      "kept": 0
+    },
+    {
+      "id": "uptime",
+      "ok": true,
+      "items": 10,
+      "kept": 1
+    },
+    {
+      "id": "wmedia",
+      "ok": true,
+      "items": 10,
+      "kept": 7
+    }
+  ],
+  "items": [
+    {
+      "id": "38abdc3434c2",
+      "title": "Keppel Ltd secures kt cloud as a tenant for a planned 60 MW South Korea data center",
+      "url": "https://w.media/keppel-ltd-secures-kt-cloud-as-a-tenant-for-a-planned-60-mw-south-korea-data-center",
+      "date": "2026-12-01T06:41:53.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Keppel Ltd, a global alternative asset manager and operator, has secured kt cloud, a South Korean cloud computing, AI infrastructure, and internet data center (IDC) company, as a full-capacity tenant for its planned 60 MW data center in Ansan, South Korea, committing to lease the entire facility under an agreement with Keppel Data Centre Fund […]",
+      "figures": [
+        "60 MW"
+      ],
+      "score": 13
+    },
+    {
+      "id": "bae8f1d8a677",
+      "title": "NSW approves AU$1.27bn, 120MW Julius Avenue data centre",
+      "url": "https://w.media/nsw-approves-au1-27bn-120mw-julius-avenue-data-centre",
+      "date": "2026-12-02T00:02:55.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "The NSW Independent Planning Commission has approved ISPT’s proposed 120MW Julius Avenue Data Centre in North Ryde, subject to conditions requiring the facility to match all operational electricity consumption with additional, firmed renewable energy supply. The approval covers construction and operation of a data centre with a maximum power consumption of 120MW, a gross floor […]",
+      "figures": [
+        "$1.27bn",
+        "120MW"
+      ],
+      "score": 12
+    },
+    {
+      "id": "7bde5e7d0341",
+      "title": "When the Grid Becomes Optional: ECL's Yuval Bachar on the Next Phase of AI Infrastructure",
+      "url": "https://www.datacenterfrontier.com/energy/podcast/55422333/when-the-grid-becomes-optional-ecls-yuval-bachar-on-the-next-phase-of-ai-infrastructure",
+      "date": "2026-12-01T20:42:18.000Z",
+      "publisher": "Data Center Frontier",
+      "feed": "dcf",
+      "kind": "trade",
+      "summary": "With its 35 MW Santa Clara facility fully committed ahead of completion, ECL is betting on distributed inference, flexible onsite power and compressed development timelines. On the DCF Show, CEO Yuval Bachar explains why AI infrastructure increasingly demands a different approach to engineering and development.",
+      "figures": [
+        "35 MW"
+      ],
+      "score": 9
+    },
+    {
+      "id": "e4941a8b541d",
+      "title": "European energy firm Orrön Energy secures 2.1GW of grid connection offers for data center projects in Germany",
+      "url": "https://www.datacenterdynamics.com/en/news/european-energy-firm-orr%C3%B6n-energy-secures-21gw-of-grid-connection-offers-for-data-center-projects-in-germany",
+      "date": "2026-12-01T17:17:05.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "In addition to 1.8GW of battery energy projects",
+      "figures": [
+        "2.1GW",
+        "1.8GW"
+      ],
+      "score": 9
+    },
+    {
+      "id": "2f0d4e593f2f",
+      "title": "Iron Mountain breaks ground on CHN2 at Chennai Data Center Campus",
+      "url": "https://w.media/iron-mountain-breaks-ground-on-chn2-at-chennai-data-center-campus",
+      "date": "2026-12-01T14:23:38.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Iron Mountain, the global information management and data storage company structured as a real estate investment trust, has broken ground on its CHN2 data center, the second facility on the company’s Chennai Data Center Campus in the Ambattur area, offering customers up to 48 MW of power by the time CHN2 rolls out in Q3 […]",
+      "figures": [
+        "48 MW"
+      ],
+      "score": 9
+    },
+    {
+      "id": "8c1ed7d1dbec",
+      "title": "Siemens teams up with Nvidia and Stulz on 100MW integrated data center blueprint for hyperscale developers",
+      "url": "https://www.datacenterdynamics.com/en/news/siemens-teams-up-with-nvidia-and-stulz-on-100mw-integrated-data-center-blueprint-for-hyperscale-developers",
+      "date": "2026-12-01T17:30:31.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Will integrate electrical, thermal, automation, and compute layers in a modular solution",
+      "figures": [
+        "100MW"
+      ],
+      "score": 8
+    },
+    {
+      "id": "aa618cb12724",
+      "title": "AI Is Squeezing Data Center Power Supply, and Enterprises Are Next",
+      "url": "https://www.datacenterknowledge.com/energy-power-supply/ai-is-squeezing-data-center-power-supply-and-enterprises-are-next",
+      "date": "2026-12-01T15:53:32.000Z",
+      "publisher": "Data Center Knowledge",
+      "feed": "dck",
+      "kind": "trade",
+      "summary": "Dell’Oro Group expects the global high-density data center power market to top $42 billion by 2030 as AI pushes racks toward 400/800 Vdc designs, reshapes facility architecture, and tightens power availability in key markets.",
+      "figures": [
+        "$42 billion"
+      ],
+      "score": 8
+    },
+    {
+      "id": "bc4d7480165c",
+      "title": "NVIDIA’s Ian Buck: America’s SI Factories Are Being Built at Home, and Headed to Orbit",
+      "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26",
+      "date": "2026-12-01T22:12:59.000Z",
+      "publisher": "NVIDIA Newsroom",
+      "feed": "nvidia",
+      "kind": "press",
+      "summary": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027. Buck, vice president of hyperscale and high-performance computing, spoke at a livestreamed spotlight session in […]",
+      "figures": [],
+      "score": 7
+    },
+    {
+      "id": "74652cb83084",
+      "title": "Hut 8 to kick out American Bitcoin to accommodate $7bn lease with unnamed AI lab",
+      "url": "https://www.datacenterdynamics.com/en/news/hut-8-to-kick-out-american-bitcoin-to-accommodate-7bn-lease-with-unnamed-ai-lab",
+      "date": "2026-12-01T17:30:33.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "American Bitcoin to relocate mining hardware to sites with \"favorable power economics\"",
+      "figures": [
+        "$7bn"
+      ],
+      "score": 7
+    },
+    {
+      "id": "348ec2056f05",
+      "title": "Nvidia partners with Crusoe, Highrise AI, Nebius, and SDS AI to support AI data center buildout across Israel",
+      "url": "https://www.datacenterdynamics.com/en/news/nvidia-partners-with-crusoe-highrise-ai-nebius-and-sds-ai-to-support-ai-infrastructure-buildout-across-israel",
+      "date": "2026-12-01T16:48:00.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Agreements will see more than 200,000 Nvidia GPUs will come online by 2030",
+      "figures": [],
+      "score": 7
+    },
+    {
+      "id": "f0ae51f431b7",
+      "title": "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+      "date": "2026-12-01T10:00:00.000Z",
+      "publisher": "NVIDIA Newsroom",
+      "feed": "nvidia",
+      "kind": "press",
+      "summary": "NVIDIA today announced NVIDIA Space Computing, a full-stack accelerated computing platform featuring NVIDIA Kyber Galaxy AI infrastructure for orbital data centers.",
+      "figures": [],
+      "score": 7
+    },
+    {
+      "id": "2e071e4512c9",
+      "title": "NVIDIA strengthens export control and national security compliance measures",
+      "url": "https://w.media/nvidia-strengthens-export-control-and-national-security-compliance-measures",
+      "date": "2026-12-01T05:50:34.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "NVIDIA is expanding its national security and export control compliance programs to strengthen oversight of how its technology is sold, deployed and accessed worldwide. The measures include new safeguards for cloud access, additional monitoring of datacenter GPUs and changes to the company’s compliance and security leadership. The initiatives will also involve closer integration of compliance […]",
+      "figures": [],
+      "score": 7
+    },
+    {
+      "id": "a27f96f4bbca",
+      "title": "Introducing storage-optimized Amazon EC2 I9g and I9ge instances",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-i9g-and-i9ge-instances",
+      "date": "2026-12-01T08:00:00.000Z",
+      "publisher": "AWS What's New",
+      "feed": "aws",
+      "kind": "general",
+      "summary": "Announcing the general availability of Amazon EC2 I9g and I9ge, the next generation of storage optimized instances powered by AWS Graviton5 processors and 3rd generation AWS Nitro SSDs. Both I9g and I9ge instances offer up to 25% better compute performance over prior generation storage optimized instances. I9g instances deliver up to 45TB of NVMe storage, the highest compute and storage performance per TB among storage optimized instances (up to 100% higher real-time storage performance over prior generation), and the best real-time storage price-performance among major cloud providers. They a",
+      "figures": [],
+      "score": 6
+    },
+    {
+      "id": "55b7a7d107e7",
+      "title": "AtlasEdge tops out Leverkusen data center, breaks ground in Vienna",
+      "url": "https://www.datacenterdynamics.com/en/news/atlasedge-tops-out-leverkusen-data-center-breaks-ground-in-vienna",
+      "date": "2026-12-01T18:00:38.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Company secures €150 million financing for Vienna campus",
+      "figures": [
+        "150 million"
+      ],
+      "score": 5
+    },
+    {
+      "id": "c33681d93c09",
+      "title": "Edged sees credit ratings downgraded due to challenges at Chicago data center project",
+      "url": "https://www.datacenterdynamics.com/en/news/edged-sees-credit-ratings-downgraded-due-to-challenges-at-chicago-data-center-project",
+      "date": "2026-12-01T18:00:00.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Power delays increase overall risk on the project",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "3149733b700b",
+      "title": "From Data to Decisions: Closing the Gap in Liquid Cooling Maintenance",
+      "url": "https://datacenterpost.com/from-data-to-decisions-closing-the-gap-in-liquid-cooling-maintenance",
+      "date": "2026-12-01T13:00:42.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR Monitoring shows that conditions changed. Engineers still decide what to do next. Link CDU readings to asset histories, maintenance records and manufacturer requirements. 3C Datalec and PODTECH’s PODVIEW platform is forecast to cut reporting time by about 70%. ### Connected monitoring gives data center teams better visibility into liquid cooling performance. A dashboard can […] The post From Data to Decisions: Closing the Gap in Liquid Cooling Maintenance appeared first on Data Center POST .",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "9480138cb8b8",
+      "title": "Nvidia Partners With SpaceX To Launch Datacenters Into Space",
+      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "date": "2026-12-02T00:46:32.000Z",
+      "publisher": "The Next Platform",
+      "feed": "nextplatform",
+      "kind": "general",
+      "summary": "",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "f4bb1fa4e2f9",
+      "title": "AWS Fills AI Chip Gap with Trainium3SR",
+      "url": "https://www.datacenterknowledge.com/data-center-chips/aws-fills-ai-chip-gap-with-trainium3sr",
+      "date": "2026-12-01T22:40:13.000Z",
+      "publisher": "Data Center Knowledge",
+      "feed": "dck",
+      "kind": "trade",
+      "summary": "AWS used re:Invent to close a key gap in its AI chip lineup with Trainium3SR, while signaling a broader push to expand its in-house AI infrastructure.",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "8ac9bc64ceab",
+      "title": "365 Data Centers Volunteers with Thrive Support & Advocacy",
+      "url": "https://datacenterpost.com/365-data-centers-volunteers-with-thrive-support-advocacy",
+      "date": "2026-12-01T20:00:02.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR 365 Data Centers team members volunteered with Thrive Support & Advocacy to assemble 100 Thanksgiving bags for local families. Thrive empowers youth and adults with developmental disabilities through social, recreational, and community-based day programs. Volunteerism is part of 365’s culture, with team members supporting their local communities across the company’s markets. ### Recently, 365 […] The post 365 Data Centers Volunteers with Thrive Support & Advocacy appeared first on Data Center POST .",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "6b471be90d0d",
+      "title": "SpainDC calls for the repeal of Spain's Data Center Decree in wake of general election",
+      "url": "https://www.datacenterdynamics.com/en/news/spaindc-calls-for-the-repeal-of-the-data-center-decree-following-november-29",
+      "date": "2026-12-01T17:50:26.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Spanish data center association in favor of Popular Party's pledge to scrap requirements",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "d4d176446665",
+      "title": "Solo developer creates data center simulator game, DataCenter Tycoon",
+      "url": "https://www.datacenterdynamics.com/en/news/solo-developer-creates-data-center-simulator-game-datacenter-tycoon",
+      "date": "2026-12-01T17:20:35.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "One of a growing number of data center and network simulators",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "c70fbf93986f",
+      "title": "Europe’s AI Data Center Boom Has a Water Resilience Gap",
+      "url": "https://www.datacenterknowledge.com/sustainability/europe-s-ai-data-center-boom-has-a-water-resilience-gap",
+      "date": "2026-12-01T16:45:28.000Z",
+      "publisher": "Data Center Knowledge",
+      "feed": "dck",
+      "kind": "trade",
+      "summary": "Europe is accelerating approvals for AI data centers, but water resilience is still assessed too late, raising the risk of drought-related conflict, delays, and costly fixes.",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "41eaebed2138",
+      "title": "Nvidia and SpaceX collaborate on orbital data center compute platform dubbed Space Computing",
+      "url": "https://www.datacenterdynamics.com/en/news/nvidia-and-spacex-collaborate-on-orbital-data-center-compute-platform-dubbed-space-computing",
+      "date": "2026-12-01T16:45:06.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Features Nvidia Kyber Galaxy AI infrastructure",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "2b63e7f8e83c",
+      "title": "APAC AI infrastructure investment: Will capital create winners and losers?",
+      "url": "https://capacityglobal.com/news/apac-ai-infrastructure-investment-will-capital-create-winners-and-losers",
+      "date": "2026-12-01T16:38:21.000Z",
+      "publisher": "Capacity Media",
+      "feed": "capacity",
+      "kind": "general",
+      "summary": "At a closed-door roundtable on the eve of ITW Asia, digital infrastructure leaders examined whether competition for capital and AI workloads will diversify investment across APAC or concentrate growth in a handful of markets. The post APAC AI infrastructure investment: Will capital create winners and losers? appeared first on Capacity .",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "e3292b51513e",
+      "title": "The Internet Is Being Rewritten and So Are the Rules of Doing Business",
+      "url": "https://datacenterpost.com/the-internet-is-being-rewritten-and-so-are-the-rules-of-doing-business",
+      "date": "2026-12-01T13:00:28.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR Independent cloud providers are finding new growth opportunities. Specialized infrastructure, data sovereignty and flexible service models are creating alternatives to traditional hyperscale cloud offerings. Digital identity is becoming increasingly valuable. AI-powered discovery and autonomous agents are changing how businesses establish visibility, ownership, credibility and trust online. Internet security requires greater industry coordination. Accelerating cyber […] The post The Internet Is Being Rewritten and So Are the Rules of Doing Business appeared first on Data Center POST .",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "63ec82af169c",
+      "title": "BNP Paribas commits US$ 873.7 million to Orange Netco fiber push",
+      "url": "https://w.media/bnp-paribas-commits-us-873-7-million-to-orange-netco-fiber-push",
+      "date": "2026-12-01T11:17:09.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Orange Netco, a fixed-network subsidiary of Orange Belgium and part of the broader Orange Group, has announced that it is accelerating its Fiber-to-the-Premises (FTTP) rollout across Brussels and Wallonia in Beligum, and has received a commitment from BNP Paribas Group for a proposed financing partnership to support the rollout. As noted in a press release, […]",
+      "figures": [
+        "$ 873.7 million"
+      ],
+      "score": 4
+    },
+    {
+      "id": "cdd4d9d6b371",
+      "title": "U.S. Energy Information Administration proposes annual survey of U.S. data center energy use",
+      "url": "https://w.media/u-s-energy-information-administration-proposes-annual-survey-of-u-s-data-center-energy-use",
+      "date": "2026-12-01T09:21:15.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "The U.S. Energy Information Administration (EIA) and the U.S. Department of Energy (DOE) are seeking public comments on a proposed survey that would collect annual data on energy consumption and operating characteristics at data centers located in the United States. The proposed Data Center Energy Consumption Survey (DCECS), using Form EIA-872, would cover U.S. facilities […]",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "8c80b654388a",
+      "title": "Where should an AI agent’s authority end in a data centre?",
+      "url": "https://datacentrereview.com/2026/12/where-should-an-ai-agents-authority-end-in-a-data-centre",
+      "date": "2026-12-01T08:00:00.000Z",
+      "publisher": "Data Centre Review",
+      "feed": "dcr",
+      "kind": "trade",
+      "summary": "An AI agent spots a hot rack and proposes a fix. Should it also execute it? Operators need an answer before software gains the keys to production.",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "9a462af4ba1d",
+      "title": "AWS launches Nvidia Vera Rubin UltraServers and instances powered by Rubin GPUs",
+      "url": "https://www.datacenterdynamics.com/en/news/aws-launches-nvidia-vera-rubin-ultraservers-and-instances-powered-by-rubin-gpus",
+      "date": "2026-12-01T18:56:08.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Adds color to upcoming Trainium4",
+      "figures": [],
+      "score": 3
+    },
+    {
+      "id": "cbf12fd76b17",
+      "title": "AWS to deploy two million additional Nvidia GPUs in next two years",
+      "url": "https://www.datacenterdynamics.com/en/news/aws-to-deploy-two-million-additional-nvidia-gpus-in-next-two-years",
+      "date": "2026-12-01T18:31:15.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "CEO Matt Garman says company is currently installing an AI chip every 14 seconds",
+      "figures": [],
+      "score": 3
+    },
+    {
+      "id": "87502e57122b",
+      "title": "WIOCC secures new investment, African Capital Alliance divests stake",
+      "url": "https://www.datacenterdynamics.com/en/news/wiocc-secures-new-investment-african-capital-alliance-divests-stake",
+      "date": "2026-12-01T16:59:24.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Pan-African fiber wholesaler receives funds from AFC, Vision Invest, and US Development Finance Corporation",
+      "figures": [],
+      "score": 3
+    },
+    {
+      "id": "0e520abf19de",
+      "title": "HPE gives private AI agents tighter reins and a spending limit",
+      "url": "https://www.theregister.com/on-prem/2026/12/01/hpe-gives-private-ai-agents-tighter-reins-and-a-spending-limit/5313652",
+      "date": "2026-12-01T15:45:00.000Z",
+      "publisher": "The Register (On-Prem)",
+      "feed": "register",
+      "kind": "general",
+      "summary": "Model routing arrives in early 2027, followed by larger GPU configurations and dedicated CPU execution",
+      "figures": [],
+      "score": 3
+    },
+    {
+      "id": "45ec6232021b",
+      "title": "​​​​Amazon EC2 M6 and Amazon EC2 M5 Pro Mac instances now in preview​​​",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-m6-m5-pro-mac-preview",
+      "date": "2026-12-01T08:00:00.000Z",
+      "publisher": "AWS What's New",
+      "feed": "aws",
+      "kind": "general",
+      "summary": "​​​​​​​Amazon EC2 M6 and Amazon EC2 M5 Pro Mac instances are now available in preview for iOS and macOS developers. These instances, built on Apple M6 and M5 Pro chips, deliver performance improvements for application builds, testing, CI/CD pipelines, and AI coding agents.​​​​​​ ​​​​​​​​​​Amazon EC2 M6 Mac instances are powered by the Apple M6 chip with a 12-core CPU, 12-core GPU, and 32GB of unified memory, offering up to 34% better application build performance compared to Amazon EC2 M4 Mac instances. Amazon EC2 M5 Pro Mac instances are powered by the Apple M5 Pro chip with an 18-core CPU, 2",
+      "figures": [],
+      "score": 3
+    },
+    {
+      "id": "35c281abcd34",
+      "title": "Amazon EC2 P7-VeraRubin UltraServers and P7-Rubin instances are now generally available",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available",
+      "date": "2026-12-01T08:00:00.000Z",
+      "publisher": "AWS What's New",
+      "feed": "aws",
+      "kind": "general",
+      "summary": "Today, AWS announces the general availability of Amazon Elastic Compute Cloud (Amazon EC2) P7-VeraRubin UltraServers, accelerated by NVIDIA Vera Rubin NVL72, and Amazon EC2 P7-Rubin instances, accelerated by NVIDIA Rubin GPUs. Together, they offer the highest GPU performance in Amazon EC2 for AI training and inference. Each P7-VeraRubin UltraServer connects 72 NVIDIA Rubin GPUs in a single NVLink domain, delivering 2.3x the GPU compute and 2.4x the GPU memory bandwidth of P6e-GB300 UltraServers. When deployed as standalone UltraServers, they are ideal for serving multi-trillion-parameter Mixtu",
+      "figures": [],
+      "score": 3
+    }
+  ]
+}

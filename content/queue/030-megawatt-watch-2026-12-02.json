@@ -1,0 +1,102 @@
+{
+  "slug": "megawatt-watch-2026-12-02",
+  "theme": "dark",
+  "format": "megawatt-watch",
+  "status": "ready",
+  "created": "2026-12-02",
+  "publishBy": "2026-12-09",
+  "topic": "NSW approves 120MW Julius Avenue data centre in North Ryde (Sydney), cut from 169MW",
+  "sources": [
+    {
+      "id": "wmedia",
+      "publisher": "W.Media",
+      "title": "NSW approves AU$1.27bn, 120MW Julius Avenue data centre",
+      "url": "https://w.media/nsw-approves-au1-27bn-120mw-julius-avenue-data-centre",
+      "date": "2026-12-02",
+      "facts": [
+        "NSW Independent Planning Commission approved ISPT's 120MW Julius Avenue Data Centre in North Ryde",
+        "Estimated cost AU$1.27bn",
+        "Maximum power consumption 120MW, reduced from 169MW during planning",
+        "Approval conditional on matching all operational electricity consumption with additional, firmed renewable energy",
+        "Backup generators: combined installed capacity of up to 155MW, limited to 133 hours a year outside unplanned outages",
+        "Gross floor area 16,647 square metres",
+        "Construction up to 30 months"
+      ]
+    }
+  ],
+  "dataHooks": [
+    {
+      "id": "pipe",
+      "dataset": "Coloprice pipeline tracker",
+      "url": "https://coloprice.com/data/data-center-pipeline.csv",
+      "asOf": "2026-12-02",
+      "facts": [
+        "Australia: 24 projects, 1,010 MW under construction, 6,447 MW announced",
+        "United States: 17,943 MW announced",
+        "India: 9,721 MW announced",
+        "Saudi Arabia: 6,618 MW announced",
+        "Indonesia: 1,543 MW announced",
+        "Malaysia: 1,642 MW announced"
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "layout": "poster",
+      "kicker": "Megawatt Watch",
+      "headline": "Sydney gets a 120MW data centre, on conditions",
+      "figure": { "value": "120MW", "label": "approved, North Ryde" },
+      "refs": ["wmedia"]
+    },
+    {
+      "type": "photo",
+      "image": "dc-nextdc-p2-perth",
+      "headline": "An Australian data centre: NEXTDC P2, Perth",
+      "caption": "Illustration of the market (not the Julius Avenue site).",
+      "focus": "center"
+    },
+    {
+      "type": "stat",
+      "label": "Maximum power consumption, as approved",
+      "value": "120",
+      "unit": "MW",
+      "delta": { "value": "from 169MW", "dir": "down" },
+      "context": "The NSW Independent Planning Commission approved ISPT's North Ryde project at AU$1.27bn estimated cost.",
+      "refs": ["wmedia"]
+    },
+    {
+      "type": "list",
+      "title": "What the approval requires",
+      "rows": [
+        { "label": "Power", "value": "120MW", "note": "max consumption" },
+        { "label": "Renewables", "value": "All", "note": "matched with firmed renewables" },
+        { "label": "Backup gens", "value": "155MW", "note": "up to, installed" },
+        { "label": "Gen. runtime", "value": "133 h/yr", "note": "outside outages" },
+        { "label": "Build time", "value": "30 mo", "note": "up to" }
+      ],
+      "footnote": "Gross floor area 16,647 square metres.",
+      "refs": ["wmedia"]
+    },
+    {
+      "type": "chart",
+      "kind": "hbar",
+      "title": "Announced MW in the pipeline",
+      "unit": "MW",
+      "data": [
+        { "label": "United States", "value": 17943 },
+        { "label": "India", "value": 9721 },
+        { "label": "Saudi Arabia", "value": 6618 },
+        { "label": "Australia", "value": 6447 },
+        { "label": "Malaysia", "value": 1642 },
+        { "label": "Indonesia", "value": 1543 }
+      ],
+      "highlight": "Australia",
+      "caption": "Australia: 24 projects, 1,010 MW under construction.",
+      "refs": ["pipe"]
+    },
+    { "type": "closing", "text": "Published capacity, sourced and compared.", "cta": "Follow for weekly megawatt data" }
+  ],
+  "caption": "120MW: NSW has approved ISPT's Julius Avenue data centre in North Ryde, Sydney.\n\nThe maximum power consumption was cut from 169MW during planning. The approval requires all operational electricity to be matched with additional, firmed renewable energy. Backup generators of up to 155MW are limited to 133 hours a year outside unplanned outages. Estimated cost: AU$1.27bn.\n\nIn the Coloprice pipeline tracker, Australia holds 6,447 MW announced and 1,010 MW under construction across 24 projects.\n\nData: Coloprice pipeline tracker, 2 Dec 2026. Source: W.Media. Sources on the last slide.\n\nWill renewable-matching conditions become the template for other planning approvals? Tell us below. Link in bio.",
+  "hashtags": ["#datacenter", "#AIinfrastructure", "#Sydney", "#Australia"]
+}
