@@ -1,0 +1,441 @@
+{
+  "generated": "2026-12-03T02:40:32.119Z",
+  "windowHours": 72,
+  "feeds": [
+    {
+      "id": "aws",
+      "ok": true,
+      "items": 100,
+      "kept": 5
+    },
+    {
+      "id": "capacity",
+      "ok": true,
+      "items": 10,
+      "kept": 7
+    },
+    {
+      "id": "dcd",
+      "ok": true,
+      "items": 20,
+      "kept": 9
+    },
+    {
+      "id": "dcf",
+      "ok": true,
+      "items": 25,
+      "kept": 3
+    },
+    {
+      "id": "dck",
+      "ok": true,
+      "items": 50,
+      "kept": 7
+    },
+    {
+      "id": "dcpost",
+      "ok": true,
+      "items": 100,
+      "kept": 10
+    },
+    {
+      "id": "dcr",
+      "ok": true,
+      "items": 20,
+      "kept": 3
+    },
+    {
+      "id": "equinix",
+      "ok": true,
+      "items": 6,
+      "kept": 0
+    },
+    {
+      "id": "nextplatform",
+      "ok": true,
+      "items": 84,
+      "kept": 1
+    },
+    {
+      "id": "nvidia",
+      "ok": true,
+      "items": 20,
+      "kept": 3
+    },
+    {
+      "id": "register",
+      "ok": true,
+      "items": 50,
+      "kept": 1
+    },
+    {
+      "id": "sth",
+      "ok": true,
+      "items": 6,
+      "kept": 0
+    },
+    {
+      "id": "uptime",
+      "ok": true,
+      "items": 10,
+      "kept": 1
+    },
+    {
+      "id": "wmedia",
+      "ok": true,
+      "items": 10,
+      "kept": 7
+    }
+  ],
+  "items": [
+    {
+      "id": "638b4eeb5fbf",
+      "title": "Building a Hyperscale AI Data Center in India: Cost Drivers, Infrastructure Decisions, and What the 2026 Market Looks Like",
+      "url": "https://datacenterpost.com/building-a-hyperscale-ai-data-center-in-india-cost-drivers-infrastructure-decisions-and-what-the-2026-market-looks-like",
+      "date": "2026-12-02T18:00:59.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR Cost: AI-ready data centers in India run about ₹70–95 crore per MW ($8.5–11.5M), excluding land. A 100 MW campus costs ₹6,000–9,000 crore with land and no GPUs. Breakdown: Compute is about 60% of capex and priced in dollars. Power and cooling cost more in India. Only land and construction are cheaper. Levers: Rack density, […] The post Building a Hyperscale AI Data Center in India: Cost Drivers, Infrastructure Decisions, and What the 2026 Market Looks Like appeared first on Data Center POST .",
+      "figures": [
+        "$8.5",
+        "100 MW"
+      ],
+      "score": 15
+    },
+    {
+      "id": "70d8732a039d",
+      "title": "Vistra, Diamondback, and Helix form JV to develop 486MW bridge-to-grid power solution for Texas data center campus",
+      "url": "https://www.datacenterdynamics.com/en/news/vistra-diamondback-and-helix-form-jv-to-develop-486mw-bridge-to-grid-power-solution-for-texas-data-center-campus",
+      "date": "2026-12-02T17:44:47.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Sign 15-year PPA with unnamed frontier AI lab",
+      "figures": [
+        "486MW"
+      ],
+      "score": 9
+    },
+    {
+      "id": "408b456d9425",
+      "title": "Vistra, Diamondback, and Helix target US$ 2.3 billion investment in West Texas AI campus",
+      "url": "https://w.media/vistra-diamondback-and-helix-target-us-2-3-billion-investment-in-west-texas-ai-campus",
+      "date": "2026-12-02T14:32:46.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Retail electricity and power generation company Vistra, together with Diamondback Energy, an independent oil and natural gas company, and Helix Digital Infrastructure, KKR’s artificial intelligence (AI) infrastructure company, has announced a joint venture to create a multi-technology bridge-to-grid power solution to support an AI data center campus at Bryant Ranch near Midland, Texas. The three […]",
+      "figures": [
+        "$ 2.3 billion"
+      ],
+      "score": 9
+    },
+    {
+      "id": "c83e706e55e5",
+      "title": "T5 spin-out EverOn DCS partners with Qlevr on Edge data centers across US",
+      "url": "https://www.datacenterdynamics.com/en/news/t5-spin-out-everon-dcs-partners-with-qlevr-on-edge-data-centers-across-us",
+      "date": "2026-12-02T15:03:00.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Companies planning 5MW development in Idaho",
+      "figures": [
+        "5MW"
+      ],
+      "score": 8
+    },
+    {
+      "id": "10a1a514d098",
+      "title": "ViaWest Group purchases 11MW data center in Scottsdale, Arizona",
+      "url": "https://www.datacenterdynamics.com/en/news/viawest-group-purchases-11mw-data-center-in-scottsdale-arizona",
+      "date": "2026-12-02T13:40:40.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "In partnership with Mancal Properties",
+      "figures": [
+        "11MW"
+      ],
+      "score": 8
+    },
+    {
+      "id": "28183a1ce18f",
+      "title": "AtlasEdge secures €150 million financing for Vienna data center expansion",
+      "url": "https://w.media/atlasedge-secures-e150-million-financing-for-vienna-data-center-expansion",
+      "date": "2026-12-02T05:58:49.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "AtlasEdge, a privately held digital infrastructure and edge data center company, has secured a five-year €150 million (US$ 162 million) financing from banking partners KfW, Rabobank and UniCredit to fund its VIE002 data center development in Vienna, where construction officially began with a groundbreaking ceremony. According to a press release, the five-year financing agreement, which […]",
+      "figures": [
+        "150 million",
+        "$ 162 million"
+      ],
+      "score": 8
+    },
+    {
+      "id": "a9afb98f0f80",
+      "title": "ITW Asia 2026: Why APAC’s AI buildout depends on timing, terms and trust, not demand",
+      "url": "https://capacityglobal.com/news/why-apacs-ai-buildout-depends-on-timing-terms-and-trust",
+      "date": "2026-12-03T01:30:00.000Z",
+      "publisher": "Capacity Media",
+      "feed": "capacity",
+      "kind": "general",
+      "summary": "Asia Pacific has no shortage of demand for AI infrastructure. PwC's Global Data Centre Outlook puts the region's cumulative data centre capex at US$8.2 trillion through 2050, with China and India leading. The post ITW Asia 2026: Why APAC’s AI buildout depends on timing, terms and trust, not demand appeared first on Capacity .",
+      "figures": [
+        "$8.2 "
+      ],
+      "score": 7
+    },
+    {
+      "id": "378ac943fc04",
+      "title": "HPE Bets on Mixed-GPU AI Infrastructure Management",
+      "url": "https://www.datacenterknowledge.com/servers/hpe-bets-on-mixed-gpu-ai-infrastructure-management",
+      "date": "2026-12-02T16:59:12.000Z",
+      "publisher": "Data Center Knowledge",
+      "feed": "dck",
+      "kind": "trade",
+      "summary": "HPE is broadening its AI stack with software to manage AMD and Nvidia GPUs, as well as new networking and storage support for AMD Helios.",
+      "figures": [],
+      "score": 7
+    },
+    {
+      "id": "9fa7f5ee5a6f",
+      "title": "The AI Infrastructure Problem Isn’t More Compute",
+      "url": "https://datacenterpost.com/the-ai-infrastructure-problem-isnt-more-compute",
+      "date": "2026-12-02T13:30:04.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR Acquiring more compute is no longer the primary hurdle, because organizations already spread workloads across on-premises clusters, hyperscale clouds, and specialized GPU providers. Low utilization wastes millions of dollars annually, with isolated systems and slow onboarding leaving 40 to 50 percent of paid GPU capacity idle. Data movement and security policies create operational roadblocks, […] The post The AI Infrastructure Problem Isn’t More Compute appeared first on Data Center POST .",
+      "figures": [
+        "50 percent"
+      ],
+      "score": 7
+    },
+    {
+      "id": "66fbb94d21c9",
+      "title": "AWS AI Factories now bring Anthropic and OpenAI models to customers’ own data centers",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises",
+      "date": "2026-12-02T08:00:00.000Z",
+      "publisher": "AWS What's New",
+      "feed": "aws",
+      "kind": "general",
+      "summary": "AWS AI Factories now offer Claude models from Anthropic and models from OpenAI through Amazon Bedrock, with inference running in customers’ own data centers. AWS AI Factories provide dedicated, fully managed AI infrastructure and AWS services in customers’ data centers. With this launch, customers can use Claude and OpenAI models for workloads with strict security, regulatory, and data sovereignty requirements. Each AWS AI Factory combines AI accelerators, high-performance networking, compute, storage, and a broad set of AWS services. Using familiar Amazon Bedrock APIs, customers can build adv",
+      "figures": [],
+      "score": 7
+    },
+    {
+      "id": "c63ce7d06384",
+      "title": "Land & Expand: Not All Megawatts Are Created Equal",
+      "url": "https://www.datacenterfrontier.com/energy/article/55419570/land-expand-not-all-megawatts-are-created-equal",
+      "date": "2026-12-02T16:30:10.000Z",
+      "publisher": "Data Center Frontier",
+      "feed": "dcf",
+      "kind": "trade",
+      "summary": "New agreements involving Hut 8, Giga Energy, Blackstone, AWS and other industry players reveal how access to power, customer commitments and increasingly sophisticated financing arrangements are reconfiguring the economics of AI data center development.",
+      "figures": [],
+      "score": 6
+    },
+    {
+      "id": "406ed4418ac6",
+      "title": "Vertical Data announces Swedish data center sale and planned expansion into Canada",
+      "url": "https://www.datacenterdynamics.com/en/news/vertical-data-announces-swedish-data-center-sale-and-planned-expansion-into-canada",
+      "date": "2026-12-02T17:33:46.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Sale is to a joint venture between its subsidiary and an unnamed third party",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "81c87dc4ea2a",
+      "title": "ITW Asia: How power is redrawing the AI infrastructure map",
+      "url": "https://capacityglobal.com/news/itw-asia-how-power-is-redrawing-the-ai-infrastructure-map",
+      "date": "2026-12-02T16:40:01.000Z",
+      "publisher": "Capacity Media",
+      "feed": "capacity",
+      "kind": "general",
+      "summary": "As data centre developers face rising pressure to invest in electricity generation, industry leaders at ITW Asia 2026 explored how energy economics, grid partnerships and government policy are reshaping the competitive landscape. The post ITW Asia: How power is redrawing the AI infrastructure map appeared first on Capacity .",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "595f3dca85e5",
+      "title": "US House passes bill to overhaul federal permitting and make data centers cover generation and transmission costs",
+      "url": "https://www.datacenterdynamics.com/en/news/us-house-passes-bill-to-overhaul-federal-permitting-and-make-data-centers-cover-generation-and-transmission-costs",
+      "date": "2026-12-02T13:33:13.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "President Trump has pledged to sign it into law",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "339667448542",
+      "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+      "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26",
+      "date": "2026-12-02T21:58:18.000Z",
+      "publisher": "NVIDIA Newsroom",
+      "feed": "nvidia",
+      "kind": "press",
+      "summary": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical minerals. Darío Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice president of hyperscale and high-performance computing at NVIDIA, took stock of the Genesis […]",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "84212e7f2669",
+      "title": "MaiaEdge Named Startup of the Year at the 2026 World Communication Awards",
+      "url": "https://datacenterpost.com/maiaedge-named-startup-of-the-year-at-the-2026-world-communication-awards",
+      "date": "2026-12-02T18:30:03.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR MaiaEdge won Startup of the Year at the 2026 World Communication Awards. Its SD-Ethernet platform lets service providers, data centers and AI clouds extend private networks over fiber, DIA, satellite and 5G in minutes instead of months. Each new connection becomes a place to sell Layer 2 services, including private cloud access and sovereign […] The post MaiaEdge Named Startup of the Year at the 2026 World Communication Awards appeared first on Data Center POST .",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "38105c751fa2",
+      "title": "Fiber Does Not Have to Break to Disrupt a Data Center",
+      "url": "https://datacenterpost.com/fiber-does-not-have-to-break-to-disrupt-a-data-center",
+      "date": "2026-12-02T17:00:20.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR Link up doesn’t mean healthy: A damaged or bent fiber can keep the port at its configured speed while uncorrected errors drop frames. TCP then retransmits and slows down, so applications run slowly. Margin is the thing to protect: Tight bends, pinched patch cords and dirty connectors use up optical loss budget. FEC can […] The post Fiber Does Not Have to Break to Disrupt a Data Center appeared first on Data Center POST .",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "01077f091fe5",
+      "title": "Data Center World Canada 2026: AI Ambitions Hinge on Data Center Capacity",
+      "url": "https://www.datacenterknowledge.com/build-design/data-center-world-canada-2026-ai-ambitions-hinge-on-who-gets-data-center-capacity",
+      "date": "2026-12-02T16:42:45.000Z",
+      "publisher": "Data Center Knowledge",
+      "feed": "dck",
+      "kind": "trade",
+      "summary": "Equinix, EllisDon and WZMH executives warn that foreign AI demand, permitting hurdles and construction constraints could complicate Canada's effort to capture more of AI's economic value.",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "9b3549a85832",
+      "title": "Why better storage technology does not automatically lead to data center adoption",
+      "url": "https://www.datacenterdynamics.com/en/opinions/why-better-storage-technology-does-not-automatically-lead-to-data-center-adoption",
+      "date": "2026-12-02T15:30:37.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "The importance of repeatability",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "f3b1be3be5ff",
+      "title": "Kepler secures additional $430m for expansion of its space-to-space Internet network",
+      "url": "https://www.datacenterdynamics.com/en/news/kepler-secures-additional-430m-for-expansion-of-its-space-to-space-internet-network",
+      "date": "2026-12-02T15:29:12.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Largest funding round for the company to date",
+      "figures": [
+        "$430m"
+      ],
+      "score": 4
+    },
+    {
+      "id": "d0a6e8e5eb47",
+      "title": "GreenScale’s Liam Newcombe on winning over data centre communities",
+      "url": "https://capacityglobal.com/news/greenscales-liam-newcombe-on-winning-over-data-centre-communities",
+      "date": "2026-12-02T15:02:26.000Z",
+      "publisher": "Capacity Media",
+      "feed": "capacity",
+      "kind": "general",
+      "summary": "Data centre developers need to stop operating in the shadows if they want communities to accept new projects, according to Liam Newcombe, senior vice president of product, energy strategy and innovation at GreenScale. The post GreenScale’s Liam Newcombe on winning over data centre communities appeared first on Capacity .",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "2a1152e7edba",
+      "title": "US data center companies struggling to fill technician vacancies - report",
+      "url": "https://www.datacenterdynamics.com/en/news/us-data-center-companies-struggling-to-fill-technician-vacancies-report",
+      "date": "2026-12-02T13:50:35.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "More than a third of job listings remain live for 100+ days",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "5c976535e1de",
+      "title": "Why Workforce Development Is Critical to the Next Phase of Data Center Growth",
+      "url": "https://datacenterpost.com/why-workforce-development-is-critical-to-the-next-phase-of-data-center-growth",
+      "date": "2026-12-02T13:00:07.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR As AI and digital infrastructure demand accelerate, developing a skilled technical workforce is becoming increasingly critical to the data center industry’s ability to scale. Compu Dynamics’ latest $55,000 donation to Northern Virginia Community College (NOVA) brings its cumulative contributions to more than $250,000, supporting technical education and career development. Long-term partnerships between data center […] The post Why Workforce Development Is Critical to the Next Phase of Data Center Growth appeared first on Data Center POST .",
+      "figures": [
+        "$55,000 ",
+        "$250,000, "
+      ],
+      "score": 4
+    },
+    {
+      "id": "32e2f7d55e5a",
+      "title": "Why Data Centers Create More Jobs Than You Think",
+      "url": "https://www.datacenterknowledge.com/data-center-career-development/why-data-centers-create-more-jobs-than-you-think",
+      "date": "2026-12-02T10:00:00.000Z",
+      "publisher": "Data Center Knowledge",
+      "feed": "dck",
+      "kind": "trade",
+      "summary": "Data centers create relatively few on-site jobs, but they support a much broader workforce across manufacturing, logistics, telecom, real estate, and IT.",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "c3c15873b552",
+      "title": "Why peak kilowatts tell only part of the AI rack power story",
+      "url": "https://datacentrereview.com/2026/12/why-peak-kilowatts-tell-only-part-of-the-ai-rack-power-story",
+      "date": "2026-12-02T08:00:00.000Z",
+      "publisher": "Data Centre Review",
+      "feed": "dcr",
+      "kind": "trade",
+      "summary": "Enough kilowatts on paper? That won't tell you what happens when a PSU fails just as GPUs demand more power. The real answer lies in the transient.",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "fa8764acf0b3",
+      "title": "Leipzig University constructs AI data center in Saxony Germany",
+      "url": "https://w.media/leipzig-university-constructs-ai-data-center-in-saxony-germany",
+      "date": "2026-12-02T04:17:30.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Leipzig University has begun construction of an AI data center at its Old Trade Fair site (Alte Messe Leipzig), which is a hub for life sciences, biotechnology teaching, and research in Saxony, Germany. The facility, known as KIRZL, will expand the university’s computing capacity and provide infrastructure for AI-supported research and teaching at universities and […]",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "1da41bc591d4",
+      "title": "Millicom acquires Entel Peru for $1.7bn",
+      "url": "https://www.datacenterdynamics.com/en/news/millicom-buys-entel-peru-for-1714-million-and-expands-tigo",
+      "date": "2026-12-02T18:00:46.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Expands the company's presence in Latin America to 13 markets",
+      "figures": [
+        "$1.7bn"
+      ],
+      "score": 3
+    }
+  ]
+}

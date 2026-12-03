@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T02:38:58.016Z",
+ "generated": "2026-12-03T02:40:32.927Z",
  "base": "https://coloprice.com",
  "mode": "remote",
  "license": "Coloprice data: CC BY 4.0 (own data). Read-only snapshot.",
@@ -381,7 +381,7 @@
    "citeAs": "Coloprice GPU Rental Price Index",
    "url": "https://coloprice.com/data/gpu-price-index.json",
    "page": "https://coloprice.com/gpu/",
-   "asOf": "2026-11-27",
+   "asOf": "2026-12-02",
    "gpus": [
     {
      "model": "NVIDIA GB200 (per GPU, NVL72)",
@@ -394,8 +394,8 @@
     {
      "model": "NVIDIA B200 (180GB)",
      "vramGb": 180,
-     "median": 7.4,
-     "min": 3.69,
+     "median": 8.4,
+     "min": 2.99,
      "max": 16.11,
      "contract1y": null
     },
@@ -418,7 +418,7 @@
     {
      "model": "NVIDIA H100 (80GB)",
      "vramGb": 80,
-     "median": 3.7,
+     "median": 3.5,
      "min": 1.3,
      "max": 12.29,
      "contract1y": 3.26
@@ -466,10 +466,10 @@
    ],
    "facts": [
     "NVIDIA GB200 (per GPU, NVL72): on-demand median $13.25/GPU-hr, low $8, high $27.04, 1-year contract $10.58",
-    "NVIDIA B200 (180GB): on-demand median $7.4/GPU-hr, low $3.69, high $16.11, 1-year contract n/a",
+    "NVIDIA B200 (180GB): on-demand median $8.4/GPU-hr, low $2.99, high $16.11, 1-year contract n/a",
     "AMD MI355X (288GB): on-demand median $7/GPU-hr, low $5.99, high $8.6, 1-year contract $4.25",
     "NVIDIA H200 (141GB): on-demand median $4.8/GPU-hr, low $2.09, high $13.78, 1-year contract $3.4",
-    "NVIDIA H100 (80GB): on-demand median $3.7/GPU-hr, low $1.3, high $12.29, 1-year contract $3.26",
+    "NVIDIA H100 (80GB): on-demand median $3.5/GPU-hr, low $1.3, high $12.29, 1-year contract $3.26",
     "AMD MI300X (192GB): on-demand median $2.99/GPU-hr, low $1.71, high $12, 1-year contract $1.91",
     "NVIDIA A100 (80GB): on-demand median $1.75/GPU-hr, low $0.53, high $5.07, 1-year contract $1.59",
     "NVIDIA L40S (48GB): on-demand median $1.53/GPU-hr, low $0.38, high $3.77, 1-year contract $1.09",
@@ -479,7 +479,7 @@
   },
   "gpuHistory": {
    "title": "GPU rental price history",
-   "asOf": "2026-11-27",
+   "asOf": "2026-12-02",
    "url": "https://coloprice.com/api/history/gpu-prices.json",
    "format": [
     "date",
@@ -567,6 +567,13 @@
       1.3,
       12.29,
       3.26
+     ],
+     [
+      "2026-12-02",
+      3.5,
+      1.3,
+      12.29,
+      3.26
      ]
     ],
     "NVIDIA H200 (141GB)": [
@@ -618,6 +625,13 @@
       2.09,
       13.78,
       3.4
+     ],
+     [
+      "2026-12-02",
+      4.8,
+      2.09,
+      13.78,
+      3.4
      ]
     ],
     "NVIDIA B200 (180GB)": [
@@ -662,6 +676,13 @@
       3.69,
       16.11,
       null
+     ],
+     [
+      "2026-12-02",
+      8.4,
+      2.99,
+      16.11,
+      null
      ]
     ],
     "NVIDIA GB200 (per GPU, NVL72)": [
@@ -695,6 +716,13 @@
      ],
      [
       "2026-11-25",
+      13.25,
+      8,
+      27.04,
+      10.58
+     ],
+     [
+      "2026-12-02",
       13.25,
       8,
       27.04,
@@ -743,6 +771,13 @@
       0.53,
       5.07,
       1.59
+     ],
+     [
+      "2026-12-02",
+      1.75,
+      0.53,
+      5.07,
+      1.59
      ]
     ],
     "NVIDIA L40S (48GB)": [
@@ -776,6 +811,13 @@
      ],
      [
       "2026-11-25",
+      1.53,
+      0.38,
+      3.77,
+      1.09
+     ],
+     [
+      "2026-12-02",
       1.53,
       0.38,
       3.77,
@@ -824,6 +866,13 @@
       1.71,
       12,
       1.91
+     ],
+     [
+      "2026-12-02",
+      2.99,
+      1.71,
+      12,
+      1.91
      ]
     ],
     "AMD MI355X (288GB)": [
@@ -857,6 +906,13 @@
      ],
      [
       "2026-11-25",
+      7,
+      5.99,
+      8.6,
+      4.25
+     ],
+     [
+      "2026-12-02",
       7,
       5.99,
       8.6,
@@ -898,6 +954,13 @@
       0.25,
       1.09,
       null
+     ],
+     [
+      "2026-12-02",
+      0.72,
+      0.25,
+      1.09,
+      null
      ]
     ],
     "NVIDIA RTX 4090 (24GB)": [
@@ -935,13 +998,20 @@
       0.13,
       0.74,
       0.27
+     ],
+     [
+      "2026-12-02",
+      0.42,
+      0.13,
+      0.74,
+      0.27
      ]
     ]
    }
   },
   "coloHistory": {
    "title": "Wholesale colocation price history",
-   "asOf": "2026-11-25",
+   "asOf": "2026-12-02",
    "url": "https://coloprice.com/api/history/colo-index.json",
    "format": [
     "date",
@@ -985,6 +1055,10 @@
      [
       "2026-11-25",
       196
+     ],
+     [
+      "2026-12-02",
+      196
      ]
     ],
     "northern-virginia": [
@@ -1023,6 +1097,10 @@
      [
       "2026-11-25",
       173
+     ],
+     [
+      "2026-12-02",
+      173
      ]
     ],
     "singapore": [
@@ -1057,6 +1135,10 @@
      [
       "2026-11-25",
       403
+     ],
+     [
+      "2026-12-02",
+      403
      ]
     ],
     "chicago": [
@@ -1070,6 +1152,10 @@
      ],
      [
       "2026-11-25",
+      215
+     ],
+     [
+      "2026-12-02",
       215
      ]
     ],
@@ -1085,6 +1171,10 @@
      [
       "2026-11-25",
       250
+     ],
+     [
+      "2026-12-02",
+      250
      ]
     ],
     "tokyo": [
@@ -1098,6 +1188,10 @@
      ],
      [
       "2026-11-25",
+      280
+     ],
+     [
+      "2026-12-02",
       280
      ]
     ],
@@ -1113,6 +1207,10 @@
      [
       "2026-11-25",
       295
+     ],
+     [
+      "2026-12-02",
+      295
      ]
     ],
     "sydney": [
@@ -1126,6 +1224,10 @@
      ],
      [
       "2026-11-25",
+      188
+     ],
+     [
+      "2026-12-02",
       188
      ]
     ],
@@ -1141,6 +1243,10 @@
      [
       "2026-11-25",
       260
+     ],
+     [
+      "2026-12-02",
+      260
      ]
     ],
     "santiago": [
@@ -1154,6 +1260,10 @@
      ],
      [
       "2026-11-25",
+      200
+     ],
+     [
+      "2026-12-02",
       200
      ]
     ],
@@ -1169,6 +1279,10 @@
      [
       "2026-11-25",
       190
+     ],
+     [
+      "2026-12-02",
+      190
      ]
     ],
     "sao-paulo": [
@@ -1183,6 +1297,10 @@
      [
       "2026-11-25",
       160
+     ],
+     [
+      "2026-12-02",
+      160
      ]
     ],
     "london": [
@@ -1192,6 +1310,10 @@
      ],
      [
       "2026-11-25",
+      213
+     ],
+     [
+      "2026-12-02",
       213
      ]
     ],
@@ -1203,6 +1325,10 @@
      [
       "2026-11-25",
       180
+     ],
+     [
+      "2026-12-02",
+      180
      ]
     ],
     "paris": [
@@ -1212,6 +1338,10 @@
      ],
      [
       "2026-11-25",
+      190
+     ],
+     [
+      "2026-12-02",
       190
      ]
     ],
@@ -1223,6 +1353,10 @@
      [
       "2026-11-25",
       173
+     ],
+     [
+      "2026-12-02",
+      173
      ]
     ],
     "houston": [
@@ -1232,6 +1366,10 @@
      ],
      [
       "2026-11-25",
+      180
+     ],
+     [
+      "2026-12-02",
       180
      ]
     ],
@@ -1243,6 +1381,10 @@
      [
       "2026-11-25",
       213
+     ],
+     [
+      "2026-12-02",
+      213
      ]
     ],
     "phoenix": [
@@ -1252,6 +1394,10 @@
      ],
      [
       "2026-11-25",
+      195
+     ],
+     [
+      "2026-12-02",
       195
      ]
     ],
@@ -1263,6 +1409,10 @@
      [
       "2026-11-25",
       193
+     ],
+     [
+      "2026-12-02",
+      193
      ]
     ],
     "silicon-valley": [
@@ -1272,6 +1422,10 @@
      ],
      [
       "2026-11-25",
+      238
+     ],
+     [
+      "2026-12-02",
       238
      ]
     ],
@@ -1283,6 +1437,10 @@
      [
       "2026-11-25",
       205
+     ],
+     [
+      "2026-12-02",
+      205
      ]
     ],
     "new-york": [
@@ -1293,6 +1451,10 @@
      [
       "2026-11-25",
       213
+     ],
+     [
+      "2026-12-02",
+      213
      ]
     ]
    }
@@ -1302,7 +1464,7 @@
    "citeAs": "Coloprice pipeline tracker",
    "url": "https://coloprice.com/data/data-center-pipeline.csv",
    "page": "https://coloprice.com/pipeline/",
-   "asOf": "2026-12-02",
+   "asOf": "2026-12-03",
    "note": "Coloprice — Data Center Construction Pipeline · published capacity only · CC BY 4.0 · cite coloprice.com/pipeline/",
    "rows": [
     {
@@ -1802,7 +1964,7 @@
    "citeAs": "Coloprice M&A tracker",
    "url": "https://coloprice.com/data/transactions.csv",
    "page": "https://coloprice.com/transactions/",
-   "asOf": "2026-12-02",
+   "asOf": "2026-12-03",
    "deals": [
     {
      "target": "Aligned Data Centers",
@@ -2447,7 +2609,7 @@
    "url": "https://coloprice.com/data/operator-rankings.json",
    "page": "https://coloprice.com/companies/",
    "license": "CC BY 4.0 — free to use with a visible link to https://coloprice.com",
-   "asOf": "2026-12-01",
+   "asOf": "2026-12-02",
    "method": "Counts of facilities tracked in the Coloprice catalogue per operator (one company = one canonical name; joint ventures counted separately). MW = sum of published capacity only; mwCount = how many of the operator’s sites publish MW.",
    "totals": {
     "operators": 2324,
@@ -7245,7 +7407,7 @@
     }
    },
    "facts": [
-    "Catalogue: 2324 operators, 6189 facilities in 184 countries (as of 2026-12-01)",
+    "Catalogue: 2324 operators, 6189 facilities in 184 countries (as of 2026-12-02)",
     "Largest by tracked facilities — #1 Equinix: 269 tracked facilities in 37 countries, 125 MW published (5 of 269 sites publish MW)",
     "Largest by tracked facilities — #2 Digital Realty: 231 tracked facilities in 29 countries, 290 MW published (13 of 231 sites publish MW)",
     "Largest by tracked facilities — #3 NTT Global Data Centers: 82 tracked facilities in 17 countries, 1,756 MW published (64 of 82 sites publish MW)",

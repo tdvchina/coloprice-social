@@ -1,0 +1,53 @@
+{
+  "slug": "coloprice-top-global-2026-12-03",
+  "format": "coloprice-top",
+  "status": "ready",
+  "created": "2026-12-03",
+  "publishBy": "2026-12-17",
+  "topic": "Coloprice Top: largest data centre operators worldwide by tracked facilities",
+  "sources": [],
+  "dataHooks": [
+    {
+      "id": "rank",
+      "dataset": "Coloprice operator rankings",
+      "url": "https://coloprice.com/data/operator-rankings.json",
+      "asOf": "2026-12-02",
+      "facts": [
+        "Catalogue: 2324 operators, 6189 facilities in 184 countries (as of 2026-12-02)",
+        "Largest by tracked facilities — #1 Equinix: 269 tracked facilities in 37 countries, 125 MW published (5 of 269 sites publish MW)",
+        "Largest by tracked facilities — #2 Digital Realty: 231 tracked facilities in 29 countries, 290 MW published (13 of 231 sites publish MW)",
+        "Largest by tracked facilities — #3 NTT Global Data Centers: 82 tracked facilities in 17 countries, 1,756 MW published (64 of 82 sites publish MW)",
+        "Largest by tracked facilities — #4 DataBank: 76 tracked facilities in 2 countries, 1,023 MW published (76 of 76 sites publish MW)",
+        "Largest by tracked facilities — #5 EdgeConneX: 56 tracked facilities in 16 countries, 575 MW published (26 of 56 sites publish MW)",
+        "Largest by tracked facilities — #6 STACK Infrastructure: 49 tracked facilities in 11 countries, 5,673 MW published (48 of 49 sites publish MW)",
+        "Largest by tracked facilities — #7 Cologix: 49 tracked facilities in 2 countries, 124 MW published (8 of 49 sites publish MW)",
+        "Largest by tracked facilities — #8 Iron Mountain: 48 tracked facilities in 7 countries, 1,000 MW published (44 of 48 sites publish MW)"
+      ]
+    }
+  ],
+  "slides": [
+    {"type":"cover","layout":"split","split":"rows","tones":["lime","dark"],"theme":"lime","kicker":"Coloprice Top","headline":"Who runs the most data centres?","figure":{"value":"269","label":"tracked facilities: Equinix, #1 worldwide"},"refs":["rank"]},
+    {"type":"chart","kind":"hbar","title":"Top 8 operators by tracked facilities","unit":"Facilities in the Coloprice catalogue · 2 Dec 2026","data":[
+      {"label":"Equinix","value":269},
+      {"label":"Digital Realty","value":231},
+      {"label":"NTT Global Data Centers","value":82},
+      {"label":"DataBank","value":76},
+      {"label":"EdgeConneX","value":56},
+      {"label":"STACK Infrastructure","value":49},
+      {"label":"Cologix","value":49},
+      {"label":"Iron Mountain","value":48}],"highlight":0,"caption":"The top two are far ahead of #3.","refs":["rank"]},
+    {"type":"photo","image":"dc-equinix-am4-amsterdam-bridge","headline":"Equinix AM4, Amsterdam","caption":"A facility of the top operator by tracked facilities.","focus":"center","refs":["rank"]},
+    {"type":"list","title":"Reach and published MW","unit":"Countries · MW published","rows":[
+      {"label":"Equinix","value":"37","note":"125 MW, 5 of 269 sites","highlight":true},
+      {"label":"Digital Realty","value":"29","note":"290 MW, 13 of 231 sites"},
+      {"label":"NTT Global Data Centers","value":"17","note":"1,756 MW, 64 of 82 sites"},
+      {"label":"EdgeConneX","value":"16","note":"575 MW, 26 of 56 sites"},
+      {"label":"DataBank","value":"2","note":"1,023 MW, 76 of 76 sites"}],"footnote":"MW = sum of capacity the operator publishes; not all sites do.","refs":["rank"]},
+    {"type":"stat","label":"A surprise at #6","value":"5,673","unit":"MW published","context":"STACK Infrastructure: 49 tracked facilities in 11 countries, 48 of 49 sites publish MW.","refs":["rank"]},
+    {"type":"stat","label":"Depth over breadth at #4","value":"2","unit":"countries","context":"DataBank has 76 tracked facilities in 2 countries; all 76 sites publish MW (1,023 MW).","accent":false,"refs":["rank"]},
+    {"type":"closing","text":"Operators ranked by tracked facilities in the Coloprice catalogue. A count, not an endorsement.","cta":"Follow for the weekly Coloprice Top."}
+  ],
+  "caption": "269 facilities: Equinix leads the Coloprice ranking of operators by tracked facilities worldwide.\n\nDigital Realty follows with 231, then NTT Global Data Centers with 82, DataBank with 76 and EdgeConneX with 56. The catalogue covers 2324 operators and 6189 facilities in 184 countries.\n\nFootprints differ: Equinix spans 37 countries, DataBank 2. STACK Infrastructure publishes 5,673 MW across 48 of its 49 sites. Largest by tracked facilities, not an endorsement.\n\nData: Coloprice operator rankings, 2 Dec 2026. Sources on the last slide.\nFeatured: @nttdata @databank.ltd\n\nWhich matters more for a colocation buyer: a global footprint or a dense national hub? Full ranking: link in bio.",
+  "hashtags": ["#datacenter","#colocation","#AIinfrastructure","#hyperscale"],
+  "userTags": [{"username":"nttdata","slide":2},{"username":"databank.ltd","slide":2}]
+}
