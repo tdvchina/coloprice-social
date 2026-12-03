@@ -677,6 +677,30 @@
         4,
         5
       ]
+    },
+    "how-dc-work-01-ai-rack-100-homes": {
+      "skipped": "not in content/queue",
+      "at": "2026-12-03T15:38:27.417Z"
+    },
+    "how-dc-work-02-unplug-data-center": {
+      "skipped": "not in content/queue",
+      "at": "2026-12-03T15:38:27.417Z"
+    },
+    "how-dc-work-03-servers-in-liquid": {
+      "skipped": "not in content/queue",
+      "at": "2026-12-03T15:38:27.418Z"
+    },
+    "index-weekly-move-2026-11-30": {
+      "id": "2128514217883943174",
+      "url": "https://x.com/coloprice/status/2128514217883943174",
+      "postedAt": "2026-12-03T15:38:30.493Z",
+      "bangkokDate": "2026-12-03",
+      "slides": [
+        1,
+        2,
+        3,
+        4
+      ]
     }
   }
 }
