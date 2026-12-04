@@ -737,6 +737,30 @@
         3,
         4
       ]
+    },
+    "how-dc-work-04-chip-to-gigawatt": {
+      "skipped": "not in content/queue",
+      "at": "2026-12-04T15:32:56.549Z"
+    },
+    "how-dc-work-05-why-so-loud": {
+      "skipped": "not in content/queue",
+      "at": "2026-12-04T15:32:56.549Z"
+    },
+    "how-dc-work-06-tier-iii-explained": {
+      "skipped": "not in content/queue",
+      "at": "2026-12-04T15:32:56.549Z"
+    },
+    "gpu-rent-check-2026-12-01": {
+      "id": "2128875217279951060",
+      "url": "https://x.com/coloprice/status/2128875217279951060",
+      "postedAt": "2026-12-04T15:32:59.415Z",
+      "bangkokDate": "2026-12-04",
+      "slides": [
+        1,
+        2,
+        3,
+        4
+      ]
     }
   }
 }
