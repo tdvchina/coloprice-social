@@ -1,0 +1,492 @@
+{
+  "generated": "2026-12-04T02:31:56.256Z",
+  "windowHours": 72,
+  "feeds": [
+    {
+      "id": "aws",
+      "ok": true,
+      "items": 100,
+      "kept": 4
+    },
+    {
+      "id": "capacity",
+      "ok": true,
+      "items": 10,
+      "kept": 6
+    },
+    {
+      "id": "dcd",
+      "ok": true,
+      "items": 20,
+      "kept": 12
+    },
+    {
+      "id": "dcf",
+      "ok": true,
+      "items": 25,
+      "kept": 4
+    },
+    {
+      "id": "dck",
+      "ok": true,
+      "items": 50,
+      "kept": 6
+    },
+    {
+      "id": "dcpost",
+      "ok": true,
+      "items": 100,
+      "kept": 11
+    },
+    {
+      "id": "dcr",
+      "ok": true,
+      "items": 20,
+      "kept": 3
+    },
+    {
+      "id": "equinix",
+      "ok": true,
+      "items": 6,
+      "kept": 0
+    },
+    {
+      "id": "nextplatform",
+      "ok": true,
+      "items": 84,
+      "kept": 1
+    },
+    {
+      "id": "nvidia",
+      "ok": true,
+      "items": 20,
+      "kept": 3
+    },
+    {
+      "id": "register",
+      "ok": true,
+      "items": 50,
+      "kept": 1
+    },
+    {
+      "id": "sth",
+      "ok": true,
+      "items": 6,
+      "kept": 1
+    },
+    {
+      "id": "uptime",
+      "ok": true,
+      "items": 10,
+      "kept": 0
+    },
+    {
+      "id": "wmedia",
+      "ok": true,
+      "items": 10,
+      "kept": 9
+    }
+  ],
+  "items": [
+    {
+      "id": "48c934f3c0e9",
+      "title": "The AI Industry Cannot Build Its Way Out Of The Infrastructure Gap",
+      "url": "https://datacenterpost.com/ai-infrastructure-gap",
+      "date": "2026-12-03T13:00:46.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR AI data center demand is driving multi-billion-dollar greenfield campuses, but most of them won’t deliver for three to five years. JLL estimates 100 GW of new capacity by 2030 could cost up to $3 trillion. Capital isn’t the bottleneck. Timing is. Power plants now take a median of 61 months to go from interconnection […] The post The AI Industry Cannot Build Its Way Out Of The Infrastructure Gap appeared first on Data Center POST .",
+      "figures": [
+        "100 GW",
+        "$3 "
+      ],
+      "score": 12
+    },
+    {
+      "id": "3dd31d2884a8",
+      "title": "Thailand’s 10GW power gap pushes AI data centres off-grid",
+      "url": "https://capacityglobal.com/news/thailands-10gw-power-gap-pushes-ai-data-centres-off-grid",
+      "date": "2026-12-03T12:13:14.000Z",
+      "publisher": "Capacity Media",
+      "feed": "capacity",
+      "kind": "general",
+      "summary": "Asia's AI data centre pipeline is running into a power wall. Several speakers at ITW Asia 2026 in Singapore said developers can no longer count on national grids for new capacity. The post Thailand’s 10GW power gap pushes AI data centres off-grid appeared first on Capacity .",
+      "figures": [
+        "10GW"
+      ],
+      "score": 11
+    },
+    {
+      "id": "d90eddba51c5",
+      "title": "Skylab upsizes South Australia data centre to 1.2GW, adds up to 840MW gas plant",
+      "url": "https://w.media/skylab-upsizes-south-australia-data-centre-to-1-2gw-adds-up-to-840mw-gas-plant",
+      "date": "2026-12-04T00:02:24.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Skylab Australia has increased the proposed capacity of its Cooke Plains data centre in South Australia’s Coorong district by 50 percent to 1.2GW, with a revised energy plan including gas-fired generation and a 400MW battery. The proposed Cooke Plains Hub, located at Lot 50 Dukes Highway, about 18km south of Tailem Bend, was previously expected […]",
+      "figures": [
+        "1.2GW",
+        "840MW",
+        "50 percent",
+        "400MW"
+      ],
+      "score": 10
+    },
+    {
+      "id": "5d0ee34d65ee",
+      "title": "Australia's Queensland delays assessment of proposed 1.4GW Anthropic data center following local pushback",
+      "url": "https://www.datacenterdynamics.com/en/news/australias-queensland-delays-assessment-of-proposed-14gw-anthropic-data-center-following-local-pushback",
+      "date": "2026-12-03T16:20:21.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "State plans to tighten data center approval process",
+      "figures": [
+        "1.4GW"
+      ],
+      "score": 10
+    },
+    {
+      "id": "0751f45af04e",
+      "title": "Why Power Delivery Belongs in Every Data Center Risk Review",
+      "url": "https://datacenterpost.com/why-power-delivery-belongs-in-every-data-center-risk-review",
+      "date": "2026-12-03T15:00:22.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR A data center can finish construction while the utility connection is still pending. It then sits idle, racking up costs with no revenue. Traditional budgets assume power arrives when construction ends. AI campuses can draw up to 1 GW each, and grid capacity limits and utility upgrades are outside the developer’s control. Tie funding […] The post Why Power Delivery Belongs in Every Data Center Risk Review appeared first on Data Center POST .",
+      "figures": [
+        "1 GW"
+      ],
+      "score": 10
+    },
+    {
+      "id": "8a172a44a3cd",
+      "title": "OpenAI in talks with SB Energy for 300MW Jalapeño chip deployment at ‘Freebird’ data center in Texas - report",
+      "url": "https://www.datacenterdynamics.com/en/news/openai-in-talks-with-sb-energy-for-300mw-jalape%C3%B1o-chip-deployment-at-freebird-data-center-in-texas-report",
+      "date": "2026-12-03T12:26:12.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "SB Energy in talks to borrow billions of dollars to support the data center’s build out",
+      "figures": [
+        "300MW"
+      ],
+      "score": 8
+    },
+    {
+      "id": "939012913d06",
+      "title": "nLighten enters Swedish market with acquisition of Stockholm data center",
+      "url": "https://w.media/nlighten-enters-swedish-market-with-acquisition-of-stockholm-data-center",
+      "date": "2026-12-03T04:47:50.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "nLighten, a European data center operator, has entered the Swedish market after acquiring a data center in Stockholm from Verizon, an American telecommunications company, expanding its presence to more than 30 locations across eight European countries. Located in Lunda, Stockholm, the facility will serve demand for colocation and high-density computing, including infrastructure supporting large language […]",
+      "figures": [],
+      "score": 8
+    },
+    {
+      "id": "d87b40495730",
+      "title": "Liteon and MaiaEdge offer micro data center and connectivity solution for inferencing",
+      "url": "https://www.datacenterdynamics.com/en/news/liteon-and-maiaedge-offer-micro-data-center-and-connectivity-solution-for-inferencing",
+      "date": "2026-12-03T15:12:54.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Companies to deploy GPU capacity for connectivity provider HDCO in Plano, Texas",
+      "figures": [],
+      "score": 7
+    },
+    {
+      "id": "30b5517c7a6c",
+      "title": "Meta negotiating deal with Blackstone-backed neocloud Crux AI to lease 375MW of TPU capacity – report",
+      "url": "https://www.datacenterdynamics.com/en/news/meta-negotiating-deal-with-blackstone-backed-neocloud-crux-ai-to-lease-375mw-of-tpu-capacity-report",
+      "date": "2026-12-03T12:38:57.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Proposed five-year agreement thought to be worth tens of billions of dollars",
+      "figures": [
+        "375MW"
+      ],
+      "score": 7
+    },
+    {
+      "id": "23090ab9b7e1",
+      "title": "StarMason breaks ground on hyperscale data center campus in Ho Chi Minh City",
+      "url": "https://w.media/starmason-breaks-ground-on-hyperscale-data-center-campus-in-ho-chi-minh-city",
+      "date": "2026-12-03T11:34:49.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "StarMason, a joint venture between Singapore’s Sembcorp Development, a developer and subsidiary of Sembcorp Industries, and Vietnamese holding company BB Holding, has broken ground on a hyperscale data center campus in Saigon Hi-Tech Park in Ho Chi Minh City. The park is one of Vietnam’s three national high-tech parks. The campus will span roughly 11 […]",
+      "figures": [],
+      "score": 7
+    },
+    {
+      "id": "99bdf0b724ea",
+      "title": "WA planning panel rejects CDC’s proposed Hazelmere data centre",
+      "url": "https://w.media/wa-planning-panel-rejects-cdcs-proposed-hazelmere-data-centre",
+      "date": "2026-12-04T01:34:59.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Western Australia’s Metro Outer Development Assessment Panel has rejected CDC’s proposed data centre at Hazelmere, voting 4–1 against the development after finding that its scale and impact on nearby homes were incompatible with the area’s planning framework. CDC said it respected the panel’s decision and the views of local residents, but argued the case highlighted […]",
+      "figures": [],
+      "score": 6
+    },
+    {
+      "id": "b6d5cbacbf60",
+      "title": "How Johor is rethinking data center cooling",
+      "url": "https://w.media/how-johor-is-rethinking-data-center-cooling",
+      "date": "2026-12-04T01:00:13.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Inside Bridge Data Centres’ Malaysia operations, where reclaimed water, factory-built modules, and local expertise are shaping how hyperscale campuses grow. Could water, that has already served homes and businesses, help cool the servers behind cloud and AI? At Bridge Data Centres’ campus in Ulu Tiram, Johor, that question led to a new source of cooling […]",
+      "figures": [],
+      "score": 6
+    },
+    {
+      "id": "ed1b47e66bb5",
+      "title": "Malaysia to enforce US Rules on advanced chips used in data centers",
+      "url": "https://w.media/malaysia-to-enforce-us-rules-on-advanced-chips-used-in-data-centers",
+      "date": "2026-12-03T09:23:19.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Malaysia will require all data center operators using advanced US made chips to comply with Washington’s export controls, while calling on global chipmakers, including Nvidia, to strengthen customer verification and share purchase information with local authorities. The government had directed all data center operators in Malaysia to follow regulations issued by the US Bureau of […]",
+      "figures": [],
+      "score": 6
+    },
+    {
+      "id": "cf0ab3901613",
+      "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+      "url": "https://blogs.nvidia.com/blog/grid-data-centers",
+      "date": "2026-12-03T23:41:53.000Z",
+      "publisher": "NVIDIA Newsroom",
+      "feed": "nvidia",
+      "kind": "press",
+      "summary": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing activity when more power is […]",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "fa980ebce77e",
+      "title": "Mitsubishi Chemical invests in data center cooling firm ZutaCore",
+      "url": "https://www.datacenterdynamics.com/en/news/mitsubishi-chemical-invests-in-data-center-cooling-firm-zutacore",
+      "date": "2026-12-03T15:50:32.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Undisclosed funding part of vendor's Series C round",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "014e7150f24f",
+      "title": "Beyond Modular: Reengineering the Physical Architecture of AI Infrastructure",
+      "url": "https://www.datacenterfrontier.com/design/article/55422773/beyond-modular-reengineering-the-physical-architecture-of-ai-infrastructure",
+      "date": "2026-12-03T15:02:09.000Z",
+      "publisher": "Data Center Frontier",
+      "feed": "dcf",
+      "kind": "trade",
+      "summary": "New architectures from Fluidstack, Siemens, NVIDIA, STULZ, Vertiv, ZutaCore, Munters and other technology providers are shifting infrastructure complexity from the construction site to the factory while challenging conventional approaches to power distribution, cooling and system integration.",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "86a85abb7902",
+      "title": "What Should Data Center Operators Monitor in Direct-to-Chip Liquid Cooling Systems?",
+      "url": "https://datacenterpost.com/what-should-data-center-operators-monitor-in-direct-to-chip-liquid-cooling-systems",
+      "date": "2026-12-03T14:00:18.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR Direct-to-chip cooling readings only make sense when read together. Temperature, flow, pressure, pump data, and leak signals are different views of one circuit, so no single sensor tells the whole story. Delta T (supply versus return temperature) is a starting point, not a verdict. Interpret it alongside flow and IT load, and note that […] The post What Should Data Center Operators Monitor in Direct-to-Chip Liquid Cooling Systems? appeared first on Data Center POST .",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "b76995e7be20",
+      "title": "National Grid and SP Energy submit multi-billion dollar grid plans as data centers swamp UK connection queue",
+      "url": "https://www.datacenterdynamics.com/en/news/national-grid-and-sp-energy-submit-multi-billion-dollar-grid-plans-as-data-centers-swamp-uk-connection-queue",
+      "date": "2026-12-03T12:20:44.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Ofgem expected to provide a final decision on the plans in 2028",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "40387198b576",
+      "title": "Kioxia XD8 E1.S 1.92TB SSD Review",
+      "url": "https://www.servethehome.com/kioxia-xd8-e1-s-1-92tb-ssd-review",
+      "date": "2026-12-03T21:35:58.000Z",
+      "publisher": "ServeTheHome",
+      "feed": "sth",
+      "kind": "general",
+      "summary": "Today we are looking at Kioxia's XD8, a PCIe Gen5 data center drive in the tiny E1.S form factor that has been optimized for quick read performance The post Kioxia XD8 E1.S 1.92TB SSD Review appeared first on ServeTheHome .",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "3412473ffdc4",
+      "title": "Munters acquires chiller optimization software provider Exergenics",
+      "url": "https://www.datacenterdynamics.com/en/news/munters-acquires-chiller-optimization-software-provider-exergenics",
+      "date": "2026-12-03T16:17:59.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Aussie firm develops optimization software for chiller plants in data centers",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "740d8ff823ac",
+      "title": "SEW.AI partners with Nvidia to develop agentic AI for energy and water utilities",
+      "url": "https://www.datacenterdynamics.com/en/news/sewai-partners-with-nvidia-to-develop-agentic-ai-for-energy-and-water-utilities",
+      "date": "2026-12-03T15:09:30.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Will support utilities in managing rising data center demand",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "82e56399a970",
+      "title": "Data center integrity: Physical security for safeguarding the core",
+      "url": "https://www.datacenterdynamics.com/en/whitepapers/data-center-integrity-physical-security-for-safeguarding-the-core",
+      "date": "2026-12-03T14:59:42.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "A layered approach to safeguarding data center uptime, compliance, and critical assets, from the perimeter to the rack",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "33699f5fb499",
+      "title": "ITW Asia 2026: The connectivity challenge behind gigawatt-scale AI",
+      "url": "https://capacityglobal.com/news/itw-asia-2026-the-connectivity-challenge-behind-gigawatt-scale-ai",
+      "date": "2026-12-03T13:25:09.000Z",
+      "publisher": "Capacity Media",
+      "feed": "capacity",
+      "kind": "general",
+      "summary": "As hyperscale data centres grow in size, longer subsea cable deployment timelines, supply chain constraints and changing traffic patterns are testing the ability of connectivity providers to keep pace with AI demand. The post ITW Asia 2026: The connectivity challenge behind gigawatt-scale AI appeared first on Capacity .",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "88a7379a66c1",
+      "title": "Ecoblox and Rimac install modular data center demonstration unit at Rimac's campus in Croatia",
+      "url": "https://www.datacenterdynamics.com/en/news/ecoblox-and-rimac-install-modular-data-center-demonstration-unit-at-rimacs-campus-in-croatia",
+      "date": "2026-12-03T12:40:43.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Set to serve as a live test platform and customer reference site",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "2fc01124740b",
+      "title": "Data Center Jobs: Engineering, Construction, Commissioning, Sales, Field Service and Facility Tech Jobs Available in Major Data Center Hotspots",
+      "url": "https://www.datacenterfrontier.com/sponsored/article/55422650/pkaza-data-center-jobs-engineering-construction-commissioning-sales-field-service-and-facility-tech-jobs-available-in-major-data-center-hotspots",
+      "date": "2026-12-03T11:48:00.000Z",
+      "publisher": "Data Center Frontier",
+      "feed": "dcf",
+      "kind": "trade",
+      "summary": "Each month Data Center Frontier, in partnership with Pkaza, posts some of the hottest data center career opportunities in the market. Here’s a look at some of the latest data center jobs posted on the Data Center Frontier jobs board, powered by Pkaza Critical Facilities Recruiting.",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "d8924cca5cb5",
+      "title": "UPDATE | Iran threatens to strike AI data centers, US economic interests in the Gulf if war resumes",
+      "url": "https://w.media/update-iran-threatens-to-strike-ai-data-centers-us-economic-interests-in-the-gulf-if-war-resumes",
+      "date": "2026-12-03T09:03:34.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Iran has threatened to retaliate against any new attack by the United States by targeting AI data centers owned or operated by American companies in the Middle East. It has also threatened to target American economic interests in the region. In an interview to CNN, Mohsen Rezaei, head of the Iranian Supreme National Security Council, […]",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "32c98ac6dd2d",
+      "title": "2027: The year for turning talk into talent",
+      "url": "https://datacentrereview.com/2026/12/2027-the-year-for-turning-talk-into-talent-",
+      "date": "2026-12-03T08:00:00.000Z",
+      "publisher": "Data Centre Review",
+      "feed": "dcr",
+      "kind": "trade",
+      "summary": "The data centre industry has spent years talking about its talent shortage. Is 2027 the year it finally turns conversation into action?",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "96077f03f906",
+      "title": "Elon Musk wants 100 ASML EUV lithography machines at Texas TeraFab by end of decade – report",
+      "url": "https://www.datacenterdynamics.com/en/news/elon-musk-wants-100-asml-euv-lithography-machines-at-texas-terafab-by-end-of-decade-report",
+      "date": "2026-12-03T16:00:34.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "But Dutch equipment maker is yet to factor Musk’s $40bn proposed order into its internal forecasts",
+      "figures": [
+        "$40bn"
+      ],
+      "score": 3
+    },
+    {
+      "id": "046642ba93b4",
+      "title": "Vodafone lands US$ 469 million EU package to expand internet access in Africa",
+      "url": "https://w.media/vodafone-lands-us-469-million-eu-package-to-expand-internet-access-in-africa",
+      "date": "2026-12-03T13:46:37.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Vodafone Group, a telecommunications company operating across Europe and Africa, has secured a € 433 million (US$ 469.03 million) investment package that will be used to upgrade and expand its digital connectivity infrastructure in Egypt, Ethiopia, Mozambique, South Africa, and Tanzania. The package is made up of a € 350 million (US$ 379.13 million) loan […]",
+      "figures": [
+        "$ 469 million",
+        "433 million",
+        "$ 469.03 million",
+        "350 million",
+        "$ 379.13 million"
+      ],
+      "score": 3
+    },
+    {
+      "id": "59134b8afeec",
+      "title": "Former Google Cloud networking lead named Groq CEO amid post-Nvidia rebuilding",
+      "url": "https://www.datacenterdynamics.com/en/news/former-google-cloud-networking-lead-named-groq-ceo-amid-post-nvidia-rebuilding",
+      "date": "2026-12-03T12:54:16.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Sachin Gupta to pick up the pieces following $20 billion ‘licensing’ deal",
+      "figures": [
+        "$20 billion"
+      ],
+      "score": 3
+    },
+    {
+      "id": "0cf592c02d31",
+      "title": "Infleqtion to install neutral atom quantum computer at Nvidia research center",
+      "url": "https://w.media/infleqtion-to-install-neutral-atom-quantum-computer-at-nvidia-research-center",
+      "date": "2026-12-03T07:26:12.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Infleqtion Inc (Infleqtion), a quantum computing and quantum sensing systems company, will install its Sqale neutral atom quantum computer at the Nvidia Accelerated Quantum Research Center (NVAQC) located in Boston, Massachusetts. The Sqale quantum computer will be connected to Nvidia GPUs for research into quantum error correction and fault tolerant quantum computing. According to a […]",
+      "figures": [],
+      "score": 3
+    }
+  ]
+}

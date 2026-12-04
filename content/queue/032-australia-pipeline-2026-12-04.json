@@ -1,0 +1,27 @@
+{
+  "slug": "australia-pipeline-2026-12-04",
+  "format": "explainer",
+  "status": "ready",
+  "created": "2026-12-04",
+  "publishBy": "2026-12-11",
+  "theme": "paper",
+  "topic": "Australia: 6,447 MW announced vs 1,010 MW under construction; Skylab 1.2GW in South Australia, CDC Hazelmere (Perth) refused",
+  "sources": [
+    {"id":"skylab","publisher":"W.Media","title":"Skylab upsizes South Australia data centre to 1.2GW, adds up to 840MW gas plant","url":"https://w.media/skylab-upsizes-south-australia-data-centre-to-1-2gw-adds-up-to-840mw-gas-plant","date":"2026-12-04","facts":["Skylab Australia's Cooke Plains Hub, South Australia: proposed capacity raised 50% to 1.2GW","Up to 840MW of gas-fired generation and a 400MW/1,600MWh grid-forming battery","Four 240MW IT blocks, totaling 960MW","No development application lodged yet; Skylab expects to reach the planning assessment stage in Q1 2027","Construction could start in H2 2027, with operations targeted for 2028–2030"]},
+    {"id":"cdc","publisher":"W.Media","title":"WA planning panel rejects CDC's proposed Hazelmere data centre","url":"https://w.media/wa-planning-panel-rejects-cdcs-proposed-hazelmere-data-centre","date":"2026-12-04","facts":["Western Australia's Metro Outer Development Assessment Panel refused CDC's Hazelmere data centre by 4–1","Refusal reasons: building bulk, overshadowing of residents' outdoor spaces, conflict with the site's buffer role; electricity supply was not a formal refusal reason","Additional electricity demand of about 200MW (per Councillor Henderson)","3,263 public submissions, mostly opposed","Investment of AU$337 million","28 days to seek State Administrative Tribunal review"]}
+  ],
+  "dataHooks": [
+    {"id":"pipeline","dataset":"Coloprice pipeline tracker","url":"https://coloprice.com/data/data-center-pipeline.csv","asOf":"2026-12-04","facts":["Australia: 24 projects, 1010 MW under construction, 6447 MW announced","MW announced by country: United States 18343; India 9721; Saudi Arabia 6618; Australia 6447; Malaysia 1642; Thailand 1626; Indonesia 1543; United Kingdom 1169"]}
+  ],
+  "slides": [
+    {"type":"cover","layout":"compare","kicker":"Explainer","headline":"Australia: announced vs under construction","items":[{"label":"Announced","value":"6,447 MW","highlight":true},{"label":"Under construction","value":"1,010 MW"}],"figure":{"value":"6,447","label":"MW announced"},"refs":["pipeline"]},
+    {"type":"chart","kind":"hbar","title":"MW announced by country","unit":"MW · published capacity only","data":[{"label":"United States","value":18343},{"label":"India","value":9721},{"label":"Saudi Arabia","value":6618},{"label":"Australia","value":6447},{"label":"Malaysia","value":1642},{"label":"Thailand","value":1626},{"label":"Indonesia","value":1543},{"label":"UK","value":1169}],"highlight":3,"valueFormat":{"decimals":0},"caption":"Australia: 24 projects tracked.","refs":["pipeline"]},
+    {"type":"stat","label":"Skylab, South Australia: proposed capacity","value":"1.2GW","delta":{"value":"+50%","dir":"up"},"context":"Cooke Plains Hub. No development application lodged yet; planning assessment expected Q1 2027.","refs":["skylab"]},
+    {"type":"list","title":"Skylab Cooke Plains Hub, as reported","rows":[{"label":"IT blocks","value":"4 × 240MW","note":"960MW"},{"label":"Gas generation","value":"up to 840MW"},{"label":"Battery","value":"400MW/1,600MWh"},{"label":"Operations","value":"2028–2030","note":"targeted"}],"footnote":"Construction could start in H2 2027.","refs":["skylab"]},
+    {"type":"photo","image":"dc-nextdc-p2-perth","focus":"center","headline":"Perth: a planning panel said no, 4–1","caption":"CDC Hazelmere was refused on bulk and overshadowing, not power. Pictured: NEXTDC P2, Perth (not the site).","refs":["cdc"]},
+    {"type":"stat","label":"CDC Hazelmere (Perth): additional demand","value":"~200MW","accent":false,"context":"AU$337 million project. 3,263 public submissions, mostly opposed. CDC has 28 days to seek tribunal review.","refs":["cdc"]},
+    {"type":"closing","text":"Independent, sourced numbers on the price of data centres and AI compute.","cta":"Full pipeline table: link in bio"}
+  ],
+  "caption": "6,447 MW announced in Australia, 1,010 MW under construction.\n\nTwo stories this week show why the gap is wide. In South Australia, Skylab raised its proposed Cooke Plains Hub 50% to 1.2GW, with up to 840MW of gas generation; no development application is lodged yet. In Perth, a planning panel refused CDC's Hazelmere data centre 4–1, on building bulk and overshadowing rather than power.\n\nData: Coloprice pipeline tracker, 4 Dec 2026 (published capacity only). Sources on the last slide.\n\nWhich gates the pipeline most in Australia: planning, power or financing? Tell us below. Link in bio.",
+  "hashtags": ["#datacenter","#AIinfrastructure","#Australia","#hyperscale"]
+}
