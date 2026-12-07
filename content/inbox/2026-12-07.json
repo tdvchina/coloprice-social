@@ -1,0 +1,362 @@
+{
+  "generated": "2026-12-07T02:31:13.538Z",
+  "windowHours": 72,
+  "feeds": [
+    {
+      "id": "aws",
+      "ok": true,
+      "items": 100,
+      "kept": 1
+    },
+    {
+      "id": "capacity",
+      "ok": true,
+      "items": 10,
+      "kept": 0
+    },
+    {
+      "id": "dcd",
+      "ok": true,
+      "items": 20,
+      "kept": 11
+    },
+    {
+      "id": "dcf",
+      "ok": true,
+      "items": 25,
+      "kept": 1
+    },
+    {
+      "id": "dck",
+      "ok": true,
+      "items": 50,
+      "kept": 1
+    },
+    {
+      "id": "dcpost",
+      "ok": true,
+      "items": 100,
+      "kept": 0
+    },
+    {
+      "id": "dcr",
+      "ok": true,
+      "items": 20,
+      "kept": 0
+    },
+    {
+      "id": "equinix",
+      "ok": true,
+      "items": 6,
+      "kept": 0
+    },
+    {
+      "id": "nextplatform",
+      "ok": true,
+      "items": 85,
+      "kept": 0
+    },
+    {
+      "id": "nvidia",
+      "ok": true,
+      "items": 20,
+      "kept": 0
+    },
+    {
+      "id": "register",
+      "ok": true,
+      "items": 50,
+      "kept": 1
+    },
+    {
+      "id": "sth",
+      "ok": true,
+      "items": 6,
+      "kept": 1
+    },
+    {
+      "id": "uptime",
+      "ok": true,
+      "items": 10,
+      "kept": 0
+    },
+    {
+      "id": "wmedia",
+      "ok": true,
+      "items": 10,
+      "kept": 5
+    }
+  ],
+  "items": [
+    {
+      "id": "bf100dbf68d2",
+      "title": "AirTrunk plans US$ 20 billion investment in Japan data center expansion",
+      "url": "https://w.media/airtrunk-plans-us-20-billion-investment-in-japan-data-center-expansion",
+      "date": "2026-12-04T04:35:18.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Blackstone-backed hyperscale data center operator, AirTrunk, plans to invest ¥ 3 trillion (US$ 20 billion) in new developments across Japan, adding about 900 MW of IT capacity to meet growing demand for cloud and AI infrastructure. The expansion includes new campuses in Osaka, Greater Tokyo and a regional location yet to be announced. The project […]",
+      "figures": [
+        "$ 20 billion",
+        "900 MW"
+      ],
+      "score": 13
+    },
+    {
+      "id": "7736f24fbcd8",
+      "title": "Banks reassessing US$ 1.2 billion loan for ByteDance data center in Brazil",
+      "url": "https://w.media/banks-reassessing-us-1-2-billion-loan-for-bytedance-data-center-in-brazil",
+      "date": "2026-12-04T12:02:50.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "A loan tied to a 300 MW data center for ByteDance in the Pecém Industrial and Port Complex in Brazil has encountered a hurdle as banks reassess the US$ 1.2 billion loan after the US implemented new export controls for advanced semiconductors last month. According to people familiar with the matter who spoke with Bloomberg, […]",
+      "figures": [
+        "$ 1.2 billion",
+        "300 MW"
+      ],
+      "score": 11
+    },
+    {
+      "id": "efbdac75a6dd",
+      "title": "AWS Interconnect - last mile is now generally available with Megaport",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport",
+      "date": "2026-12-04T22:55:00.000Z",
+      "publisher": "AWS What's New",
+      "feed": "aws",
+      "kind": "general",
+      "summary": "Today, AWS announced the general availability of AWS Interconnect - last mile with Megaport. You can now connect your data center, branch office, or colocation facility to AWS through Megaport's network of more than 1,200 enabled data centers across 31 countries. AWS Interconnect - last mile gives you managed, private, resilient connections to AWS, so you don't have to order cross-connects or configure routers. Every connection is provisioned by default across two physically diverse locations with four redundant links. It is backed by a 99.99% availability SLA up to the Direct Connect port, wi",
+      "figures": [],
+      "score": 10
+    },
+    {
+      "id": "c1d89743c4c4",
+      "title": "Drax in discussions with hyperscalers for planned data center at 2.6GW Selby biomass power station in North Yorkshire - report",
+      "url": "https://www.datacenterdynamics.com/en/news/drax-in-discussions-with-hyperscalers-for-planned-data-center-at-26gw-selby-biomass-power-station-in-north-yorkshire-report",
+      "date": "2026-12-04T19:39:36.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Data center expected to be operational in 2028",
+      "figures": [
+        "2.6GW"
+      ],
+      "score": 9
+    },
+    {
+      "id": "5956ba991bed",
+      "title": "Prime Data Centers breaks ground on 20 MW facility in Germany",
+      "url": "https://w.media/prime-data-centers-breaks-ground-on-20-mw-facility-in-germany",
+      "date": "2026-12-04T06:29:32.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Prime Data Centers (Prime), a privately held hyperscale data center developer and operator, has formed a joint venture (JV) with Süwag Energie AG, a German regional energy utility and infrastructure provider, to build a 20 MW data center in Hofheim-Marxheim, in Germany’s Frankfurt-Rhine-Main region. According to a press release, Prime will hold a 90 percent […]",
+      "figures": [
+        "20 MW",
+        "90 percent"
+      ],
+      "score": 9
+    },
+    {
+      "id": "89bb98559253",
+      "title": "AWS reduces data center development timeline to 12 months",
+      "url": "https://www.datacenterdynamics.com/en/news/aws-reduces-data-center-development-timeline-to-12-months",
+      "date": "2026-12-04T17:20:36.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Also claims to have eked out 750MW of capacity through optimization efforts",
+      "figures": [
+        "750MW"
+      ],
+      "score": 8
+    },
+    {
+      "id": "3eaf57e88025",
+      "title": "MPs probe the price of Britain's AI infrastructure ambitions",
+      "url": "https://www.theregister.com/on-prem/2026/12/05/mps-probe-the-price-of-britains-ai-infrastructure-ambitions/5314647",
+      "date": "2026-12-05T09:24:00.000Z",
+      "publisher": "The Register (On-Prem)",
+      "feed": "register",
+      "kind": "general",
+      "summary": "Parliamentary committee wants to know what supersized bit barns will mean for energy bills and communities",
+      "figures": [],
+      "score": 7
+    },
+    {
+      "id": "abe2ecb5a05e",
+      "title": "Nocera partners with GetWorks & Archi Home to deploy containerized data centers in Japan",
+      "url": "https://www.datacenterdynamics.com/en/news/nocera-partners-with-getworks-archi-home-to-deploy-containerized-data-centers-in-japan",
+      "date": "2026-12-05T15:00:49.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Companies targeting paper mill in Ehime, following similar GetWorks deal in Kushiro",
+      "figures": [],
+      "score": 6
+    },
+    {
+      "id": "d5072e028942",
+      "title": "Microsoft and Adani Group partner on data center in Dholera, India",
+      "url": "https://www.datacenterdynamics.com/en/news/microsoft-and-adani-group-partner-on-data-center-in-dholera-india",
+      "date": "2026-12-04T19:27:41.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Details not yet shared",
+      "figures": [],
+      "score": 6
+    },
+    {
+      "id": "656401ca9cf9",
+      "title": "OCP 2026: Rittal Engineers the AI Factory for the Megawatt Era",
+      "url": "https://www.datacenterfrontier.com/cooling/video/55423191/ocp-2026-rittal-engineers-the-ai-factory-for-the-megawatt-era",
+      "date": "2026-12-04T19:15:02.000Z",
+      "publisher": "Data Center Frontier",
+      "feed": "dcf",
+      "kind": "trade",
+      "summary": "From an 800 VDC power sidecar developed with Bosch to megawatt-scale coolant distribution and residual heat removal, Rittal CTO Philipp Guth walks DCF through the changing electrical and thermal architecture of AI infrastructure.",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "cff284c94dc4",
+      "title": "Aluminum Generators Could Ease Data Center Backlash",
+      "url": "https://www.datacenterknowledge.com/energy-power-supply/aluminum-generators-could-ease-data-center-backlash",
+      "date": "2026-12-04T10:00:00.000Z",
+      "publisher": "Data Center Knowledge",
+      "feed": "dck",
+      "kind": "trade",
+      "summary": "Microsoft and other industry players are backing aluminum-air generators as a quieter, lower-emission alternative to diesel backup power.",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "1383dacf8433",
+      "title": "Why every CFO in the data center industry is suddenly worried about energy",
+      "url": "https://www.datacenterdynamics.com/en/opinions/why-every-cfo-in-the-data-center-industry-is-suddenly-worried-about-energy",
+      "date": "2026-12-06T11:00:36.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "An immense energy challenge",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "1a54aea29b07",
+      "title": "AI workload platform Baseten secures $3bn in Series G funding round, following recent $1.5bn raise",
+      "url": "https://www.datacenterdynamics.com/en/news/ai-workload-platform-baseten-secures-3bn-in-series-g-funding-round-following-recent-15bn-raise",
+      "date": "2026-12-05T06:00:38.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Funding will be used to expand inference platform and compute footprint",
+      "figures": [
+        "$3bn",
+        "$1.5bn"
+      ],
+      "score": 4
+    },
+    {
+      "id": "eb2f584d566e",
+      "title": "ACS/BlackRock data center firm Coravel files to develop two more buildings at campus in Fort Worth, Texas",
+      "url": "https://www.datacenterdynamics.com/en/news/acsblackrock-data-center-firm-coravel-files-to-develop-two-more-buildings-at-campus-in-fort-worth-texas",
+      "date": "2026-12-04T19:37:25.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Company planning five-building campus, leased to unnamed hyperscaler",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "8244dc247025",
+      "title": "Fluidstack files for two data center buildings in Cameron County, Texas",
+      "url": "https://www.datacenterdynamics.com/en/news/fluidstack-files-for-two-data-center-buildings-in-cameron-county-texas",
+      "date": "2026-12-04T19:34:42.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Project located in Harlingen",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "e78a0fd7634e",
+      "title": "Google acquires property for data center project in Rincon, Georgia",
+      "url": "https://www.datacenterdynamics.com/en/news/google-acquires-property-for-data-center-project-in-rincon-georgia",
+      "date": "2026-12-04T18:05:47.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Joins other Google projects in Georgia",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "48c557f6ba04",
+      "title": "Timesfly Sets Global Course at 2026 Supply Chain Annual Conference in Beijing",
+      "url": "https://w.media/timesfly-sets-global-course-at-2026-supply-chain-annual-conference-in-beijing",
+      "date": "2026-12-04T06:44:19.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Timesfly convened its 2026 Supply Chain Annual Conference here under the theme “SHAPE THE TIMES, FLY THE WORLD,” bringing together customers, industry guests and global partners to explore quality delivery, overseas expansion and ecosystem synergy for AI computing infrastructure. Ma Gang, CEO, traced Timesfly’s 24-year evolution from server rooms to data centers and AI computing […]",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "4ec0f50f1970",
+      "title": "Intel Launches Arc Pro B65 Super: 32GB AI Video Card Gets a Bit Faster",
+      "url": "https://www.servethehome.com/intel-arc-pro-b65-super",
+      "date": "2026-12-05T18:00:01.000Z",
+      "publisher": "ServeTheHome",
+      "feed": "sth",
+      "kind": "general",
+      "summary": "Intel has expanded its Arc Pro family of workstation and server video cards with the Arc Pro B65 Super. The enhanced version of the B65 offers higher GPU clockspeeds and is aimed at the AI market The post Intel Launches Arc Pro B65 Super: 32GB AI Video Card Gets a Bit Faster appeared first on ServeTheHome .",
+      "figures": [],
+      "score": 3
+    },
+    {
+      "id": "54182395a1f5",
+      "title": "Brazil's BNDES approves R$19.3m loan for Zamix to expand its mobile and fiber networks in Rio de Janeiro",
+      "url": "https://www.datacenterdynamics.com/en/news/bndes-approves-r193-million-from-fust-for-zamix-to-expand-mobile-and-fiber-networks-in-rio-de-janeiro",
+      "date": "2026-12-04T19:33:48.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Funds will be used to finance rural towers, 52 4G and 5G cell towers, and fiber-optic networks in six municipalities in Rio de Janeiro state",
+      "figures": [
+        "$19.3m"
+      ],
+      "score": 3
+    },
+    {
+      "id": "edf2a1b2a327",
+      "title": "Amazon inks 20-year Malaysian solar and storage PPA with Solarvest and Brookfield",
+      "url": "https://www.datacenterdynamics.com/en/news/amazon-inks-20-year-malaysian-solar-and-storage-ppa-with-solarvest-and-brookfield",
+      "date": "2026-12-04T18:00:46.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Tied to a 114MWac solar and battery project in Negeri Sembilan, Malaysia",
+      "figures": [],
+      "score": 3
+    },
+    {
+      "id": "16b522dbff1e",
+      "title": "EU to ban cloud providers from charging switching fees from January 2027",
+      "url": "https://w.media/eu-to-ban-cloud-providers-from-charging-switching-fees-from-january-2027",
+      "date": "2026-12-04T09:56:20.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Cloud providers operating in the European Union (EU) will no longer be allowed to charge customers fees for switching services or transferring data from January 12, 2027, under the EU Data Act. The ban aims to enable greater access to competitive pricing, and prevent cloud services providers from charging punitive fees from customers who want […]",
+      "figures": [],
+      "score": 3
+    }
+  ]
+}

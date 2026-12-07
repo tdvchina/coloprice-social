@@ -1,0 +1,112 @@
+{
+  "slug": "index-weekly-move-2026-12-07",
+  "theme": "dark",
+  "format": "index-weekly-move",
+  "status": "ready",
+  "created": "2026-12-07",
+  "publishBy": "2026-12-21",
+  "topic": "Index Weekly Move: Asia-Pacific colo, Tokyo $280 flat YoY vs Singapore $403",
+  "sources": [],
+  "dataHooks": [
+    {
+      "id": "colo-apac",
+      "dataset": "Coloprice Colocation Index",
+      "url": "https://coloprice.com/data/colocation-price-index.json",
+      "asOf": "2026-10-01",
+      "facts": [
+        "Singapore: wholesale $403/kW/month, range $330–475 (CBRE, Global Data Center Trends 2026)",
+        "Hong Kong: wholesale $295/kW/month (CBRE, Global Data Center Trends 2026, 17 June 2026)",
+        "Tokyo: wholesale $280/kW/month, +0% YoY (CBRE, Global Data Center Trends 2026, 17 June 2026)",
+        "Sydney: wholesale $188/kW/month, +0% YoY (CBRE, Global Data Center Trends 2026, 17 June 2026)"
+      ]
+    },
+    {
+      "id": "colo-history",
+      "dataset": "Coloprice colo price history",
+      "url": "https://coloprice.com/api/history/colo-index.json",
+      "asOf": "2026-12-02",
+      "facts": [
+        "Singapore wholesale, USD per kW per month: Jun 2024 $340, Dec 2024 $366, Jun 2025 $385, Dec 2025 $403",
+        "Singapore: $403 unchanged in every update from 26 Aug 2026 to 2 Dec 2026"
+      ]
+    }
+  ],
+  "derived": [
+    { "value": "$63", "how": "403 - 340 = 63" },
+    { "value": "2.1x", "how": "403 / 188 = 2.14, rounded to 2.1x" },
+    { "value": "$123", "how": "403 - 280 = 123" }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "layout": "photo",
+      "image": "dc-at-tokyo-toyosu-dusk",
+      "focus": "center",
+      "kicker": "Coloprice Index",
+      "headline": "Tokyo colo: $280, flat on the year",
+      "figure": { "value": "$280", "label": "Tokyo, per kW per month, wholesale" },
+      "refs": ["colo-apac"]
+    },
+    {
+      "type": "chart",
+      "kind": "hbar",
+      "title": "Wholesale colo, Asia-Pacific",
+      "unit": "USD per kW per month · Coloprice Index",
+      "data": [
+        { "label": "Singapore", "value": 403 },
+        { "label": "Hong Kong", "value": 295 },
+        { "label": "Tokyo", "value": 280 },
+        { "label": "Sydney", "value": 188 }
+      ],
+      "highlight": 2,
+      "valueFormat": { "prefix": "$", "decimals": 0 },
+      "caption": "CBRE Global Data Center Trends 2026.",
+      "refs": ["colo-apac"]
+    },
+    {
+      "type": "stat",
+      "label": "Top of the Asia-Pacific ladder",
+      "value": "$403",
+      "unit": "Singapore, per kW per month",
+      "context": "Range $330–475. $123 above Tokyo.",
+      "refs": ["colo-apac"]
+    },
+    {
+      "type": "chart",
+      "kind": "line",
+      "title": "Singapore wholesale colo",
+      "unit": "USD per kW per month · Coloprice Index",
+      "data": [
+        { "label": "Jun 24", "value": 340 },
+        { "label": "Dec 24", "value": 366 },
+        { "label": "Jun 25", "value": 385 },
+        { "label": "Dec 25", "value": 403 }
+      ],
+      "valueFormat": { "prefix": "$", "decimals": 0 },
+      "caption": "Up $63 since Jun 2024; $403 unchanged in every update since Aug 2026.",
+      "refs": ["colo-history"]
+    },
+    {
+      "type": "compare",
+      "title": "Singapore vs Sydney",
+      "unit": "Wholesale · USD per kW per month",
+      "items": [
+        { "label": "Singapore", "value": "$403", "highlight": true },
+        { "label": "Sydney", "value": "$188", "note": "+0% YoY" }
+      ],
+      "verdict": { "value": "2.1x", "text": "Singapore premium over Sydney" },
+      "refs": ["colo-apac"]
+    },
+    {
+      "type": "photo",
+      "image": "dc-at-tokyo-toyosu",
+      "headline": "Tokyo: $280 per kW per month, +0% YoY",
+      "caption": "AT TOKYO Chuo Center, Toyosu. Wholesale rate is the Coloprice market figure, not this facility's price.",
+      "focus": "center",
+      "refs": ["colo-apac"]
+    },
+    { "type": "closing", "text": "Independent, sourced numbers on the price of data centres and AI compute.", "cta": "Full index and history: link in bio" }
+  ],
+  "caption": "$280 per kW per month: wholesale colo in Tokyo, flat (+0%) on the year.\n\nSingapore tops the Asia-Pacific ladder at $403, $123 above Tokyo, with a range of $330–475. Hong Kong reads $295 and Sydney $188, so Singapore costs 2.1x Sydney.\n\nSingapore has risen $63 since Jun 2024 ($340), while the latest update shows no change from $403.\n\nData: Coloprice Colocation Index, Oct 2026 (CBRE underlying). Sources on the last slide.\n\nIs Tokyo's flat line stability or a market waiting for new supply? Tell us below. Full table: link in bio.",
+  "hashtags": ["#datacenter", "#colocation", "#Tokyo", "#Singapore"]
+}
