@@ -860,6 +860,30 @@
         3,
         4
       ]
+    },
+    "how-dc-work-07-ask-chatgpt": {
+      "skipped": "not in content/queue",
+      "at": "2026-12-07T15:33:01.793Z"
+    },
+    "how-dc-work-08-where-100-watts-go": {
+      "skipped": "not in content/queue",
+      "at": "2026-12-07T15:33:01.793Z"
+    },
+    "how-dc-work-09-why-build-in-the-cold": {
+      "skipped": "not in content/queue",
+      "at": "2026-12-07T15:33:01.793Z"
+    },
+    "coloprice-top-global-2026-12-03": {
+      "id": "2129962403983159678",
+      "url": "https://x.com/coloprice/status/2129962403983159678",
+      "postedAt": "2026-12-07T15:33:04.839Z",
+      "bangkokDate": "2026-12-07",
+      "slides": [
+        1,
+        2,
+        4,
+        5
+      ]
     }
   }
 }
