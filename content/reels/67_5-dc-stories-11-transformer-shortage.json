@@ -1,0 +1,21 @@
+{
+  "slug": "dc-stories-11-transformer-shortage",
+  "order": 67.5,
+  "date": "2026-12-28",
+  "status": "ready",
+  "type": "reel",
+  "series": "Data center stories",
+  "episode": 11,
+  "topic": "The machine the AI boom is waiting for",
+  "video": "reels/dc-stories-11-transformer-shortage.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "The AI boom is waiting for one machine, and it's not a chip.\n\nLarge power transformers connect data centers to the grid. They weigh 100–400 tonnes (US DOE) and are custom-built, one at a time, from copper windings around a steel core.\nWood Mackenzie puts the average lead time at about 128 weeks (Q2 2025), and generator step-up units longer. The largest units can take up to four years (PwC, 2026).\nPrices are up roughly 60–80% since 2020 (Wood Mackenzie).\nNo transformer, no grid connection. No grid connection, no data center.\n\nFollow @coloprice for the price tag of the internet.\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#powergrid",
+    "#transformer",
+    "#energy",
+    "#ai"
+  ],
+  "note": "viral-format series batch 2 (build_cpv3.py), 1 per day in the 12:07 slot"
+}

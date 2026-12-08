@@ -1,0 +1,21 @@
+{
+  "slug": "dc-stories-13-biggest-chip",
+  "order": 63.5,
+  "date": "2026-12-26",
+  "status": "ready",
+  "type": "reel",
+  "series": "Data center stories",
+  "episode": 13,
+  "topic": "The biggest chip ever made",
+  "video": "reels/dc-stories-13-biggest-chip.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "The biggest chip ever made is the size of a dinner plate.\n\nA silicon wafer is normally cut into dozens of chips. Cerebras keeps the whole wafer as one: the Wafer-Scale Engine 3 measures 46,225 mm², with 4 trillion transistors, 900,000 AI cores and 44 GB of on-chip memory (Cerebras, March 2024).\nThat's about 57 times the size of an NVIDIA H100 die (814 mm²).\nWhy build it? On one piece of silicon, data never has to travel off-chip through cables to another GPU, and that's where much of the time goes.\n\nFollow @coloprice for the price tag of the internet.\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#cerebras",
+    "#chips",
+    "#semiconductors",
+    "#ai",
+    "#datacenter"
+  ],
+  "note": "viral-format series batch 2 (build_cpv3.py), 1 per day in the 12:07 slot"
+}

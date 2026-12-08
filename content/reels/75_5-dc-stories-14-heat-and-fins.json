@@ -1,0 +1,21 @@
+{
+  "slug": "dc-stories-14-heat-and-fins",
+  "order": 75.5,
+  "date": "2027-01-01",
+  "status": "ready",
+  "type": "reel",
+  "series": "Data center stories",
+  "episode": 14,
+  "topic": "Where a data center puts its heat",
+  "video": "reels/dc-stories-14-heat-and-fins.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Every watt a server uses ends up as heat. So a data center is really a heat-moving machine.\n\nHeat goes from the chip into air or liquid, then outside through coils covered in thin metal fins: dry coolers, condensers, cooling towers.\nBend or clog those fins and less air gets through. In bad cases, fouled coils cut cooling efficiency by 10–20% (studies on HVAC coils, LBNL and others). The fix: a fin comb, one row at a time.\nThe industry average PUE is 1.52 (Uptime Institute, 2026): for every watt of computing, about half a watt more goes to cooling and power losses.\n\nFollow @coloprice for the price tag of the internet.\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#cooling",
+    "#hvac",
+    "#pue",
+    "#engineering"
+  ],
+  "note": "viral-format series batch 2 (build_cpv3.py), 1 per day in the 12:07 slot"
+}

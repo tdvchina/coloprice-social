@@ -1,0 +1,21 @@
+{
+  "slug": "dc-stories-20-subsea-cables",
+  "order": 65.5,
+  "date": "2026-12-27",
+  "status": "ready",
+  "type": "reel",
+  "series": "Data center stories",
+  "episode": 20,
+  "topic": "The internet runs under the sea",
+  "video": "reels/dc-stories-20-subsea-cables.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "The internet runs under the sea.\n\nSubmarine cables carry over 99% of intercontinental data traffic (ITU). TeleGeography counts 607 cable systems in service and over 1.5 million km of cable.\nIn deep water a cable is about as thick as a garden hose. Specialised ships lay it on the ocean floor; near shore it's buried in the seabed with a plough.\nIt breaks around 150–200 times a year, mostly from fishing gear and ships' anchors (ICPC, TeleGeography). Repair ships lift the cable, splice it on deck and lower it back.\n\nFollow @coloprice for the price tag of the internet.\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#internet",
+    "#subseacable",
+    "#datacenter",
+    "#networking",
+    "#infrastructure"
+  ],
+  "note": "viral-format series batch 2 (build_cpv3.py), 1 per day in the 12:07 slot"
+}

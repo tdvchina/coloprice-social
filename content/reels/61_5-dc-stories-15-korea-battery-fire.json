@@ -1,0 +1,21 @@
+{
+  "slug": "dc-stories-15-korea-battery-fire",
+  "order": 61.5,
+  "date": "2026-12-25",
+  "status": "ready",
+  "type": "reel",
+  "series": "Data center stories",
+  "episode": 15,
+  "topic": "One battery fire took down a government",
+  "video": "reels/dc-stories-15-korea-battery-fire.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "One battery fire took down a government's IT.\n\n26 September 2025, Daejeon: a lithium-ion UPS battery caught fire at South Korea's National Information Resources Service during work to relocate the batteries. The fire spread from pack to pack.\n709 government systems were disrupted. Full recovery took 95 days, until 30 December (Ministry of the Interior and Safety).\nThe government's cloud drive for civil servants, G-Drive, had no backup at another site, and its data was lost (reportedly about 858 TB).\n\nThe lesson: keep batteries apart from servers, and backups in another building.\n\nFollow @coloprice for the price tag of the internet.\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#disasterrecovery",
+    "#backup",
+    "#lithiumbattery",
+    "#korea"
+  ],
+  "note": "viral-format series batch 2 (build_cpv3.py), 1 per day in the 12:07 slot"
+}

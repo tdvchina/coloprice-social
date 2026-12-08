@@ -1,0 +1,21 @@
+{
+  "slug": "dc-stories-12-three-mile-island",
+  "order": 71.5,
+  "date": "2026-12-30",
+  "status": "ready",
+  "type": "reel",
+  "series": "Data center stories",
+  "episode": 12,
+  "topic": "Three Mile Island is coming back for AI",
+  "video": "reels/dc-stories-12-three-mile-island.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Three Mile Island is coming back online, for Microsoft.\n\nNot the reactor that partly melted down in 1979 (Unit 2). Its neighbour, Unit 1, shut down in 2019 for economic reasons.\nIn September 2024 Constellation signed a 20-year deal to sell Microsoft the power of a restarted Unit 1, about 835 MW, around the clock. The plant was renamed the Crane Clean Energy Center (Constellation).\nThe restart was first planned for 2028. Constellation now targets the second half of 2027 (Q3 2026 earnings call).\nAI is reopening power plants.\n\nFollow @coloprice for the price tag of the internet.\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#nuclear",
+    "#microsoft",
+    "#datacenter",
+    "#energy",
+    "#ai"
+  ],
+  "note": "viral-format series batch 2 (build_cpv3.py), 1 per day in the 12:07 slot"
+}

@@ -1,0 +1,21 @@
+{
+  "slug": "dc-stories-18-nvl72-rack",
+  "order": 57.5,
+  "date": "2026-12-23",
+  "status": "ready",
+  "type": "reel",
+  "series": "Data center stories",
+  "episode": 18,
+  "topic": "This AI rack weighs as much as a car",
+  "video": "reels/dc-stories-18-nvl72-rack.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "This AI rack weighs as much as a car.\n\nNVIDIA's GB200 NVL72 puts 72 Blackwell GPUs and 36 Grace CPUs in one rack that works like a single giant GPU. Fully loaded it weighs about 1.47 tonnes (HPE spec sheet).\nIt draws around 120–130 kW. A typical enterprise server rack runs at under 10 kW.\nIts NVLink spine alone has over 5,000 copper cables (NVIDIA), and it's too hot for fans, so liquid runs through every tray.\nPrice: about $3 million per rack, according to analyst estimates (HSBC). NVIDIA doesn't publish one.\n\nFollow @coloprice for the price tag of the internet.\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#nvidia",
+    "#datacenter",
+    "#ai",
+    "#gpu",
+    "#blackwell"
+  ],
+  "note": "viral-format series batch 2 (build_cpv3.py), 1 per day in the 12:07 slot"
+}

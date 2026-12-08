@@ -1,0 +1,21 @@
+{
+  "slug": "dc-stories-16-raised-floor",
+  "order": 73.5,
+  "date": "2026-12-31",
+  "status": "ready",
+  "type": "reel",
+  "series": "Data center stories",
+  "episode": 16,
+  "topic": "Why the floor in a data center is hollow",
+  "video": "reels/dc-stories-16-raised-floor.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Why is the floor in a data center hollow?\n\nIt's a raised floor: 600 × 600 mm tiles on steel pedestals, usually 30–60 cm above the slab (IBM, Oracle site guides).\nCooling units push cold air into that gap. It rises through perforated tiles into the cold aisle, servers pull it in at the front and blow hot air out the back.\nThen AI arrived. A fully loaded NVIDIA GB200 NVL72 rack weighs about 1.47 tonnes (HPE).\nSo many new AI halls skip the raised floor: heavy liquid-cooled racks sit on concrete, with cables and pipes overhead (AMD data center design guide).\n\nFollow @coloprice for the price tag of the internet.\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#raisedfloor",
+    "#cooling",
+    "#serverroom",
+    "#engineering"
+  ],
+  "note": "viral-format series batch 2 (build_cpv3.py), 1 per day in the 12:07 slot"
+}

@@ -1,0 +1,21 @@
+{
+  "slug": "dc-stories-19-ai-water-per-prompt",
+  "order": 59.5,
+  "date": "2026-12-24",
+  "status": "ready",
+  "type": "reel",
+  "series": "Data center stories",
+  "episode": 19,
+  "topic": "How much water does one AI prompt drink",
+  "video": "reels/dc-stories-19-ai-water-per-prompt.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "How much water does one AI prompt actually drink?\n\nGoogle says a median Gemini text prompt uses 0.26 mL of water, about five drops, and 0.24 Wh of energy (August 2025, on-site cooling only).\nOpenAI's Sam Altman put an average ChatGPT query at about 0.000085 gallons, roughly one-fifteenth of a teaspoon (June 2025, no method published).\nTiny per prompt. But billions of prompts a day add up: Google's data centers consumed nearly 11 billion gallons of water in 2025 (Axios, citing Google's 2026 environmental report).\nMost of it evaporates in cooling towers. Dry or closed-loop cooling uses far less, which is why location and cooling design matter.\n\nFollow @coloprice for the price tag of the internet.\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#ai",
+    "#water",
+    "#datacenter",
+    "#sustainability",
+    "#chatgpt"
+  ],
+  "note": "viral-format series batch 2 (build_cpv3.py), 1 per day in the 12:07 slot"
+}
