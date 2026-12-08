@@ -9,7 +9,7 @@
   "topic": "Why does one AI rack weigh as much as a car",
   "video": "reels/how-dc-work-49-heavy-ai-rack.mp4",
   "thumbOffsetMs": 2500,
-  "caption": "Why does one AI rack weigh as much as a car?\n\nA fully loaded NVIDIA GB200 NVL72 rack weighs about 1.36 tonnes (roughly 3,000 lb).\nInside: 72 Blackwell GPUs, 36 Grace CPUs, a spine of more than 5,000 copper cables, plus metal cold plates, manifolds and liquid in every tray.\nMany raised floors are rated around 1,000 kg per square meter, so AI racks often skip the raised floor and sit directly on the concrete slab, or the floor gets steel reinforcement.\nFigures vary by OEM build; check the vendor's floor-loading spec.\n\nPart 49 of How Data Centers Work. Next: who are the landlords of the internet?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "caption": "Why does one AI rack weigh as much as a car?\n\nA fully loaded NVIDIA GB200 NVL72 rack weighs about 1.36 tonnes (roughly 3,000 lb).\nInside: 72 Blackwell GPUs, 36 Grace CPUs, a spine of more than 5,000 copper cables, plus metal cold plates, manifolds and liquid in every tray.\nMany raised floors are rated around 1,000 kg per square meter, so AI racks often skip the raised floor and sit directly on the concrete slab, or the floor gets steel reinforcement.\nFigures vary by OEM build; check the vendor's floor-loading spec.\n\nPart 49 of How Data Centers Work. Next: who are the landlords of the internet?\n\nPhotos: Wikimedia Commons, Dennis van Zuijlekom (CC BY-SA 2.0); Bidgee (CC BY-SA 2.5 au); unknown (CC BY-SA 3.0); Carl Lender from Sunrise, USA (CC BY 2.0); U.S. Army 343MPAD by Sgt. 1st Class andrew guffey (Public domain)\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
   "hashtags": [
     "#datacenter",
     "#nvidia",

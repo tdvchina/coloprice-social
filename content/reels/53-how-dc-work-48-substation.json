@@ -9,7 +9,7 @@
   "topic": "Why does a data center need its own substation",
   "video": "reels/how-dc-work-48-substation.mp4",
   "thumbOffsetMs": 2500,
-  "caption": "Why does a data center need its own substation?\n\nBulk power crosses the grid on transmission lines at 138–230 kV or more, but servers run on less than 500 volts. Transformers step it down in stages.\nA campus drawing 100 MW or more is far too big for local distribution wires, so it needs its own substation tapping the transmission grid.\nAnd the hardware is the bottleneck: lead times for large power transformers now run roughly 2–4 years (POWER Magazine, Wood Mackenzie). That's why time to power decides where campuses get built.\n\nPart 48 of How Data Centers Work. Next: why does one AI rack weigh as much as a car?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "caption": "Why does a data center need its own substation?\n\nBulk power crosses the grid on transmission lines at 138–230 kV or more, but servers run on less than 500 volts. Transformers step it down in stages.\nA campus drawing 100 MW or more is far too big for local distribution wires, so it needs its own substation tapping the transmission grid.\nAnd the hardware is the bottleneck: lead times for large power transformers now run roughly 2–4 years (POWER Magazine, Wood Mackenzie). That's why time to power decides where campuses get built.\n\nPart 48 of How Data Centers Work. Next: why does one AI rack weigh as much as a car?\n\nPhotos: Wikimedia Commons, Aciarium (CC BY-SA 4.0); Foto3821 (CC0); Rico Shen (CC BY-SA 4.0); Marvin L. Daniels, U.S. Army (Public domain); Novoklimov (CC BY-SA 4.0)\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
   "hashtags": [
     "#datacenter",
     "#substation",

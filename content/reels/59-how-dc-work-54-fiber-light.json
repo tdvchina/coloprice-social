@@ -9,7 +9,7 @@
   "topic": "How does light carry the internet through glass",
   "video": "reels/how-dc-work-54-fiber-light.mp4",
   "thumbOffsetMs": 2500,
-  "caption": "How does light carry the internet through glass?\n\nThe core of a single-mode fiber is about 9 microns across, far thinner than a human hair (~70 microns).\nLight bounces off the inside of the glass and can't escape: total internal reflection.\nLasers flash on and off billions of times a second, and those flashes are the bits.\nDozens of colors (wavelengths) share one fiber, each its own channel, and roughly every 80 km optical amplifiers boost the fading signal.\n\nPart 54 of How Data Centers Work. Next: how much power do data centers use worldwide?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "caption": "How does light carry the internet through glass?\n\nThe core of a single-mode fiber is about 9 microns across, far thinner than a human hair (~70 microns).\nLight bounces off the inside of the glass and can't escape: total internal reflection.\nLasers flash on and off billions of times a second, and those flashes are the bits.\nDozens of colors (wavelengths) share one fiber, each its own channel, and roughly every 80 km optical amplifiers boost the fading signal.\n\nPart 54 of How Data Centers Work. Next: how much power do data centers use worldwide?\n\nPhotos: Wikimedia Commons, Hustvedt (CC BY-SA 3.0); Anthonya (CC0); Erik Drost (CC BY 2.0); Fabienne Serriere (CC BY-SA 3.0); Steve Jurvetson (CC BY 2.0); Rubin Observatory/NSF/AURA (CC BY 4.0)\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
   "hashtags": [
     "#fiberoptics",
     "#internet",
