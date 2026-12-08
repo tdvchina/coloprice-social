@@ -9,7 +9,7 @@
   "topic": "How dense can a rack get",
   "video": "reels/how-dc-work-31-rack-density.mp4",
   "thumbOffsetMs": 2500,
-  "caption": "How dense can one rack get?\n\nLegacy enterprise racks average 10–15 kW. AI training racks already run 40–100+ kW, current GPU platforms push deployments toward 130 kW, and vendor roadmaps point to 250 kW per rack.\nPer JLL's 2026 Global Data Center Outlook, average density across new-build capacity is on track to roughly triple, with liquid cooling adopted in about 80% of new facilities.\nDensity is reshaping colocation pricing: operators increasingly charge a premium for power-dense, liquid-cooled space rather than floor area.\n\nPart 31 of How Data Centers Work. Next: what is a CDU, and why should you care?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "caption": "How dense can one rack get?\n\nLegacy enterprise racks average 10–15 kW. AI training racks already run 40–100+ kW, current GPU platforms push deployments toward 130 kW, and vendor roadmaps point to 250 kW per rack.\nPer JLL's 2026 Global Data Center Outlook, average density across new-build capacity is on track to roughly triple, with liquid cooling adopted in about 80% of new facilities.\nDensity is reshaping colocation pricing: operators increasingly charge a premium for power-dense, liquid-cooled space rather than floor area.\n\nPart 31 of How Data Centers Work. Next: what is a CDU, and why should you care?\n\nPhotos: Wikimedia Commons, Derrick Coetzee from Berkeley, CA, USA (CC0); Carl Lender from Sunrise, USA (CC BY 2.0); Dennis van Zuijlekom (CC BY-SA 2.0); Dave Ruske (CC BY 4.0); Nick Stathas (CC BY-SA 4.0); Bill White (Public domain)\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
   "hashtags": [
     "#datacenter",
     "#rackdensity",
