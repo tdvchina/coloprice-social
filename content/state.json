@@ -920,6 +920,30 @@
         4,
         5
       ]
+    },
+    "how-dc-work-10-priciest-city": {
+      "skipped": "not in content/queue",
+      "at": "2026-12-08T15:33:08.188Z"
+    },
+    "how-dc-work-11-gpu-per-hour": {
+      "skipped": "not in content/queue",
+      "at": "2026-12-08T15:33:08.188Z"
+    },
+    "how-dc-work-12-security-layers": {
+      "skipped": "not in content/queue",
+      "at": "2026-12-08T15:33:08.188Z"
+    },
+    "megawatt-watch-2026-12-02": {
+      "id": "2130324818600034502",
+      "url": "https://x.com/coloprice/status/2130324818600034502",
+      "postedAt": "2026-12-08T15:33:11.210Z",
+      "bangkokDate": "2026-12-08",
+      "slides": [
+        1,
+        3,
+        4,
+        5
+      ]
     }
   }
 }
