@@ -9,7 +9,7 @@
   "topic": "How often do AI GPUs break",
   "video": "reels/how-dc-work-44-gpu-failures.mp4",
   "thumbOffsetMs": 2500,
-  "caption": "How often do AI GPUs break?\n\nMeta trained Llama 3 405B on 16,384 NVIDIA H100 GPUs. In a 54-day snapshot, the job was interrupted unexpectedly 419 times, about one failure every three hours.\nFaulty GPUs caused 30.1% of those interruptions and their HBM3 memory another 17.2%: almost half.\nThanks to automated recovery, the cluster still achieved more than 90% effective training time.\nSource: Meta, The Llama 3 Herd of Models (2024).\n\nPart 44 of How Data Centers Work. Next: where do old servers go?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "caption": "How often do AI GPUs break?\n\nMeta trained Llama 3 405B on 16,384 NVIDIA H100 GPUs. In a 54-day snapshot, the job was interrupted unexpectedly 419 times, about one failure every three hours.\nFaulty GPUs caused 30.1% of those interruptions and their HBM3 memory another 17.2%: almost half.\nThanks to automated recovery, the cluster still achieved more than 90% effective training time.\nSource: Meta, The Llama 3 Herd of Models (2024).\n\nPart 44 of How Data Centers Work. Next: where do old servers go?\n\nPhotos: Wikimedia Commons, C. Spille/pcgameshardware.de (CC BY-SA 4.0); Trower, NASA (Public domain); kawamoto takuo (CC BY 2.0); Joël van der Loo (CC BY-SA 4.0); Nick Stathas (CC BY-SA 4.0); Dennis van Zuijlekom (CC BY-SA 2.0)\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
   "hashtags": [
     "#gpu",
     "#ai",
