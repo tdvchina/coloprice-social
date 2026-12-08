@@ -1,0 +1,123 @@
+{
+  "slug": "gpu-rent-check-2026-12-08",
+  "theme": "paper",
+  "format": "gpu-rent-check",
+  "status": "ready",
+  "created": "2026-12-08",
+  "publishBy": "2026-12-22",
+  "topic": "GPU Rent Check: B200 on-demand median +34% since late Oct to $8.40/GPU-hr",
+  "photoGap": "Photo for a market-wide GPU rental story (GPU cloud campus with B200 clusters at a named provider)",
+  "sources": [],
+  "dataHooks": [
+    {
+      "id": "gpu",
+      "dataset": "Coloprice GPU index",
+      "url": "https://coloprice.com/data/gpu-price-index.json",
+      "asOf": "2026-12-04",
+      "facts": [
+        "NVIDIA GB200 (per GPU, NVL72): on-demand median $13.25/GPU-hr",
+        "NVIDIA B200 (180GB): on-demand median $8.4/GPU-hr, low $2.99, high $16.11",
+        "AMD MI355X (288GB): on-demand median $7/GPU-hr",
+        "NVIDIA H200 (141GB): on-demand median $4.8/GPU-hr",
+        "NVIDIA H100 (80GB): on-demand median $3.65/GPU-hr",
+        "AMD MI300X (192GB): on-demand median $2.99/GPU-hr",
+        "NVIDIA A100 (80GB): on-demand median $1.75/GPU-hr",
+        "NVIDIA L40S (48GB): on-demand median $1.53/GPU-hr"
+      ]
+    },
+    {
+      "id": "hist",
+      "dataset": "Coloprice GPU price history",
+      "url": "https://coloprice.com/api/history/gpu-prices.json",
+      "asOf": "2026-12-04",
+      "facts": [
+        "B200 median $/GPU-hr: 2025-06-01 8.9; 2025-12-01 6.9; 2026-08-28 6.5; 2026-09-28 6.25; 2026-10-28 6.25; 2026-11-25 7.4; 2026-12-02 8.4",
+        "B200 low: 2026-10-28 3.69; 2026-12-02 2.99. B200 high: 16.11"
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "layout": "poster",
+      "kicker": "GPU Rent Check",
+      "headline": "B200 rent is climbing fast",
+      "figure": { "value": "+34%", "label": "B200 on-demand median since 28 Oct, per GPU-hour" },
+      "refs": ["hist"]
+    },
+    {
+      "type": "chart",
+      "kind": "line",
+      "title": "B200 on-demand median",
+      "unit": "USD per GPU-hour",
+      "data": [
+        { "label": "Jun 25", "value": 8.9 },
+        { "label": "Dec 25", "value": 6.9 },
+        { "label": "Aug 26", "value": 6.5 },
+        { "label": "Sep 26", "value": 6.25 },
+        { "label": "Oct 26", "value": 6.25 },
+        { "label": "Nov 26", "value": 7.4 },
+        { "label": "Dec 26", "value": 8.4 }
+      ],
+      "valueFormat": { "prefix": "$", "decimals": 2 },
+      "caption": "From $6.25 in late Oct to $8.40 on 2 Dec.",
+      "refs": ["hist"]
+    },
+    {
+      "type": "chart",
+      "kind": "hbar",
+      "title": "On-demand median by chip",
+      "unit": "USD per GPU-hour",
+      "data": [
+        { "label": "GB200", "value": 13.25 },
+        { "label": "B200", "value": 8.4 },
+        { "label": "MI355X", "value": 7 },
+        { "label": "H200", "value": 4.8 },
+        { "label": "H100", "value": 3.65 },
+        { "label": "MI300X", "value": 2.99 },
+        { "label": "A100", "value": 1.75 },
+        { "label": "L40S", "value": 1.53 }
+      ],
+      "highlight": "B200",
+      "valueFormat": { "prefix": "$", "decimals": 2 },
+      "caption": "Median of listed on-demand offers.",
+      "refs": ["gpu"]
+    },
+    {
+      "type": "list",
+      "title": "B200: wide spread, rising floor",
+      "unit": "USD per GPU-hr",
+      "rows": [
+        { "label": "Lowest listing", "value": "$2.99" },
+        { "label": "On-demand median", "value": "$8.40", "highlight": true },
+        { "label": "Highest listing", "value": "$16.11" }
+      ],
+      "footnote": "The low listing fell from $3.69 even as the median rose.",
+      "refs": ["gpu", "hist"]
+    },
+    {
+      "type": "stat",
+      "label": "B200 vs Jun 2025",
+      "value": "$8.40",
+      "unit": "vs $8.90 in Jun 2025",
+      "accent": false,
+      "context": "After sliding to $6.25 by autumn, the B200 median is back close to its mid-2025 level.",
+      "refs": ["hist"]
+    },
+    { "type": "closing", "text": "Independent GPU rental prices, tracked weekly.", "cta": "Full index: link in bio" }
+  ],
+  "caption": "+34%: the B200 on-demand median has risen from $6.25 to $8.40 per GPU-hour since late Oct.\n\nIt had slid from $8.90 in Jun 2025 to $6.25 by autumn, and is now close to where it started. Listings still range widely, from $2.99 to $16.11.\n\nFor comparison, the H200 median sits at $4.80 and the H100 at $3.65.\n\nData: Coloprice GPU index and price history, 4 Dec 2026. Sources on the last slide.\n\nAre you seeing Blackwell rents move in your contracts? Tell us below. Full index: link in bio.",
+  "hashtags": ["#GPU", "#AIinfrastructure", "#datacenter"],
+  "derived": [
+    { "value": "34", "how": "8.4/6.25 - 1 = 0.344" },
+    { "value": "$8.40", "how": "8.4 two decimals" },
+    { "value": "$6.25", "how": "6.25" },
+    { "value": "$8.90", "how": "8.9 two decimals" },
+    { "value": "$2.99", "how": "2.99" },
+    { "value": "$3.69", "how": "3.69" },
+    { "value": "$4.80", "how": "4.8 two decimals" },
+    { "value": "$3.65", "how": "3.65" },
+    { "value": "28", "how": "date 2026-10-28" },
+    { "value": "2", "how": "date 2026-12-02" }
+  ]
+}

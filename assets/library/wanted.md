@@ -15,3 +15,4 @@ Format: `YYYY-MM-DD · <slug> · <missing photo>`
 2026-11-24 gpu-rent-check-2026-11-24: LTN Compute / Vyoma.AI Chennai data center campus, India (or Chennai / Tamil Nadu substation)
 2026-11-25 · megawatt-watch-2026-11-25 · Thailand data center campus (Bangkok / Chonburi / Rayong) or Thai transmission substation
 2026-12-01 gpu-rent-check-2026-12-01: Photo for a market-wide GPU rental story (GPU cloud campus with H100 clusters at a named provider)
+2026-12-08 gpu-rent-check-2026-12-08: GPU cloud campus with B200 clusters at a named provider

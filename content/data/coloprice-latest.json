@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T02:31:14.259Z",
+ "generated": "2026-12-08T02:30:53.483Z",
  "base": "https://coloprice.com",
  "mode": "remote",
  "license": "Coloprice data: CC BY 4.0 (own data). Read-only snapshot.",
@@ -1464,21 +1464,21 @@
    "citeAs": "Coloprice pipeline tracker",
    "url": "https://coloprice.com/data/data-center-pipeline.csv",
    "page": "https://coloprice.com/pipeline/",
-   "asOf": "2026-12-07",
+   "asOf": "2026-12-08",
    "note": "Coloprice — Data Center Construction Pipeline · published capacity only · CC BY 4.0 · cite coloprice.com/pipeline/",
    "rows": [
     {
      "level": "total",
      "name": "World",
-     "projects": 640,
-     "underConstructionMw": 56348,
+     "projects": 641,
+     "underConstructionMw": 56648,
      "announcedMw": 66525
     },
     {
      "level": "country",
      "name": "United States",
-     "projects": 194,
-     "underConstructionMw": 36361,
+     "projects": 195,
+     "underConstructionMw": 36661,
      "announcedMw": 32943
     },
     {
@@ -1964,7 +1964,7 @@
    "citeAs": "Coloprice M&A tracker",
    "url": "https://coloprice.com/data/transactions.csv",
    "page": "https://coloprice.com/transactions/",
-   "asOf": "2026-12-07",
+   "asOf": "2026-12-08",
    "deals": [
     {
      "target": "Aligned Data Centers",
@@ -2609,11 +2609,11 @@
    "url": "https://coloprice.com/data/operator-rankings.json",
    "page": "https://coloprice.com/companies/",
    "license": "CC BY 4.0 — free to use with a visible link to https://coloprice.com",
-   "asOf": "2026-12-06",
+   "asOf": "2026-12-07",
    "method": "Counts of facilities tracked in the Coloprice catalogue per operator (one company = one canonical name; joint ventures counted separately). MW = sum of published capacity only; mwCount = how many of the operator’s sites publish MW.",
    "totals": {
     "operators": 2330,
-    "facilities": 6200,
+    "facilities": 6201,
     "countries": 184
    },
    "global": {
@@ -3125,7 +3125,7 @@
    "byCountry": {
     "usa": {
      "countryName": "United States",
-     "facilities": 1362,
+     "facilities": 1363,
      "operatorsTotal": 344,
      "page": "https://coloprice.com/companies/usa/",
      "operators": [
@@ -7407,7 +7407,7 @@
     }
    },
    "facts": [
-    "Catalogue: 2330 operators, 6200 facilities in 184 countries (as of 2026-12-06)",
+    "Catalogue: 2330 operators, 6201 facilities in 184 countries (as of 2026-12-07)",
     "Largest by tracked facilities — #1 Equinix: 269 tracked facilities in 37 countries, 125 MW published (5 of 269 sites publish MW)",
     "Largest by tracked facilities — #2 Digital Realty: 231 tracked facilities in 29 countries, 290 MW published (13 of 231 sites publish MW)",
     "Largest by tracked facilities — #3 NTT Global Data Centers: 82 tracked facilities in 17 countries, 1,756 MW published (64 of 82 sites publish MW)",
@@ -7428,11 +7428,11 @@
     "Largest by published MW — #8 AirTrunk: 22 tracked facilities in 6 countries, 4,615 MW published (20 of 22 sites publish MW)",
     "Largest by published MW — #9 CDC Data Centres: 19 tracked facilities in 2 countries, 3,308 MW published (13 of 19 sites publish MW)",
     "Largest by published MW — #10 OpenAI (developer Octans GA LLC): 1 tracked facilities in 1 country, 3,210 MW published (1 of 1 sites publish MW)",
-    "United States (1362 facilities, top 5) — #1 Digital Realty: 78 tracked facilities in undefined countries, 91 MW published (7 of 78 sites publish MW)",
-    "United States (1362 facilities, top 5) — #2 Equinix: 76 tracked facilities in undefined countries",
-    "United States (1362 facilities, top 5) — #3 DataBank: 75 tracked facilities in undefined countries, 1,020 MW published (75 of 75 sites publish MW)",
-    "United States (1362 facilities, top 5) — #4 Flexential: 45 tracked facilities in undefined countries, 408 MW published (42 of 45 sites publish MW)",
-    "United States (1362 facilities, top 5) — #5 QTS Data Centers: 44 tracked facilities in undefined countries, 2,473 MW published (23 of 44 sites publish MW)",
+    "United States (1363 facilities, top 5) — #1 Digital Realty: 78 tracked facilities in undefined countries, 91 MW published (7 of 78 sites publish MW)",
+    "United States (1363 facilities, top 5) — #2 Equinix: 76 tracked facilities in undefined countries",
+    "United States (1363 facilities, top 5) — #3 DataBank: 75 tracked facilities in undefined countries, 1,020 MW published (75 of 75 sites publish MW)",
+    "United States (1363 facilities, top 5) — #4 Flexential: 45 tracked facilities in undefined countries, 408 MW published (42 of 45 sites publish MW)",
+    "United States (1363 facilities, top 5) — #5 QTS Data Centers: 44 tracked facilities in undefined countries, 2,473 MW published (23 of 44 sites publish MW)",
     "India (318 facilities, top 5) — #1 ST Telemedia Global Data Centres: 34 tracked facilities in undefined countries, 685 MW published (32 of 34 sites publish MW)",
     "India (318 facilities, top 5) — #2 Nxtra Data: 26 tracked facilities in undefined countries, 234 MW published (19 of 26 sites publish MW)",
     "India (318 facilities, top 5) — #3 NTT Global Data Centers: 20 tracked facilities in undefined countries, 301 MW published (14 of 20 sites publish MW)",

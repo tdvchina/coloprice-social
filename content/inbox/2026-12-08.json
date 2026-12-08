@@ -1,0 +1,465 @@
+{
+  "generated": "2026-12-08T02:30:52.675Z",
+  "windowHours": 72,
+  "feeds": [
+    {
+      "id": "aws",
+      "ok": true,
+      "items": 100,
+      "kept": 1
+    },
+    {
+      "id": "capacity",
+      "ok": true,
+      "items": 10,
+      "kept": 0
+    },
+    {
+      "id": "dcd",
+      "ok": true,
+      "items": 20,
+      "kept": 14
+    },
+    {
+      "id": "dcf",
+      "ok": true,
+      "items": 25,
+      "kept": 2
+    },
+    {
+      "id": "dck",
+      "ok": true,
+      "items": 50,
+      "kept": 2
+    },
+    {
+      "id": "dcpost",
+      "ok": true,
+      "items": 100,
+      "kept": 2
+    },
+    {
+      "id": "dcr",
+      "ok": true,
+      "items": 20,
+      "kept": 1
+    },
+    {
+      "id": "equinix",
+      "ok": true,
+      "items": 6,
+      "kept": 0
+    },
+    {
+      "id": "nextplatform",
+      "ok": true,
+      "items": 84,
+      "kept": 0
+    },
+    {
+      "id": "nvidia",
+      "ok": true,
+      "items": 20,
+      "kept": 0
+    },
+    {
+      "id": "register",
+      "ok": true,
+      "items": 50,
+      "kept": 1
+    },
+    {
+      "id": "sth",
+      "ok": true,
+      "items": 6,
+      "kept": 2
+    },
+    {
+      "id": "uptime",
+      "ok": true,
+      "items": 10,
+      "kept": 0
+    },
+    {
+      "id": "wmedia",
+      "ok": true,
+      "items": 10,
+      "kept": 6
+    }
+  ],
+  "items": [
+    {
+      "id": "91d792d915c6",
+      "title": "Cypherpunk acquires 15MW Tennessee data center for Zcash mining",
+      "url": "https://www.datacenterdynamics.com/en/news/cypherpunk-acquires-15mw-tennessee-data-center-for-zcash-mining",
+      "date": "2026-12-07T14:23:24.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Pays $7.95m for facility",
+      "figures": [
+        "15MW",
+        "$7.95m"
+      ],
+      "score": 11
+    },
+    {
+      "id": "f1f23186a682",
+      "title": "Amazon secures 114 MW renewable energy supply for Malaysian data centers",
+      "url": "https://w.media/amazon-secures-114-mw-renewable-energy-supply-for-malaysian-data-centers",
+      "date": "2026-12-07T04:08:10.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Amazon Data Services Malaysia Sdn. Bhd, an Amazon Web Services (AWS) entity in Malaysia, has signed a 20-year power purchase agreement (PPA) with Solarvest Holdings Berhad, a solar energy company, for a 114 MW renewable energy project to supply electricity to Amazon’s data center in Negeri Sembilan, Malaysia. Developed under Malaysia’s Corporate Renewable Energy Supply […]",
+      "figures": [
+        "114 MW"
+      ],
+      "score": 11
+    },
+    {
+      "id": "de33ae5c5d99",
+      "title": "Danantara courts investors for US$ 20 billion Indonesian digital infrastructure push",
+      "url": "https://w.media/danantara-courts-investors-for-us-20-billion-indonesian-digital-infrastructure-push",
+      "date": "2026-12-07T08:05:49.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Badan Pengelola Investasi Daya Anagata Nusantara (Danantara Indonesia), a sovereign wealth fund created to manage, optimize, and invest assets in Indonesia’s state-owned enterprises, is in discussions regarding US$ 20 billion in digital infrastructure projects including the utilities that support those projects. As reported by CNBC, the projects include data centers and the power and water […]",
+      "figures": [
+        "$ 20 billion"
+      ],
+      "score": 10
+    },
+    {
+      "id": "e83430f4e20d",
+      "title": "Queensland’s data centre rules leave key questions over power, water and approvals",
+      "url": "https://w.media/queenslands-data-centre-rules-leave-key-questions-over-power-water-and-approvals",
+      "date": "2026-12-07T22:41:38.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "The Queensland government is in the final stages of developing a new planning framework for data centres, Deputy Premier Jarrod Bleijie has told W.Media, as the state considers how to assess the proposed Western Downs Digital Park, a 1.44GW data centre development being built around a major commitment from AI company Anthropic. The government directed […]",
+      "figures": [
+        "1.44GW"
+      ],
+      "score": 9
+    },
+    {
+      "id": "c9f657d21b34",
+      "title": "Oxbridge Re targets 30MW of US data center power capacity in 2027",
+      "url": "https://www.datacenterdynamics.com/en/news/oxbridge-re-targets-30mw-of-us-data-center-power-capacity-in-2027",
+      "date": "2026-12-07T14:57:53.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Advancing three sites in North America",
+      "figures": [
+        "30MW"
+      ],
+      "score": 9
+    },
+    {
+      "id": "770bb360906d",
+      "title": "Norwegian state administrator voids planning permit for GreenScale's €2.4bn Tonstad data center",
+      "url": "https://www.datacenterdynamics.com/en/news/norwegian-state-administrator-voids-environmental-permit-for-greenscales-24bn-tonstad-data-center",
+      "date": "2026-12-07T15:15:00.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Plans for 300MW data center now up in the air",
+      "figures": [
+        "300MW"
+      ],
+      "score": 8
+    },
+    {
+      "id": "41b9b17e516f",
+      "title": "AWS Direct Connect announces new location near Columbus, Ohio",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-edged-columbus",
+      "date": "2026-12-07T20:00:00.000Z",
+      "publisher": "AWS What's New",
+      "feed": "aws",
+      "kind": "general",
+      "summary": "Today, AWS announced a new AWS Direct Connect location at the Edged data center near Columbus, Ohio. This is the second Direct Connect location in Ohio. From this location, you can establish private, direct network access to all public AWS Regions (except those in China), AWS GovCloud (US) Regions, and AWS Local Zones. The site offers dedicated 10 Gbps and 100 Gbps connections, with MACsec encryption available. Direct Connect lets you establish a private, physical network connection between AWS and your data center, office, or colocation environment. These connections can provide a more consis",
+      "figures": [],
+      "score": 7
+    },
+    {
+      "id": "4ca90a2e0566",
+      "title": "Bharti Airtel to invest US$ 129 million to build three data centers in Assam",
+      "url": "https://w.media/bharti-airtel-to-invest-us-129-million-to-build-three-data-centers-in-assam",
+      "date": "2026-12-07T07:15:14.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Indian telecom major Bharti Airtel has signed a Memorandum of Understanding (MoU) with the eastern Indian state of Assam to develop three data centers in the state with an investment of approximately ₹ 1,200 crores (~US$ 129 million). In a LinkedIn post, Bharti Airtel said that the MoU was signed in the presence of Assam […]",
+      "figures": [
+        "$ 129 million"
+      ],
+      "score": 7
+    },
+    {
+      "id": "f1176e981b23",
+      "title": "Anthropic is recruiting data center community engagement managers across Australia, Canada, and the US",
+      "url": "https://www.datacenterdynamics.com/en/news/anthropic-is-recruiting-data-center-community-engagement-managers-across-australia-canada-and-the-us",
+      "date": "2026-12-07T16:45:12.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Successful applicants would serve as an “on-the-ground presence” in the communities where Anthropic’s data centers are built and operated",
+      "figures": [],
+      "score": 6
+    },
+    {
+      "id": "6b9346ccd714",
+      "title": "Before Residents Come to the Hearing, They Ask AI",
+      "url": "https://datacenterpost.com/before-residents-come-to-the-hearing-they-ask-ai",
+      "date": "2026-12-07T21:30:58.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR Before attending public hearings, local residents increasingly consult AI tools to research proposed data center projects. A study revealed that 83% of AI responses focused on one-sided criticism, highlighting issues like power grid strain, higher utility bills, and tax breaks. Data center developers are rarely cited by AI on community topics, allowing external critics […] The post Before Residents Come to the Hearing, They Ask AI appeared first on Data Center POST .",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "2d7df26dc6a6",
+      "title": "VEIR and the Superconducting Future of AI Data Center Power",
+      "url": "https://www.datacenterfrontier.com/energy/article/55420023/veir-and-the-superconducting-future-of-ai-data-center-power",
+      "date": "2026-12-07T19:04:29.000Z",
+      "publisher": "Data Center Frontier",
+      "feed": "dcf",
+      "kind": "trade",
+      "summary": "VEIR's Jacobs-engineered reference designs for 480 VAC and 800 VDC architectures explore how superconducting power distribution could reduce material and labor requirements and reshape campus layouts, as a broader superconducting infrastructure ecosystem takes shape.",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "15eceda882be",
+      "title": "LITEON and MaiaEdge Partner to Bring Sovereign AI Inference to Existing Digital Infrastructure",
+      "url": "https://datacenterpost.com/liteon-and-maiaedge-partner-to-bring-sovereign-ai-inference-to-existing-digital-infrastructure",
+      "date": "2026-12-07T18:00:28.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR LITEON and MaiaEdge have announced a joint solution that enables telecom operators, data center operators, and neoclouds to turn existing facilities into sovereign AI inference hubs. LITEON’s Server-in-a-Box provides integrated power and cooling for AI infrastructure using existing energy sources, including grid, solar, and battery power. MaiaEdge’s Path Border Controllers enable private, encrypted Ethernet […] The post LITEON and MaiaEdge Partner to Bring Sovereign AI Inference to Existing Digital Infrastructure appeared first on Data Center POST .",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "a75a887f34be",
+      "title": "An introduction to 800VDC in the data center",
+      "url": "https://www.datacenterdynamics.com/en/analysis/800vdc-power-data-center",
+      "date": "2026-12-07T17:08:41.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "The industry is rushing to embrace high-power solutions, but standards, protection methods, and operating practices are still catching up",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "458ca2c312b0",
+      "title": "Koç to acquire majority stake in data center cooling company Güntner",
+      "url": "https://www.datacenterdynamics.com/en/news/ko%C3%A7-to-acquire-majority-stake-in-data-center-cooling-company-g%C3%BCntner",
+      "date": "2026-12-07T15:50:33.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Company hopes water stress concerns will lead to more dry cooling system sales",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "06f4ebaebea8",
+      "title": "From Substation to Silicon: Texas Instruments Integrated Grid-to-Gate Portfolio for the AI Data Center Power Path",
+      "url": "https://www.datacenterfrontier.com/sponsored/article/55423326/from-substation-to-silicon-texas-instruments-integrated-grid-to-gate-portfolio-for-the-ai-data-center-power-path",
+      "date": "2026-12-07T13:18:23.000Z",
+      "publisher": "Data Center Frontier",
+      "feed": "dcf",
+      "kind": "trade",
+      "summary": "Texas Instruments’ grid-to-gate approach treats data center power as one system, from utility connections to the processor’s sub-volt rails.",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "d3065903ae13",
+      "title": "Can Spray Cooling Scale for AI Data Center Workloads?",
+      "url": "https://www.datacenterknowledge.com/cooling/can-spray-cooling-scale-for-ai-data-center-workloads-",
+      "date": "2026-12-07T10:00:00.000Z",
+      "publisher": "Data Center Knowledge",
+      "feed": "dck",
+      "kind": "trade",
+      "summary": "Spray-based server cooling could help data centers manage dense AI heat, especially in high-density racks where targeted liquid cooling may offer an edge.",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "eacee3dca6f1",
+      "title": "Svenska kraftnät suspends large electricity connection notices across Sweden",
+      "url": "https://w.media/svenska-kraftnat-suspends-large-electricity-connection-notices-across-sweden",
+      "date": "2026-12-07T05:56:47.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Svenska kraftnät, a Swedish state-owned electricity transmission system operator, has suspended new connection notices for large electricity consumers of 50 MW or more until June 30, 2027. The suspension covers new advance notices, connection notifications, and significant changes to existing connection agreements while the company reviews its connection process amid a sharp rise in demand […]",
+      "figures": [
+        "50 MW"
+      ],
+      "score": 5
+    },
+    {
+      "id": "e2bf356656dc",
+      "title": "Building the intelligent data center",
+      "url": "https://www.datacenterdynamics.com/en/whitepapers/building-the-intelligent-data-center",
+      "date": "2026-12-07T17:19:55.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "This report examines how the value of intelligent operations is evolving and how operator priorities are shifting",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "b4c661fb4d82",
+      "title": "Total data center integrity in the AI era",
+      "url": "https://www.datacenterdynamics.com/en/opinions/total-data-center-integrity-in-the-ai-era",
+      "date": "2026-12-07T17:01:02.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "An integrated management system for security, quality, and reliability",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "3beb05a7f24c",
+      "title": "NTT Data turns to debt and equity markets to fund data center projects",
+      "url": "https://www.datacenterdynamics.com/en/news/ntt-data-data-center-financing-debt-equity",
+      "date": "2026-12-07T16:52:54.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Firm has previously relied on balance sheet to finance build-out",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "574bdebde059",
+      "title": "Nebius adds ex-Vantage duo to data center leadership team",
+      "url": "https://www.datacenterdynamics.com/en/news/nebius-adds-ex-vantage-duo-to-data-center-leadership-team",
+      "date": "2026-12-07T15:39:29.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Will help lead neocloud's data center expansion",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "6740360f6911",
+      "title": "Core AI Holdings forms JV with Radiant Space on plasma powered orbital data centers",
+      "url": "https://www.datacenterdynamics.com/en/news/core-ai-holdings-forms-jv-with-radiant-space-on-plasma-powered-orbital-data-centers",
+      "date": "2026-12-07T15:05:49.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Proposes portfolio of ODC and plasma-driven space technologies",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "19fa92811578",
+      "title": "SpaceX Approval Boosts the Push for Orbital Data Centers",
+      "url": "https://www.datacenterknowledge.com/edge-data-centers/spacex-approval-boosts-the-push-for-orbital-data-centers",
+      "date": "2026-12-07T14:07:15.000Z",
+      "publisher": "Data Center Knowledge",
+      "feed": "dck",
+      "kind": "trade",
+      "summary": "The Starmind authorization could spur investment in orbital computing, with early commercial opportunities centered on processing satellite data before tackling larger workloads.",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "7f7b05c295fd",
+      "title": "Adani and Microsoft planning AI infrastructure project in Gujarat",
+      "url": "https://w.media/adani-and-microsoft-planning-ai-infrastructure-project-in-gujarat",
+      "date": "2026-12-07T12:08:31.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Adani Group, an Indian multinational conglomerate, is planning a major artificial intelligence (AI) infrastructure project with Microsoft in Gujarat, a move set to deepen the group’s position in the Indian data center and AI infrastructure market. As reported by The Hindu BusinessLine, the project is expected to be located in Dholera, but the investment size, […]",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "0a63b9b31c62",
+      "title": "Why the data centre envelope belongs in cooling design",
+      "url": "https://datacentrereview.com/2026/12/why-the-data-centre-envelope-belongs-in-cooling-design",
+      "date": "2026-12-07T08:00:00.000Z",
+      "publisher": "Data Centre Review",
+      "feed": "dcr",
+      "kind": "trade",
+      "summary": "Errol Bull explains how the data centre envelope affects air leakage, moisture and cooling demand as facilities scale.",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "0499da65cbd7",
+      "title": "MSI EdgeXpert MS-C931 Review: MSI’s Expert Take on GB10",
+      "url": "https://www.servethehome.com/msi-edgexpert-ms-c931-review-msis-expert-take-on-gb10",
+      "date": "2026-12-07T20:33:52.000Z",
+      "publisher": "ServeTheHome",
+      "feed": "sth",
+      "kind": "general",
+      "summary": "We test the MSI EdgeXpert MS-C931, a NVIDIA GB10-based 128GB small AI workstation with a fast Arm CPU, Blackwell GPU, and 200G networking The post MSI EdgeXpert MS-C931 Review: MSI’s Expert Take on GB10 appeared first on ServeTheHome .",
+      "figures": [],
+      "score": 3
+    },
+    {
+      "id": "83a142bd8377",
+      "title": "Solidigm cancels planned $45bn memory chip fab in Marcy, New York",
+      "url": "https://www.datacenterdynamics.com/en/news/solidigm-cancels-planned-45bn-memory-chip-fab-in-marcy-new-york",
+      "date": "2026-12-07T16:58:04.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Decision reportedly results from SK Hynix’s failure to secure equipment export licenses for China",
+      "figures": [
+        "$45bn"
+      ],
+      "score": 3
+    },
+    {
+      "id": "973a0fad260f",
+      "title": "Verizon snaps up Fidium for $6.5bn in fiber push, also secures $1.5bn deal to buy Array's C-Band spectrum",
+      "url": "https://www.datacenterdynamics.com/en/news/verizon-snaps-up-fidium-for-65bn-in-fiber-push-also-secures-15bn-deal-to-buy-arrays-c-band-spectrum",
+      "date": "2026-12-07T15:33:00.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "A double deal that Verizon says will bolster mobile capacity and expand its fiber footprint",
+      "figures": [
+        "$6.5bn",
+        "$1.5bn"
+      ],
+      "score": 3
+    },
+    {
+      "id": "3961d0061983",
+      "title": "Bloomberg Intelligence revises neocloud spending forecasts down by 40%",
+      "url": "https://www.datacenterdynamics.com/en/news/bloomberg-intelligence-revises-neocloud-spending-forecasts-down-by-40",
+      "date": "2026-12-07T13:44:00.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Spending in 2027-2030 will now reach $754.8bn, down from $1.27tn",
+      "figures": [
+        "$754.8bn",
+        "$1."
+      ],
+      "score": 3
+    }
+  ]
+}
