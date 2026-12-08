@@ -9,7 +9,7 @@
   "topic": "What is inside one AI server tray",
   "video": "reels/how-dc-work-60-ai-server-tray.mp4",
   "thumbOffsetMs": 2500,
-  "caption": "What's inside one AI server tray?\n\nAn NVIDIA GB200 NVL72 rack holds 18 compute trays. Each tray carries two GB200 superchips: 2 Grace CPUs and 4 Blackwell GPUs.\nMetal cold plates and pipes run liquid directly over the chips, and network adapters wire the tray into the wider cluster, while NVLink switch trays tie all the GPUs in the rack together.\n18 trays × 4 GPUs = 72 GPUs that behave like one giant accelerator (NVIDIA GB200 NVL72 specs).\n\nPart 60 of How Data Centers Work. Next: what is edge computing?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "caption": "What's inside one AI server tray?\n\nAn NVIDIA GB200 NVL72 rack holds 18 compute trays. Each tray carries two GB200 superchips: 2 Grace CPUs and 4 Blackwell GPUs.\nMetal cold plates and pipes run liquid directly over the chips, and network adapters wire the tray into the wider cluster, while NVLink switch trays tie all the GPUs in the rack together.\n18 trays × 4 GPUs = 72 GPUs that behave like one giant accelerator (NVIDIA GB200 NVL72 specs).\n\nPart 60 of How Data Centers Work. Next: what is edge computing?\n\nPhotos: Wikimedia Commons, Rico Shen (CC BY-SA 4.0); Dennis van Zuijlekom (CC BY-SA 2.0); unknown (CC BY-SA 3.0); Anthonya (CC0)\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
   "hashtags": [
     "#nvidia",
     "#gb200",

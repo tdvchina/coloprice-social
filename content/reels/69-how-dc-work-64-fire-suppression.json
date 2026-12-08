@@ -9,7 +9,7 @@
   "topic": "How do you put out a fire without water",
   "video": "reels/how-dc-work-64-fire-suppression.mp4",
   "thumbOffsetMs": 2500,
-  "caption": "How do you put out a fire without water?\n\nServer halls use aspirating smoke detection: thin pipes constantly sample the air and can catch smoke long before flames appear.\nIf there is a fire, a clean gas floods the room. Clean-agent gases absorb heat; inert-gas systems lower oxygen below what a fire needs.\nNo water and no residue, so the hardware survives.\nAs a last resort, pre-action sprinklers keep their pipes dry until detection and heat both confirm a real fire.\n\nPart 64 of How Data Centers Work. Next: why do data centers run generators when nothing's wrong?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "caption": "How do you put out a fire without water?\n\nServer halls use aspirating smoke detection: thin pipes constantly sample the air and can catch smoke long before flames appear.\nIf there is a fire, a clean gas floods the room. Clean-agent gases absorb heat; inert-gas systems lower oxygen below what a fire needs.\nNo water and no residue, so the hardware survives.\nAs a last resort, pre-action sprinklers keep their pipes dry until detection and heat both confirm a real fire.\n\nPart 64 of How Data Centers Work. Next: why do data centers run generators when nothing's wrong?\n\nPhotos: Wikimedia Commons, National Institute of Standards and Technology (Public domain); Bidgee (CC BY-SA 2.5 au); Carl Lender from Sunrise, USA (CC BY 2.0); Tangopaso (Public domain); Dennis van Zuijlekom (CC BY-SA 2.0); Stebanoid (CC0)\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
   "hashtags": [
     "#datacenter",
     "#firesafety",

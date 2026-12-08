@@ -9,7 +9,7 @@
   "topic": "What is edge computing",
   "video": "reels/how-dc-work-61-edge-computing.mp4",
   "thumbOffsetMs": 2500,
-  "caption": "What is edge computing?\n\nBig cloud campuses can sit hundreds or even thousands of kilometers from you, and light in fiber covers only about 200 km per millisecond one way, before any routing or processing.\nEdge sites are small data centers placed close to users: in cities, at network hubs, even inside telecom buildings.\nNetflix's Open Connect program goes further, placing its own cache servers inside internet providers so shows start instantly.\nLess distance means faster games, video and factory automation.\n\nPart 61 of How Data Centers Work. Next: what is dark fiber, and who rents it?\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "caption": "What is edge computing?\n\nBig cloud campuses can sit hundreds or even thousands of kilometers from you, and light in fiber covers only about 200 km per millisecond one way, before any routing or processing.\nEdge sites are small data centers placed close to users: in cities, at network hubs, even inside telecom buildings.\nNetflix's Open Connect program goes further, placing its own cache servers inside internet providers so shows start instantly.\nLess distance means faster games, video and factory automation.\n\nPart 61 of How Data Centers Work. Next: what is dark fiber, and who rents it?\n\nPhotos: Wikimedia Commons, Jidanni (CC0); NASA (Public domain); Hustvedt (CC BY-SA 3.0); Jik jik (CC BY-SA 3.0); Fabienne Serriere (CC BY-SA 3.0); Kakidai (CC BY-SA 4.0)\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
   "hashtags": [
     "#edgecomputing",
     "#latency",
