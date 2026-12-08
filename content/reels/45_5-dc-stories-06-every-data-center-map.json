@@ -1,0 +1,21 @@
+{
+  "slug": "dc-stories-06-every-data-center-map",
+  "order": 45.5,
+  "date": "2026-12-17",
+  "status": "ready",
+  "type": "reel",
+  "series": "Data center stories",
+  "episode": 6,
+  "topic": "Every data center we track, one map",
+  "video": "reels/dc-stories-06-every-data-center-map.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "This is every data center we track: 6,202 facilities in 184 countries, from the Coloprice catalog (December 2026).\n\nThe United States leads with 1,363, more than the next five combined: India 318, Germany 274, Brazil 246, Indonesia 217 and the UK 200 (1,255 together). Independent counts agree on the gap: Cloudscene lists over 5,000 US facilities against 529 in Germany and 523 in the UK.\nThe map shows facilities by city, so dense metros like Ashburn, Frankfurt and Singapore appear as single bright dots.\n\nFind the one nearest you on coloprice.com.\n\nFollow @coloprice for the price tag of the internet.\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#map",
+    "#dataviz",
+    "#colocation",
+    "#infrastructure"
+  ],
+  "note": "viral-format series (footage/_studio/cp-viral/SCRIPTS.md), 1 per day in the 12:07 slot"
+}

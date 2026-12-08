@@ -1,0 +1,21 @@
+{
+  "slug": "dc-stories-09-google-15-billion",
+  "order": 55.5,
+  "date": "2026-12-22",
+  "status": "ready",
+  "type": "reel",
+  "series": "Data center stories",
+  "episode": 9,
+  "topic": "Google's $15 billion AI hub",
+  "video": "reels/dc-stories-09-google-15-billion.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "$15 billion for one AI hub.\n\nIn October 2025 Google announced a $15 billion investment over five years (2026–2030) in an AI hub in Visakhapatnam, India: a gigawatt-scale data center campus built with AdaniConneX and Airtel, including a new international subsea cable landing (Google).\nRough math: $15 billion for about a gigawatt is roughly $15 million per megawatt, all in. That's a back-of-envelope figure from Google's headline numbers, not a disclosed budget.\nFor comparison, building the power and cooling shell of a data center typically costs a fraction of that. The chips are the expensive part.\n\nFollow @coloprice for the price tag of the internet.\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#google",
+    "#india",
+    "#ai",
+    "#infrastructure"
+  ],
+  "note": "viral-format series (footage/_studio/cp-viral/SCRIPTS.md), 1 per day in the 12:07 slot"
+}

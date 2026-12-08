@@ -1,0 +1,21 @@
+{
+  "slug": "strange-places-01-chapel-supercomputer",
+  "order": 51.5,
+  "date": "2026-12-20",
+  "status": "ready",
+  "type": "reel",
+  "series": "Strange places",
+  "episode": 8,
+  "topic": "A supercomputer inside a chapel",
+  "video": "reels/strange-places-01-chapel-supercomputer.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Barcelona put a supercomputer inside a chapel.\n\nFrom 2004, the Barcelona Supercomputing Center ran its MareNostrum machines, generations 1 to 4, in a glass enclosure inside the Torre Girona chapel, built in the 1940s, on the UPC university campus. The glass kept cold air in and dust out, and left the chapel looking like a chapel.\nMareNostrum 5, inaugurated in December 2023, runs mostly in the new BSC building next door, linked by a walkway. The chapel now hosts BSC's quantum computer.\n\nStrange Places #1. Which data center location should we cover next?\n\nFollow @coloprice for the price tag of the internet.\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#supercomputer",
+    "#barcelona",
+    "#marenostrum",
+    "#datacenter",
+    "#architecture"
+  ],
+  "note": "viral-format series (footage/_studio/cp-viral/SCRIPTS.md), 1 per day in the 12:07 slot"
+}

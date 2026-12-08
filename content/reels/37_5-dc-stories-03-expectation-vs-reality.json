@@ -1,0 +1,21 @@
+{
+  "slug": "dc-stories-03-expectation-vs-reality",
+  "order": 37.5,
+  "date": "2026-12-13",
+  "status": "ready",
+  "type": "reel",
+  "series": "Data center stories",
+  "episode": 3,
+  "topic": "Data center: expectation vs reality",
+  "video": "reels/dc-stories-03-expectation-vs-reality.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Data centers: expectation vs reality.\n\nExpectation: blue light, silence, sci-fi.\nReality: server halls often run at 75–85+ dB. In the US, 85 dBA over an 8-hour shift is where a hearing-protection programme becomes mandatory (OSHA).\nHot aisles commonly reach 35–45 °C, because ASHRAE recommends 18–27 °C at the server intake and the exhaust comes out 10–20 °C hotter.\nAnd the biggest line in the budget is not the AI. It's electricity.\n\nWhat surprised you most the first time you walked into one?\n\nFollow @coloprice for the price tag of the internet.\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#expectationvsreality",
+    "#serverroom",
+    "#networkengineer",
+    "#servers"
+  ],
+  "note": "viral-format series (footage/_studio/cp-viral/SCRIPTS.md), 1 per day in the 12:07 slot"
+}

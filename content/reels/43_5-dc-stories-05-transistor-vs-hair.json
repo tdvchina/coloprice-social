@@ -1,0 +1,21 @@
+{
+  "slug": "dc-stories-05-transistor-vs-hair",
+  "order": 43.5,
+  "date": "2026-12-16",
+  "status": "ready",
+  "type": "reel",
+  "series": "Data center stories",
+  "episode": 5,
+  "topic": "How many transistors fit across one hair",
+  "video": "reels/dc-stories-05-transistor-vs-hair.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "How many transistors fit across one human hair?\n\nA hair is about 70 µm wide. A red blood cell is ~8 µm, a bacterium ~2 µm, a virus ~0.1 µm.\nOn a modern '3 nm-class' chip, transistor gates sit roughly 45–48 nm apart. The '3 nm' is a marketing name, not a measured size. That's about 1,500 gates side by side across a single hair.\nOne NVIDIA Blackwell GPU packs 208 billion transistors across two dies (NVIDIA), about 25 for every person on Earth. And a single AI rack holds 72 of those GPUs.\n\nFollow @coloprice for the price tag of the internet.\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#chips",
+    "#semiconductors",
+    "#nvidia",
+    "#transistor",
+    "#datacenter"
+  ],
+  "note": "viral-format series (footage/_studio/cp-viral/SCRIPTS.md), 1 per day in the 12:07 slot"
+}

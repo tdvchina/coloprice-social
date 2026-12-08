@@ -1,0 +1,21 @@
+{
+  "slug": "dc-stories-07-why-19-inches",
+  "order": 49.5,
+  "date": "2026-12-19",
+  "status": "ready",
+  "type": "reel",
+  "series": "Data center stories",
+  "episode": 7,
+  "topic": "Why is every server 19 inches wide",
+  "video": "reels/dc-stories-07-why-19-inches.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Why is every server exactly 19 inches wide?\n\nThe size comes from railroad signalling: relays were mounted on 19-inch racks. Around the 1920s, the Bell telephone system adopted the same racks for its exchanges. Computers later moved into those rooms and the width stuck. It was formalised as EIA RS-310 in 1965, today EIA-310.\nHeight too: one rack unit (1U) is 1.75 inches, or 44.45 mm. A standard rack is 42U, and today's liquid-cooled AI racks still follow the same rule.\n\nFollow @coloprice for the price tag of the internet.\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#serverrack",
+    "#19inch",
+    "#techhistory",
+    "#engineering"
+  ],
+  "note": "viral-format series (footage/_studio/cp-viral/SCRIPTS.md), 1 per day in the 12:07 slot"
+}

@@ -1,0 +1,21 @@
+{
+  "slug": "dc-stories-01-underwater-data-center",
+  "order": 39.5,
+  "date": "2026-12-14",
+  "status": "ready",
+  "type": "reel",
+  "series": "Data center stories",
+  "episode": 1,
+  "topic": "Microsoft sank a data center under the sea",
+  "video": "reels/dc-stories-01-underwater-data-center.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Why did Microsoft sink a data center 117 feet under the sea?\n\nProject Natick, phase 2: 864 servers in 12 racks, sealed in a steel cylinder filled with dry nitrogen, on the seabed off Orkney, Scotland, from 2018 to 2020.\nWhen it came back up, its servers had failed at one-eighth the rate of identical servers on land (Microsoft). No oxygen, no humidity, no people bumping cables.\nThe catch: you can't fix anything on the sea floor. In June 2024 Microsoft confirmed it runs no underwater data centers, though it still uses Natick's lessons in research (DatacenterDynamics).\n\nFollow @coloprice for the price tag of the internet.\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#microsoft",
+    "#projectnatick",
+    "#underwater",
+    "#engineering"
+  ],
+  "note": "viral-format series (footage/_studio/cp-viral/SCRIPTS.md), 1 per day in the 12:07 slot"
+}

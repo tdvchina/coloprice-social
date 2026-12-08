@@ -1,0 +1,21 @@
+{
+  "slug": "dc-stories-10-fiber-dust",
+  "order": 53.5,
+  "date": "2026-12-21",
+  "status": "ready",
+  "type": "reel",
+  "series": "Data center stories",
+  "episode": 10,
+  "topic": "A speck of dust can kill a fiber link",
+  "video": "reels/dc-stories-10-fiber-dust.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "A speck of dust can kill an internet link.\n\nIn single-mode fiber, the glass core that carries the light is only about 9 µm wide, a fraction of a hair. One particle on the connector end face can block or scatter the signal.\nFluke Networks calls contaminated connections the number one cause of fiber-related problems and test failures in data centers. In a study it commissioned from Martin Technical Research, 89 of 100 installers and network owners named dirty end faces the top installation problem.\nThe fix takes seconds: inspect the end face, clean it with a one-click cleaning pen, then connect. Every time, even on brand-new cables.\n\nFollow @coloprice for the price tag of the internet.\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#fiberoptics",
+    "#datacenter",
+    "#networking",
+    "#fiber",
+    "#networkengineer"
+  ],
+  "note": "viral-format series (footage/_studio/cp-viral/SCRIPTS.md), 1 per day in the 12:07 slot"
+}
