@@ -1,0 +1,21 @@
+{
+  "slug": "dc-stories-24-lightning-google",
+  "order": 83.5,
+  "date": "2027-01-05",
+  "status": "ready",
+  "type": "reel",
+  "series": "Data center stories",
+  "episode": 24,
+  "topic": "Lightning struck Google four times",
+  "video": "reels/dc-stories-24-lightning-google.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Lightning struck four times in a row near a Google data center.\n\nAugust 2015, St. Ghislain, Belgium: four successive strikes on the local power grid caused a brief power loss to storage systems in the europe-west1-b zone (Google incident report).\nMost data was recovered. Some was lost for good: less than 0.000001% of the zone's persistent disk space, Google said, and it took full responsibility.\nIts advice to customers: keep copies of important data in more than one zone.\n\nFollow @coloprice for the price tag of the internet.\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#google",
+    "#lightning",
+    "#datacenter",
+    "#cloud",
+    "#backup"
+  ],
+  "note": "viral-format series batch 3 (build_cpv4.py), dated by redate_queue.py 3/day"
+}

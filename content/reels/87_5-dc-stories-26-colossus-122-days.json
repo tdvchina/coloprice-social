@@ -1,0 +1,21 @@
+{
+  "slug": "dc-stories-26-colossus-122-days",
+  "order": 87.5,
+  "date": "2027-01-07",
+  "status": "ready",
+  "type": "reel",
+  "series": "Data center stories",
+  "episode": 26,
+  "topic": "A supercomputer built in 122 days",
+  "video": "reels/dc-stories-26-colossus-122-days.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "xAI built one of the world's largest AI supercomputers in 122 days.\n\nColossus went into a former Electrolux factory in Memphis, Tennessee, with 100,000 NVIDIA H100 GPUs (xAI, NVIDIA, 2024).\nIt then doubled to 200,000 GPUs in another 92 days.\nThe grid couldn't deliver power that fast, so the site started on mobile gas turbines, which drew local criticism and permit disputes.\nA hyperscale data center of that size usually takes two to three years from groundbreaking to operation.\n\nFollow @coloprice for the price tag of the internet.\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#xai",
+    "#supercomputer",
+    "#nvidia",
+    "#datacenter",
+    "#ai"
+  ],
+  "note": "viral-format series batch 3 (build_cpv4.py), dated by redate_queue.py 3/day"
+}

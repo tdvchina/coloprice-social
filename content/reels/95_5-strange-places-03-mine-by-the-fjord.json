@@ -1,0 +1,21 @@
+{
+  "slug": "strange-places-03-mine-by-the-fjord",
+  "order": 95.5,
+  "date": "2027-01-11",
+  "status": "ready",
+  "type": "reel",
+  "series": "Strange places",
+  "episode": 3,
+  "topic": "A data center inside a mine",
+  "video": "reels/strange-places-03-mine-by-the-fjord.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Norway put a data center inside a mine.\n\nLefdal Mine Datacenter sits in a former olivine mine on the Nordfjord in western Norway. Its data halls are cut into the mountain over six levels.\nCooling comes from the fjord: cold water from a fjord about 565 m deep runs through heat exchangers (ABB).\nAt full build-out the site could offer about 120,000 m² of white space (DCD).\nIt runs on local renewable power, mostly hydro and wind.\n\nFollow @coloprice for the price tag of the internet.\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#norway",
+    "#mine",
+    "#greenenergy",
+    "#strangeplaces"
+  ],
+  "note": "viral-format series batch 3 (build_cpv4.py), dated by redate_queue.py 3/day"
+}

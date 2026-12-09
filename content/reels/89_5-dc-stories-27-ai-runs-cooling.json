@@ -1,0 +1,21 @@
+{
+  "slug": "dc-stories-27-ai-runs-cooling",
+  "order": 89.5,
+  "date": "2027-01-08",
+  "status": "ready",
+  "type": "reel",
+  "series": "Data center stories",
+  "episode": 27,
+  "topic": "Google let an AI run its cooling",
+  "video": "reels/dc-stories-27-ai-runs-cooling.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Google let an AI run the cooling in its data centers.\n\nIn 2016 DeepMind's system, trained on years of sensor data, cut the energy Google used for cooling by up to 40% (Google, DeepMind).\nBy 2018 it was controlling the cooling plants directly: every five minutes it takes a snapshot from thousands of sensors and picks the actions that use the least energy within safety limits.\nOperators can take over at any time.\nSo AI is now cooling the machines that run AI.\n\nFollow @coloprice for the price tag of the internet.\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#deepmind",
+    "#google",
+    "#ai",
+    "#cooling",
+    "#datacenter"
+  ],
+  "note": "viral-format series batch 3 (build_cpv4.py), dated by redate_queue.py 3/day"
+}

@@ -1,0 +1,21 @@
+{
+  "slug": "dc-stories-23-loud-noise-killed-drives",
+  "order": 81.5,
+  "date": "2027-01-04",
+  "status": "ready",
+  "type": "reel",
+  "series": "Data center stories",
+  "episode": 23,
+  "topic": "A loud noise took down a bank",
+  "video": "reels/dc-stories-23-loud-noise-killed-drives.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "A loud noise took down a bank's data center.\n\n10 September 2016, Bucharest: ING Bank tested the inert-gas fire suppression system in its main data center. The gas came out of the nozzles at over 130 dB, as loud as the bank's equipment could measure (Motherboard).\nSound is vibration. A hard drive's head flies nanometres above the spinning platter; shake it enough and it loses the track. Dozens of drives were damaged.\nCard payments and online banking were down for about 10 hours.\nToday data centers fit acoustic silencers on fire suppression nozzles.\n\nFollow @coloprice for the price tag of the internet.\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#harddrive",
+    "#firesuppression",
+    "#outage",
+    "#engineering"
+  ],
+  "note": "viral-format series batch 3 (build_cpv4.py), dated by redate_queue.py 3/day"
+}

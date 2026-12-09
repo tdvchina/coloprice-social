@@ -1,0 +1,21 @@
+{
+  "slug": "dc-stories-25-squirrels-vs-internet",
+  "order": 85.5,
+  "date": "2027-01-06",
+  "status": "ready",
+  "type": "reel",
+  "series": "Data center stories",
+  "episode": 25,
+  "topic": "The internet's worst enemy: squirrels",
+  "video": "reels/dc-stories-25-squirrels-vs-internet.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "The internet's worst enemy? Squirrels.\n\nThey run along telephone poles and chew the fiber cables strung between them.\nIn 2011 the carrier Level 3 said squirrel chews caused 17% of its cable damage that year, down from 28% the year before, after it added guards to its plant.\nThe fix: armoured cable and guards.\nWhy do they do it? Like all rodents, squirrels have incisors that never stop growing, so they gnaw to keep them short.\n\nFollow @coloprice for the price tag of the internet.\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#squirrel",
+    "#fiberoptic",
+    "#internet",
+    "#networking",
+    "#datacenter"
+  ],
+  "note": "viral-format series batch 3 (build_cpv4.py), dated by redate_queue.py 3/day"
+}

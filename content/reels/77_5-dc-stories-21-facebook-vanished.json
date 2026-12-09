@@ -1,0 +1,21 @@
+{
+  "slug": "dc-stories-21-facebook-vanished",
+  "order": 77.5,
+  "date": "2027-01-02",
+  "status": "ready",
+  "type": "reel",
+  "series": "Data center stories",
+  "episode": 21,
+  "topic": "The day Facebook vanished from the internet",
+  "video": "reels/dc-stories-21-facebook-vanished.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "On 4 October 2021, Facebook vanished from the internet.\n\nDuring routine maintenance, a command meant to check the capacity of its backbone accidentally took down every connection between its data centers (Meta engineering post-mortem).\nWith the backbone gone, its DNS servers withdrew their BGP routes, the announcements that tell the rest of the internet where Facebook is. Nobody could even look up facebook.com.\nFacebook, Instagram, WhatsApp and Messenger were down for about six hours.\nThe tools engineers normally use to fix things remotely ran on the same network, so they had to get into the data centers in person.\nThe lesson: keep a separate way back in.\n\nFollow @coloprice for the price tag of the internet.\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#facebook",
+    "#outage",
+    "#bgp",
+    "#datacenter",
+    "#networking"
+  ],
+  "note": "viral-format series batch 3 (build_cpv4.py), dated by redate_queue.py 3/day"
+}

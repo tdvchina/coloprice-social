@@ -1,0 +1,21 @@
+{
+  "slug": "dc-stories-22-crowdstrike-blue-screen",
+  "order": 79.5,
+  "date": "2027-01-03",
+  "status": "ready",
+  "type": "reel",
+  "series": "Data center stories",
+  "episode": 22,
+  "topic": "One update, 8.5 million blue screens",
+  "video": "reels/dc-stories-22-crowdstrike-blue-screen.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "One software update crashed 8.5 million Windows computers.\n\n19 July 2024: CrowdStrike pushed a faulty content update (Channel File 291) to its Falcon security sensor. It was live from 04:09 to 05:27 UTC, 78 minutes.\nMicrosoft estimated 8.5 million Windows devices were affected. Airlines grounded flights, hospitals postponed procedures, banks and TV channels went offline.\nMany machines had to be fixed by hand: boot into safe mode, delete one file, reboot.\nCrowdStrike now releases content updates in stages, starting with a small canary group.\n\nFollow @coloprice for the price tag of the internet.\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#crowdstrike",
+    "#outage",
+    "#windows",
+    "#cybersecurity",
+    "#itops"
+  ],
+  "note": "viral-format series batch 3 (build_cpv4.py), dated by redate_queue.py 3/day"
+}

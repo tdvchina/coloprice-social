@@ -1,0 +1,21 @@
+{
+  "slug": "dc-stories-28-aws-us-east-1",
+  "order": 91.5,
+  "date": "2027-01-09",
+  "status": "ready",
+  "type": "reel",
+  "series": "Data center stories",
+  "episode": 28,
+  "topic": "One empty DNS record broke half the internet",
+  "video": "reels/dc-stories-28-aws-us-east-1.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "One empty DNS record broke half the internet.\n\n20 October 2025, AWS us-east-1 in Northern Virginia: a latent race condition in DynamoDB's DNS management left the record for its regional endpoint empty, so apps could no longer find the database (AWS post-event summary).\nServices built on it failed in a cascade: apps, games, banks, smart-home devices.\nFrom the first errors at 11:48 PM PDT to full recovery at 2:20 PM PDT: about 14.5 hours.\nThe lesson: critical systems shouldn't depend on a single region.\n\nFollow @coloprice for the price tag of the internet.\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#aws",
+    "#outage",
+    "#cloud",
+    "#dns",
+    "#datacenter"
+  ],
+  "note": "viral-format series batch 3 (build_cpv4.py), dated by redate_queue.py 3/day"
+}

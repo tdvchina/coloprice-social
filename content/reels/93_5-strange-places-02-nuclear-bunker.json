@@ -1,0 +1,21 @@
+{
+  "slug": "strange-places-02-nuclear-bunker",
+  "order": 93.5,
+  "date": "2027-01-10",
+  "status": "ready",
+  "type": "reel",
+  "series": "Strange places",
+  "episode": 2,
+  "topic": "A data center in a nuclear bunker",
+  "video": "reels/strange-places-02-nuclear-bunker.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "This data center is a nuclear bunker.\n\nPionen sits about 30 metres down in the granite of the White Mountains under Stockholm. It was built as a civil defence shelter, designed to survive a nearby nuclear strike, and opened as a data center by the Swedish provider Bahnhof in 2008–2009.\nThe entrance doors are 40 cm thick. Backup power comes from diesel engines originally designed for submarines.\nInside: waterfalls, plants, a saltwater fish tank and simulated daylight. It once hosted WikiLeaks servers.\n\nFollow @coloprice for the price tag of the internet.\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#bunker",
+    "#stockholm",
+    "#architecture",
+    "#strangeplaces"
+  ],
+  "note": "viral-format series batch 3 (build_cpv4.py), dated by redate_queue.py 3/day"
+}
