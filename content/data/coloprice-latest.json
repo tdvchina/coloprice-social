@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T02:30:53.483Z",
+ "generated": "2026-12-09T02:31:26.934Z",
  "base": "https://coloprice.com",
  "mode": "remote",
  "license": "Coloprice data: CC BY 4.0 (own data). Read-only snapshot.",
@@ -1464,15 +1464,15 @@
    "citeAs": "Coloprice pipeline tracker",
    "url": "https://coloprice.com/data/data-center-pipeline.csv",
    "page": "https://coloprice.com/pipeline/",
-   "asOf": "2026-12-08",
+   "asOf": "2026-12-09",
    "note": "Coloprice — Data Center Construction Pipeline · published capacity only · CC BY 4.0 · cite coloprice.com/pipeline/",
    "rows": [
     {
      "level": "total",
      "name": "World",
-     "projects": 641,
+     "projects": 642,
      "underConstructionMw": 56648,
-     "announcedMw": 66525
+     "announcedMw": 66725
     },
     {
      "level": "country",
@@ -1582,9 +1582,9 @@
     {
      "level": "country",
      "name": "United Arab Emirates",
-     "projects": 9,
+     "projects": 10,
      "underConstructionMw": 430,
-     "announcedMw": 238
+     "announcedMw": 438
     },
     {
      "level": "country",
@@ -1964,7 +1964,7 @@
    "citeAs": "Coloprice M&A tracker",
    "url": "https://coloprice.com/data/transactions.csv",
    "page": "https://coloprice.com/transactions/",
-   "asOf": "2026-12-08",
+   "asOf": "2026-12-09",
    "deals": [
     {
      "target": "Aligned Data Centers",
@@ -2609,11 +2609,11 @@
    "url": "https://coloprice.com/data/operator-rankings.json",
    "page": "https://coloprice.com/companies/",
    "license": "CC BY 4.0 — free to use with a visible link to https://coloprice.com",
-   "asOf": "2026-12-07",
+   "asOf": "2026-12-08",
    "method": "Counts of facilities tracked in the Coloprice catalogue per operator (one company = one canonical name; joint ventures counted separately). MW = sum of published capacity only; mwCount = how many of the operator’s sites publish MW.",
    "totals": {
-    "operators": 2330,
-    "facilities": 6201,
+    "operators": 2331,
+    "facilities": 6202,
     "countries": 184
    },
    "global": {
@@ -4401,8 +4401,8 @@
     },
     "uae": {
      "countryName": "United Arab Emirates",
-     "facilities": 57,
-     "operatorsTotal": 14,
+     "facilities": 58,
+     "operatorsTotal": 15,
      "page": "https://coloprice.com/companies/uae/",
      "operators": [
       {
@@ -7407,7 +7407,7 @@
     }
    },
    "facts": [
-    "Catalogue: 2330 operators, 6201 facilities in 184 countries (as of 2026-12-07)",
+    "Catalogue: 2331 operators, 6202 facilities in 184 countries (as of 2026-12-08)",
     "Largest by tracked facilities — #1 Equinix: 269 tracked facilities in 37 countries, 125 MW published (5 of 269 sites publish MW)",
     "Largest by tracked facilities — #2 Digital Realty: 231 tracked facilities in 29 countries, 290 MW published (13 of 231 sites publish MW)",
     "Largest by tracked facilities — #3 NTT Global Data Centers: 82 tracked facilities in 17 countries, 1,756 MW published (64 of 82 sites publish MW)",
@@ -7538,11 +7538,11 @@
     "Hong Kong (60 facilities, top 5) — #3 Vantage Data Centers: 3 tracked facilities in undefined countries, 32 MW published (3 of 3 sites publish MW)",
     "Hong Kong (60 facilities, top 5) — #4 AirTrunk: 2 tracked facilities in undefined countries, 35 MW published (2 of 2 sites publish MW)",
     "Hong Kong (60 facilities, top 5) — #5 NTT Global Data Centers: 2 tracked facilities in undefined countries, 30 MW published (1 of 2 sites publish MW)",
-    "United Arab Emirates (57 facilities, top 5) — #1 Khazna Data Centers: 35 tracked facilities in undefined countries, 516 MW published (32 of 35 sites publish MW)",
-    "United Arab Emirates (57 facilities, top 5) — #2 Equinix: 4 tracked facilities in undefined countries",
-    "United Arab Emirates (57 facilities, top 5) — #3 e& (Etisalat): 3 tracked facilities in undefined countries, 5 MW published (1 of 3 sites publish MW)",
-    "United Arab Emirates (57 facilities, top 5) — #4 Moro Hub (Digital DEWA): 2 tracked facilities in undefined countries, 200 MW published (2 of 2 sites publish MW)",
-    "United Arab Emirates (57 facilities, top 5) — #5 Gulf Data Hub: 2 tracked facilities in undefined countries, 53 MW published (2 of 2 sites publish MW)",
+    "United Arab Emirates (58 facilities, top 5) — #1 Khazna Data Centers: 35 tracked facilities in undefined countries, 516 MW published (32 of 35 sites publish MW)",
+    "United Arab Emirates (58 facilities, top 5) — #2 Equinix: 4 tracked facilities in undefined countries",
+    "United Arab Emirates (58 facilities, top 5) — #3 e& (Etisalat): 3 tracked facilities in undefined countries, 5 MW published (1 of 3 sites publish MW)",
+    "United Arab Emirates (58 facilities, top 5) — #4 Moro Hub (Digital DEWA): 2 tracked facilities in undefined countries, 200 MW published (2 of 2 sites publish MW)",
+    "United Arab Emirates (58 facilities, top 5) — #5 Gulf Data Hub: 2 tracked facilities in undefined countries, 53 MW published (2 of 2 sites publish MW)",
     "Turkey (55 facilities, top 5) — #1 Turkcell: 4 tracked facilities in undefined countries, 30 MW published (1 of 4 sites publish MW)",
     "Turkey (55 facilities, top 5) — #2 Vodafone Turkey: 4 tracked facilities in undefined countries",
     "Turkey (55 facilities, top 5) — #3 Türk Telekom: 3 tracked facilities in undefined countries",

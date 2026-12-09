@@ -1,0 +1,115 @@
+{
+  "slug": "megawatt-watch-2026-12-09",
+  "theme": "dark",
+  "format": "megawatt-watch",
+  "status": "ready",
+  "created": "2026-12-09",
+  "publishBy": "2026-12-16",
+  "topic": "DayOne enters Portugal: up to 440 MW, €5bn campus in Pego (Abrantes)",
+  "photoGap": "DayOne Pego / Abrantes Portugal data center site, or Portuguese transmission substation / former Pego coal plant area",
+  "sources": [
+    {
+      "id": "wmedia",
+      "publisher": "W.Media",
+      "title": "DayOne enters Portugal with US$ 5.42 billion Pego data center campus",
+      "url": "https://w.media/dayone-enters-portugal-with-us-5-42-billion-pego-data-center-campus",
+      "date": "2026-12-08",
+      "facts": [
+        "DayOne Data Centers signed an agreement with the Municipality of Abrantes for a data center campus in Pego, Portugal, its first facility in the country",
+        "Planned investment of €5 billion (US$5.42 billion)",
+        "Capacity: up to 440 MW of IT capacity",
+        "Site: 82 hectares",
+        "Three phases",
+        "Construction start 2027",
+        "Completion target 2029",
+        "2,000 construction jobs",
+        "About 450 permanent jobs"
+      ]
+    }
+  ],
+  "dataHooks": [
+    {
+      "id": "pipe",
+      "dataset": "Coloprice pipeline tracker",
+      "url": "https://coloprice.com/data/data-center-pipeline.csv",
+      "asOf": "2026-12-09",
+      "facts": [
+        "Portugal: 2 projects, 0 MW under construction, 16 MW announced",
+        "Spain: 14 projects, 190 MW under construction, 808 MW announced",
+        "United Kingdom: 13 projects, 599 MW under construction, 1,169 MW announced",
+        "France: 11 projects, 82 MW under construction, 305 MW announced",
+        "Sweden: 3 projects, 30 MW under construction, 300 MW announced",
+        "Germany: 20 projects, 367 MW under construction, 276 MW announced",
+        "Denmark: 2 projects, 72 MW under construction, 250 MW announced"
+      ]
+    }
+  ],
+  "derived": [
+    { "value": "27", "how": "440 MW / 16 MW = 27.5, shown as 27x (rounded down)" }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "layout": "compare",
+      "kicker": "Megawatt Watch",
+      "headline": "One campus vs a whole country's pipeline",
+      "items": [
+        { "label": "DayOne, Pego (up to)", "value": "440 MW", "highlight": true },
+        { "label": "Portugal announced, tracker", "value": "16 MW" }
+      ],
+      "verdict": { "value": "27x", "text": "the announced MW in our tracker" },
+      "refs": ["wmedia", "pipe"]
+    },
+    {
+      "type": "stat",
+      "label": "DayOne's first Portugal campus, IT capacity",
+      "value": "440",
+      "unit": "MW",
+      "delta": { "value": "up to", "dir": "flat" },
+      "context": "DayOne signed with the Municipality of Abrantes for a campus in Pego. Planned investment: €5 billion (US$5.42 billion).",
+      "refs": ["wmedia"]
+    },
+    {
+      "type": "list",
+      "title": "Pego campus, as announced",
+      "rows": [
+        { "label": "Capacity", "value": "440 MW", "note": "up to, IT" },
+        { "label": "Investment", "value": "€5bn", "note": "US$5.42 billion, planned" },
+        { "label": "Site", "value": "82 ha", "note": "three phases" },
+        { "label": "Construction", "value": "2027", "note": "start" },
+        { "label": "Completion", "value": "2029", "note": "target" }
+      ],
+      "footnote": "Plans, not energised capacity. About 450 permanent jobs.",
+      "refs": ["wmedia"]
+    },
+    {
+      "type": "chart",
+      "kind": "hbar",
+      "title": "Announced MW in the pipeline, Europe",
+      "unit": "MW",
+      "data": [
+        { "label": "United Kingdom", "value": 1169 },
+        { "label": "Spain", "value": 808 },
+        { "label": "France", "value": 305 },
+        { "label": "Sweden", "value": 300 },
+        { "label": "Germany", "value": 276 },
+        { "label": "Denmark", "value": 250 },
+        { "label": "Portugal", "value": 16 }
+      ],
+      "highlight": "Portugal",
+      "caption": "Portugal today: 2 projects, 0 MW under construction.",
+      "refs": ["pipe"]
+    },
+    {
+      "type": "stat",
+      "label": "Construction jobs expected",
+      "value": "2,000",
+      "accent": false,
+      "context": "Construction is due to start in 2027, with a completion target of 2029.",
+      "refs": ["wmedia"]
+    },
+    { "type": "closing", "text": "Published capacity, sourced and compared.", "cta": "Follow for weekly megawatt data" }
+  ],
+  "caption": "440MW: DayOne is entering Portugal with a campus in Pego, in the municipality of Abrantes.\n\nThe company plans up to 440 MW of IT capacity and €5 billion (US$5.42 billion) of investment across three phases on 82 hectares. Construction is due to start in 2027, with a completion target of 2029.\n\nFor scale: our pipeline tracker lists 16 MW announced in Portugal across 2 projects, against 808 MW in Spain and 1,169 MW in the UK.\n\nData: Coloprice pipeline tracker, 9 Dec 2026. Source: W.Media. Sources on the last slide.\n\nCan Iberia's grid connections keep up with campuses of this size? Tell us below. Link in bio.",
+  "hashtags": ["#datacenter", "#AIinfrastructure", "#hyperscale", "#Portugal"]
+}

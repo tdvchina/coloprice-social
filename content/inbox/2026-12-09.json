@@ -1,0 +1,394 @@
+{
+  "generated": "2026-12-09T02:31:25.989Z",
+  "windowHours": 72,
+  "feeds": [
+    {
+      "id": "aws",
+      "ok": true,
+      "items": 100,
+      "kept": 2
+    },
+    {
+      "id": "capacity",
+      "ok": true,
+      "items": 10,
+      "kept": 2
+    },
+    {
+      "id": "dcd",
+      "ok": true,
+      "items": 20,
+      "kept": 9
+    },
+    {
+      "id": "dcf",
+      "ok": true,
+      "items": 25,
+      "kept": 3
+    },
+    {
+      "id": "dck",
+      "ok": true,
+      "items": 50,
+      "kept": 4
+    },
+    {
+      "id": "dcpost",
+      "ok": true,
+      "items": 100,
+      "kept": 2
+    },
+    {
+      "id": "dcr",
+      "ok": true,
+      "items": 20,
+      "kept": 2
+    },
+    {
+      "id": "equinix",
+      "ok": true,
+      "items": 6,
+      "kept": 0
+    },
+    {
+      "id": "nextplatform",
+      "ok": true,
+      "items": 86,
+      "kept": 0
+    },
+    {
+      "id": "nvidia",
+      "ok": true,
+      "items": 20,
+      "kept": 0
+    },
+    {
+      "id": "register",
+      "ok": true,
+      "items": 50,
+      "kept": 0
+    },
+    {
+      "id": "sth",
+      "ok": true,
+      "items": 6,
+      "kept": 1
+    },
+    {
+      "id": "uptime",
+      "ok": true,
+      "items": 10,
+      "kept": 0
+    },
+    {
+      "id": "wmedia",
+      "ok": true,
+      "items": 10,
+      "kept": 9
+    }
+  ],
+  "items": [
+    {
+      "id": "8d9369b11ddb",
+      "title": "Meeza signs US$ 121 million agreement with global hyperscaler",
+      "url": "https://w.media/meeza-signs-us-121-million-agreement-with-global-hyperscaler",
+      "date": "2026-12-08T06:56:17.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Meeza, a Qatar-based provider of data center and managed IT services, has announced a major leasing agreement worth QAR 444 million (US$ 121 million) with a global hyperscaler. Under the agreement, Meeza will provide 3.6 MW of operational data center capacity. While the global hyperscaler was not named, Meeza said that it was one of […]",
+      "figures": [
+        "$ 121 million",
+        "444 million",
+        "3.6 MW"
+      ],
+      "score": 14
+    },
+    {
+      "id": "d4ee10e9e130",
+      "title": "Clean Holding Company plots up to $12.5bn data center and gas power plant in Newton County, Texas",
+      "url": "https://www.datacenterdynamics.com/en/news/clean-holding-company-plots-up-to-125bn-data-center-and-gas-power-plant-in-newton-county-texas",
+      "date": "2026-12-08T15:00:46.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Could feature 3.3GW generation plant",
+      "figures": [
+        "$12.5bn",
+        "3.3GW"
+      ],
+      "score": 12
+    },
+    {
+      "id": "51ec3bcc8303",
+      "title": "CDC moves to take over HyperDC’s 480MW Moorabool data centre proposal",
+      "url": "https://w.media/cdc-moves-to-take-over-hyperdcs-480mw-moorabool-data-centre-proposal",
+      "date": "2026-12-08T06:07:26.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "CDC Data Centres is moving to take over the development of a proposed 480MW data centre campus near Geelong, with plans to build two single-storey buildings on a 39.8-hectare site at Moorabool, near AusNet’s Moorabool Terminal Station, and propose a AU$60 million community fund. The project was originally proposed by HyperDC, which undertook the initial […]",
+      "figures": [
+        "480MW",
+        "$60 million"
+      ],
+      "score": 11
+    },
+    {
+      "id": "c8abc1fa14e9",
+      "title": "Datagrid signs Transpower agreement for 360MVA grid connection",
+      "url": "https://w.media/datagrid-signs-transpower-agreement-for-360mva-grid-connection",
+      "date": "2026-12-09T00:30:36.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "AI infrastructure company Datagrid has signed a development agreement with New Zealand transmission operator Transpower to build a new grid substation for its planned 300MW data centre campus at Makarewa, Southland. The agreement provides for a connection to the national grid with a design capacity of 360MVA under N-1 conditions. The substation is expected to […]",
+      "figures": [
+        "300MW"
+      ],
+      "score": 9
+    },
+    {
+      "id": "c8b8b4bb349c",
+      "title": "DayOne enters Portugal with US$ 5.42 billion Pego data center campus",
+      "url": "https://w.media/dayone-enters-portugal-with-us-5-42-billion-pego-data-center-campus",
+      "date": "2026-12-08T11:54:33.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Singapore-based global digital infrastructure platform DayOne Data Centers has signed an agreement with the Municipality of Abrantes to develop a data center campus in Pego, Portugal, its first facility in the country. DayOne said in a press release that the project represents a planned investment of € 5 billion (US$ 5.42 billion) over the course […]",
+      "figures": [
+        "$ 5.42 billion",
+        "5 billion"
+      ],
+      "score": 9
+    },
+    {
+      "id": "7ac888f825af",
+      "title": "Digital Realty acquires 65-acre site in Neuss, Germany, for up to 264MW data center",
+      "url": "https://www.datacenterdynamics.com/en/news/digital-realty-acquires-65-acre-site-in-neuss-germany-for-up-to-264mw-data-center",
+      "date": "2026-12-08T16:53:49.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Acquired from aluminum rolling and recycling company Speira",
+      "figures": [
+        "264MW"
+      ],
+      "score": 8
+    },
+    {
+      "id": "081faa7bd957",
+      "title": "Khazna finishes constructing the first 200 MW of 5 GW UAE–US AI Campus",
+      "url": "https://w.media/khazna-finishes-constructing-the-first-200-mw-of-5gw-uae-us-ai-campus",
+      "date": "2026-12-08T08:57:31.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Khazna Data Centers, a G42 company providing critical AI infrastructure, has announced construction has been completed on the two buildings delivering the first 200 MW of compute capacity at the UAE–US AI Campus, with the project now entering its commissioning phase. This marks the completion of major construction milestones at one of two of the […]",
+      "figures": [
+        "200 MW",
+        "5 GW"
+      ],
+      "score": 8
+    },
+    {
+      "id": "493072cc4514",
+      "title": "AWS Direct Connect announces 100G expansion near Paris, France",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-digitalrealty-paris",
+      "date": "2026-12-08T17:00:00.000Z",
+      "publisher": "AWS What's New",
+      "feed": "aws",
+      "kind": "general",
+      "summary": "Today, AWS announced the expansion of 10 Gbps and 100 Gbps dedicated connections with MACsec encryption capabilities at the existing AWS Direct Connect location in the Digital Realty PAR7 data center near Paris, France. You can now establish private, direct network access to all public AWS Regions (except those in China), AWS GovCloud Regions, and AWS Local Zones from this location. The Direct Connect service enables you to establish a private, physical network connection between AWS and your data center, office, or colocation environment. These private connections can provide a more consisten",
+      "figures": [],
+      "score": 7
+    },
+    {
+      "id": "082bbd1414c8",
+      "title": "AWS and AT&T open private on-ramp to the cloud for AI workloads",
+      "url": "https://w.media/aws-and-att-open-private-on-ramp-to-the-cloud-for-ai-workloads",
+      "date": "2026-12-08T11:09:41.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Amazon Web Services (AWS), the cloud service provider, has announced the general availability of AWS Interconnect last mile in partnership with AT&T Business, the commercial and enterprise division of telecommunications firm AT&T. The solution facilitates direct connections from data centers, offices, and colocation facilities to AWS through the AT&T network. According to a press release, […]",
+      "figures": [],
+      "score": 7
+    },
+    {
+      "id": "a9dcf5c12966",
+      "title": "Trump Signs BAAJA, Putting New Power Costs on Data Centers",
+      "url": "https://www.datacenterknowledge.com/regulations/trump-signs-baaja-putting-new-power-costs-on-data-centers",
+      "date": "2026-12-08T21:29:17.000Z",
+      "publisher": "Data Center Knowledge",
+      "feed": "dck",
+      "kind": "trade",
+      "summary": "New data center sites must cover the electricity infrastructure costs they create. Financial guarantees could reshape project economics.",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "9cf571b18fe0",
+      "title": "90% of existing data centres aren’t ready for liquid cooling, says Castrol",
+      "url": "https://capacityglobal.com/news/castrol-peter-huang-interview",
+      "date": "2026-12-08T16:05:49.000Z",
+      "publisher": "Capacity Media",
+      "feed": "capacity",
+      "kind": "general",
+      "summary": "Around 90% of existing data centre sites are not yet ready for higher-density liquid cooling without changes, estimates Peter Huang, global president of data centre and thermal management at Castrol. The post 90% of existing data centres aren’t ready for liquid cooling, says Castrol appeared first on Capacity .",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "0d5d1706f0aa",
+      "title": "Core AI Holdings forms JV with Radiant Space to develop orbital data center tech",
+      "url": "https://w.media/core-ai-holdings-forms-jv-with-radiant-space-to-develop-orbital-data-center-tech",
+      "date": "2026-12-08T12:24:53.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Core AI Holdings, Inc., a global AI technology and infrastructure company, has entered into a joint venture agreement with Radiant Space LLC to develop and commercialize a variety of advanced space technologies to support the development and deployment of orbital data centers. The joint venture has been named Sapir Space. In a press release, the […]",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "2dac590f1ec2",
+      "title": "DayOne plans €5bn data center near former coal power station in Portugal",
+      "url": "https://www.datacenterdynamics.com/en/news/dayone-plans-5bn-data-center-at-former-coal-power-station-in-portugal",
+      "date": "2026-12-08T12:02:00.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Construction could start next year",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "9d9e00275276",
+      "title": "Data centre clusters expose gaps in Australian planning rules, report finds",
+      "url": "https://w.media/data-centre-clusters-expose-gaps-in-australian-planning-rules-report-finds",
+      "date": "2026-12-09T00:18:14.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Australian planning and environmental laws are poorly equipped to assess the cumulative impact of large data centre developments, with regulators generally considering projects individually despite their growing demands on shared electricity networks, water supplies and land, a new academic report has found. The report, Gaps in the Guardrails of the Data Centre Boom: Mapping the […]",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "7b4662c2df94",
+      "title": "5 Ways to Verify a Transformer Meets IEEE Standards",
+      "url": "https://www.datacenterknowledge.com/energy-power-supply/5-ways-to-verify-a-transformer-meets-ieee-standards",
+      "date": "2026-12-08T21:11:09.000Z",
+      "publisher": "Data Center Knowledge",
+      "feed": "dck",
+      "kind": "trade",
+      "summary": "Transformer quality is hard to judge by appearance, so data center buyers should verify test reports, quality certifications, and warranty terms.",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "7c06657cdb08",
+      "title": "How AI is reshaping APAC’s network economics",
+      "url": "https://capacityglobal.com/news/how-ai-is-reshaping-apacs-network-economics",
+      "date": "2026-12-08T17:29:37.000Z",
+      "publisher": "Capacity Media",
+      "feed": "capacity",
+      "kind": "general",
+      "summary": "Rising demand for resilient connectivity and the emergence of new AI infrastructure hubs are forcing network operators to reconsider where they deploy capital and how they secure returns. The post How AI is reshaping APAC’s network economics appeared first on Capacity .",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "1f65bb86c858",
+      "title": "Scala Data Centers to host Cerebras infrastructure in Brazil",
+      "url": "https://www.datacenterdynamics.com/en/news/scala-data-centers-to-host-cerebras-infrastructure-in-brazil",
+      "date": "2026-12-08T16:09:00.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Will be Cerebras' first deployment in the country",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "6f1380fc9708",
+      "title": "The Data Center Industry Can't Educate Its Way Out of a Trust Crisis",
+      "url": "https://www.datacenterfrontier.com/site-selection/article/55423670/the-data-center-industry-cant-educate-its-way-out-of-a-trust-crisis",
+      "date": "2026-12-08T15:43:44.000Z",
+      "publisher": "Data Center Frontier",
+      "feed": "dcf",
+      "kind": "trade",
+      "summary": "DCF Editor at Large Melissa Farney examines the psychology of community acceptance, the industry's counterproductive messaging habits, and the concrete steps developers can take to rebuild public trust.",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "c37496d72477",
+      "title": "Vertiv opens UAE facility to manufacture PowerBar busbar systems for AI data center sector",
+      "url": "https://www.datacenterdynamics.com/en/news/vertiv-opens-uae-facility-to-manufacture-powerbar-busbar-systems-for-ai-data-center-sector",
+      "date": "2026-12-08T15:10:34.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Second manufacturing facility in the UAE",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "853a1e934fb1",
+      "title": "ERCOT asks Texas data centers to voluntarily disclose energy and water use ahead of 2027 legislative session",
+      "url": "https://www.datacenterdynamics.com/en/news/ercot-asks-texas-data-centers-to-voluntarily-disclose-energy-and-water-use-ahead-of-2027-legislative-session",
+      "date": "2026-12-08T08:39:42.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "So far, only six have volunteered to do so",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "bf2b21b70038",
+      "title": "Geothermal and data centres: a promising match, but not a quick fix",
+      "url": "https://datacentrereview.com/2026/12/geothermal-and-data-centres-a-promising-match-but-not-a-quick-fix",
+      "date": "2026-12-08T08:00:00.000Z",
+      "publisher": "Data Centre Review",
+      "feed": "dcr",
+      "kind": "trade",
+      "summary": "Sam Wilks examines how geothermal could support data centres, and why costs, location and development times require caution.",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "bff641ba8815",
+      "title": "Beacon Photonics emerges from stealth with $20m for scalable laser technology",
+      "url": "https://www.datacenterdynamics.com/en/news/beacon-photonics-emerges-from-stealth-with-20m-raise-for-scalable-laser-technology",
+      "date": "2026-12-08T15:20:00.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Virginia-based startup is led by former DARPA leaders",
+      "figures": [
+        "$20m"
+      ],
+      "score": 3
+    },
+    {
+      "id": "efdd4e2ab890",
+      "title": "UK government backs homegrown AI chipmakers with US$ 190 million commitment",
+      "url": "https://w.media/uk-government-backs-homegrown-ai-chipmakers-with-us-190-million-commitment",
+      "date": "2026-12-08T08:42:43.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "The UK government has backed artificial intelligence (AI) hardware company Fractile, AI chip and infrastructure startup OLIX, and optical computing startup Lumai through an Advanced Market Commitment, helping the trio of businesses bring cutting-edge technology to market. The companies are set to benefit from contracts totaling £ 146.8 million (US$ 190.75 million). The UK government […]",
+      "figures": [
+        "$ 190 million",
+        "146.8 million",
+        "$ 190.75 million"
+      ],
+      "score": 3
+    }
+  ]
+}

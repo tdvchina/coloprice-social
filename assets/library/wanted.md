@@ -16,3 +16,4 @@ Format: `YYYY-MM-DD · <slug> · <missing photo>`
 2026-11-25 · megawatt-watch-2026-11-25 · Thailand data center campus (Bangkok / Chonburi / Rayong) or Thai transmission substation
 2026-12-01 gpu-rent-check-2026-12-01: Photo for a market-wide GPU rental story (GPU cloud campus with H100 clusters at a named provider)
 2026-12-08 gpu-rent-check-2026-12-08: GPU cloud campus with B200 clusters at a named provider
+2026-12-09 megawatt-watch-2026-12-09: DayOne Pego / Abrantes Portugal data center site, or Portuguese transmission substation / former Pego coal plant area
