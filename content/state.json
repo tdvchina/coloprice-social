@@ -971,6 +971,30 @@
         4,
         5
       ]
+    },
+    "how-dc-work-13-northern-virginia": {
+      "skipped": "not in content/queue",
+      "at": "2026-12-09T15:35:03.183Z"
+    },
+    "how-dc-work-14-latency": {
+      "skipped": "not in content/queue",
+      "at": "2026-12-09T15:35:03.183Z"
+    },
+    "how-dc-work-15-cross-connects": {
+      "skipped": "not in content/queue",
+      "at": "2026-12-09T15:35:03.183Z"
+    },
+    "australia-pipeline-2026-12-04": {
+      "id": "2130687686231138467",
+      "url": "https://x.com/coloprice/status/2130687686231138467",
+      "postedAt": "2026-12-09T15:35:05.564Z",
+      "bangkokDate": "2026-12-09",
+      "slides": [
+        1,
+        2,
+        3,
+        4
+      ]
     }
   }
 }
