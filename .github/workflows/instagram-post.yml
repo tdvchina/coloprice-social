@@ -4,7 +4,7 @@ name: Instagram post
 # scripts/lib/limits.mjs (guarded twice: the guard step below + inside the publishers). No Claude here: deterministic node.
 on:
   schedule:
-    # Every day (01.12.2026: 3 reels + 1 carousel a day). Slot runs at 08:07, 12:07, 16:07, 20:07
+    # Every day (09.12.2026: 3 reels a day, carousels off). Slot runs at 08:07, 12:07, 16:07, 20:07
     # Asia/Bangkok; config/limits.json (perDay + slots) decides which of them may post — the rest are no-ops.
     - cron: '7 1,5,9,13 * * *'
   workflow_dispatch:
@@ -71,8 +71,12 @@ jobs:
             node scripts/publish-reel.mjs --wait
           fi
 
+      - name: Carousels enabled? (config/limits.json → carousels; off since 09.12.2026)
+        id: car
+        run: echo "on=$(node -p 'require("./config/limits.json").carousels !== false')" >> "$GITHUB_OUTPUT"
+
       - name: Publish carousel (or dry run)
-        if: steps.guard.outputs.skip != 'true' && steps.reel.outputs.published != 'true'
+        if: steps.guard.outputs.skip != 'true' && steps.reel.outputs.published != 'true' && steps.car.outputs.on == 'true'
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.dry_run }}" = "true" ]; then
             node scripts/publish.mjs --dry-run

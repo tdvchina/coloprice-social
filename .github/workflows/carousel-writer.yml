@@ -50,8 +50,12 @@ jobs:
         id: queue
         run: node scripts/queue-status.mjs
 
+      - name: Carousels enabled? (config/limits.json → carousels; off since 09.12.2026)
+        id: car
+        run: echo "on=$(node -p 'require("./config/limits.json").carousels !== false')" >> "$GITHUB_OUTPUT"
+
       - name: Write carousel with Claude
-        if: steps.queue.outputs.ready < 2 || steps.queue.outputs.top_needed == 'true' || inputs.force
+        if: steps.car.outputs.on == 'true' && (steps.queue.outputs.ready < 2 || steps.queue.outputs.top_needed == 'true' || inputs.force)
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
