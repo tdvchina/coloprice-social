@@ -1,0 +1,21 @@
+{
+  "slug": "dc-stories-34-bitcoin-heist-iceland",
+  "order": 103.5,
+  "date": "2027-01-15",
+  "status": "ready",
+  "type": "reel",
+  "series": "Data center stories",
+  "episode": 34,
+  "topic": "The Big Bitcoin Heist",
+  "video": "reels/dc-stories-34-bitcoin-heist-iceland.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Iceland, 2017–2018: the Big Bitcoin Heist.\n\nIn a series of break-ins, thieves stole about 600 computers used to mine bitcoin from data centers, worth around $2 million.\nIn April 2018 the suspected mastermind climbed out of a window of the low-security Sogn prison, and flew to Sweden on the same plane as Iceland's prime minister (AP, BBC).\nHe was arrested in Amsterdam days later.\nThe computers were never found.\n\nFollow @coloprice for the price tag of the internet.\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#bitcoin",
+    "#iceland",
+    "#heist",
+    "#crypto",
+    "#datacenter"
+  ],
+  "note": "viral-format series batch 4 (build_cpv5.py), dated by redate_queue.py 3/day"
+}

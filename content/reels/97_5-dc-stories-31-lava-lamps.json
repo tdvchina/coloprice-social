@@ -1,0 +1,21 @@
+{
+  "slug": "dc-stories-31-lava-lamps",
+  "order": 97.5,
+  "date": "2027-01-12",
+  "status": "ready",
+  "type": "reel",
+  "series": "Data center stories",
+  "episode": 31,
+  "topic": "A wall of lava lamps guards the internet",
+  "video": "reels/dc-stories-31-lava-lamps.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "A wall of lava lamps helps guard the internet.\n\nIn the lobby of Cloudflare's San Francisco office stands a wall of about 100 lava lamps, nicknamed LavaRand.\nA camera films the wall around the clock. The wax never moves the same way twice, so every frame is unpredictable.\nThe pixels are turned into a stream of random numbers that feeds Cloudflare's systems for generating encryption keys (Cloudflare blog).\nPeople walking past change the picture too. More chaos, better randomness.\n\nFollow @coloprice for the price tag of the internet.\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#cloudflare",
+    "#lavalamp",
+    "#encryption",
+    "#cybersecurity",
+    "#datacenter"
+  ],
+  "note": "viral-format series batch 4 (build_cpv5.py), dated by redate_queue.py 3/day"
+}

@@ -1,0 +1,21 @@
+{
+  "slug": "dc-stories-33-sharks-vs-cables",
+  "order": 101.5,
+  "date": "2027-01-14",
+  "status": "ready",
+  "type": "reel",
+  "series": "Data center stories",
+  "episode": 33,
+  "topic": "Do sharks bite internet cables?",
+  "video": "reels/dc-stories-33-sharks-vs-cables.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Do sharks really bite the internet's undersea cables?\n\nThey have been filmed biting cables, and the clips went viral.\nBut according to the International Cable Protection Committee, fish bites caused zero cable faults between 2007 and 2014.\nThe real culprits are fishing gear and ship anchors dragged across the seabed, behind most of the roughly 150 to 200 faults a year worldwide (TeleGeography, ICPC).\nThat's why, near the shore, cables are armoured and buried under the seabed.\n\nFollow @coloprice for the price tag of the internet.\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#subseacable",
+    "#internet",
+    "#shark",
+    "#mythbusting",
+    "#networking"
+  ],
+  "note": "viral-format series batch 4 (build_cpv5.py), dated by redate_queue.py 3/day"
+}

@@ -1,0 +1,21 @@
+{
+  "slug": "dc-stories-39-spade-cut-armenia",
+  "order": 113.5,
+  "date": "2027-01-20",
+  "status": "ready",
+  "type": "reel",
+  "series": "Data center stories",
+  "episode": 39,
+  "topic": "A spade cut off a whole country",
+  "video": "reels/dc-stories-39-spade-cut-armenia.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "A 75-year-old woman with a spade cut a whole country off the internet.\n\nGeorgia, 28 March 2011, near Tbilisi: digging for scrap copper, she hit a buried fiber optic cable.\nThat line carried about 90% of Armenia's internet traffic. Many Armenians were offline for up to 12 hours (NPR, IEEE Spectrum).\nThe press called her the spade hacker. She said she was too weak to cut it.\n\nFollow @coloprice for the price tag of the internet.\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#internet",
+    "#fiberoptic",
+    "#armenia",
+    "#georgia",
+    "#networking"
+  ],
+  "note": "viral-format series batch 4 (build_cpv5.py), dated by redate_queue.py 3/day"
+}

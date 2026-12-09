@@ -1,0 +1,21 @@
+{
+  "slug": "strange-places-04-pool-heated-by-servers",
+  "order": 109.5,
+  "date": "2027-01-18",
+  "status": "ready",
+  "type": "reel",
+  "series": "Strange places",
+  "episode": 4,
+  "topic": "A pool heated by a data center",
+  "video": "reels/strange-places-04-pool-heated-by-servers.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "This swimming pool is heated by a data center.\n\nExmouth Leisure Centre in Devon, England, 2023: the start-up Deep Green installed a small data center about the size of a washing machine.\nIts servers sit immersed in mineral oil, which soaks up their heat. A heat exchanger passes that heat into the pool water.\nThe pool's gas use dropped by about 62%, according to the council, and the heat is free for the leisure centre (BBC).\n\nFollow @coloprice for the price tag of the internet.\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#datacenter",
+    "#heatreuse",
+    "#sustainability",
+    "#swimmingpool",
+    "#strangeplaces"
+  ],
+  "note": "viral-format series batch 4 (build_cpv5.py), dated by redate_queue.py 3/day"
+}

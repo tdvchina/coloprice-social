@@ -1,0 +1,21 @@
+{
+  "slug": "dc-stories-35-leap-second",
+  "order": 105.5,
+  "date": "2027-01-16",
+  "status": "ready",
+  "type": "reel",
+  "series": "Data center stories",
+  "episode": 35,
+  "topic": "One extra second broke websites",
+  "video": "reels/dc-stories-35-leap-second.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "One extra second broke websites, and an airline.\n\nAt midnight UTC on 30 June 2012, clocks added a leap second: 23:59:60. Leap seconds keep atomic time in step with the Earth's slightly uneven spin.\nA bug in the Linux kernel made many servers get stuck, burning their CPUs at full load.\nReddit, Mozilla, LinkedIn and others were hit, and Qantas's booking system (Amadeus Altéa) was down for about an hour, so staff checked passengers in by hand.\nIn 2022 the world's timekeepers voted to stop adding leap seconds by 2035.\n\nFollow @coloprice for the price tag of the internet.\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#leapsecond",
+    "#linux",
+    "#outage",
+    "#timekeeping",
+    "#datacenter"
+  ],
+  "note": "viral-format series batch 4 (build_cpv5.py), dated by redate_queue.py 3/day"
+}

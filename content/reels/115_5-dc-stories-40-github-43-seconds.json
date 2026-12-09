@@ -1,0 +1,21 @@
+{
+  "slug": "dc-stories-40-github-43-seconds",
+  "order": 115.5,
+  "date": "2027-01-21",
+  "status": "ready",
+  "type": "reel",
+  "series": "Data center stories",
+  "episode": 40,
+  "topic": "43 seconds broke GitHub for a day",
+  "video": "reels/dc-stories-40-github-43-seconds.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "A 43-second network glitch broke GitHub for a whole day.\n\n21 October 2018, 22:52 UTC: during routine maintenance to replace failing 100G optical equipment, the link to GitHub's main US East Coast data center dropped for 43 seconds.\nIts MySQL clusters failed over to the West Coast, so each side now held writes the other didn't have.\nUntangling them safely took 24 hours and 11 minutes of degraded service (GitHub post-incident analysis).\nGitHub chose data integrity over speed. Repositories stayed safe.\n\nFollow @coloprice for the price tag of the internet.\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#github",
+    "#outage",
+    "#mysql",
+    "#devops",
+    "#datacenter"
+  ],
+  "note": "viral-format series batch 4 (build_cpv5.py), dated by redate_queue.py 3/day"
+}

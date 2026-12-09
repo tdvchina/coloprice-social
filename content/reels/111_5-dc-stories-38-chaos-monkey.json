@@ -1,0 +1,21 @@
+{
+  "slug": "dc-stories-38-chaos-monkey",
+  "order": 111.5,
+  "date": "2027-01-19",
+  "status": "ready",
+  "type": "reel",
+  "series": "Data center stories",
+  "episode": 38,
+  "topic": "Netflix breaks its own servers",
+  "video": "reels/dc-stories-38-chaos-monkey.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "Netflix breaks its own servers. On purpose.\n\nIn 2011 the Netflix tech blog introduced Chaos Monkey: a tool that randomly shuts down servers running the real service, during business hours, while engineers are at their desks.\nThe idea: a wild monkey loose in the data center. If viewers notice nothing, the system is built right.\nThen came a whole Simian Army: Latency Monkey, Doctor Monkey, Janitor Monkey and more.\nToday it's called chaos engineering.\n\nFollow @coloprice for the price tag of the internet.\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#netflix",
+    "#chaosengineering",
+    "#devops",
+    "#cloud",
+    "#datacenter"
+  ],
+  "note": "viral-format series batch 4 (build_cpv5.py), dated by redate_queue.py 3/day"
+}

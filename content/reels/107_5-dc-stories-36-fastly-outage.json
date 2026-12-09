@@ -1,0 +1,21 @@
+{
+  "slug": "dc-stories-36-fastly-outage",
+  "order": 107.5,
+  "date": "2027-01-17",
+  "status": "ready",
+  "type": "reel",
+  "series": "Data center stories",
+  "episode": 36,
+  "topic": "One setting broke the web",
+  "video": "reels/dc-stories-36-fastly-outage.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "One customer changed a setting, and big chunks of the web went down.\n\n8 June 2021: Fastly, a CDN that serves websites from servers close to you. A bug had sat in its software since a 12 May deploy.\nAt 09:47 UTC one ordinary customer configuration change triggered it, and 85% of the network started returning errors (Fastly incident report).\nFastly spotted it within a minute; 49 minutes later 95% of the network was back.\nNews sites, shops and government pages fell together. One provider, one bug.\n\nFollow @coloprice for the price tag of the internet.\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#fastly",
+    "#cdn",
+    "#outage",
+    "#internet",
+    "#datacenter"
+  ],
+  "note": "viral-format series batch 4 (build_cpv5.py), dated by redate_queue.py 3/day"
+}

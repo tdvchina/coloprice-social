@@ -1,0 +1,21 @@
+{
+  "slug": "dc-stories-32-s3-typo",
+  "order": 99.5,
+  "date": "2027-01-13",
+  "status": "ready",
+  "type": "reel",
+  "series": "Data center stories",
+  "episode": 32,
+  "topic": "One typo took down a chunk of the internet",
+  "video": "reels/dc-stories-32-s3-typo.mp4",
+  "thumbOffsetMs": 2500,
+  "caption": "One typo took down a big chunk of the internet.\n\n28 February 2017, AWS us-east-1: an engineer ran a playbook command meant to remove a small number of servers from the S3 billing subsystem. One input was entered incorrectly, and a much larger set was removed, including servers behind two core S3 subsystems (AWS post-event summary).\nSites and apps that store files on S3 broke for about four hours. Even the AWS status dashboard couldn't update.\nThe fix: the tool now removes capacity slowly and refuses to go below a safe minimum.\n\nFollow @coloprice for the price tag of the internet.\n\nMusic: Sascha Ende, ende.app (CC BY 4.0)",
+  "hashtags": [
+    "#aws",
+    "#s3",
+    "#outage",
+    "#cloud",
+    "#datacenter"
+  ],
+  "note": "viral-format series batch 4 (build_cpv5.py), dated by redate_queue.py 3/day"
+}
