@@ -1,0 +1,490 @@
+{
+  "generated": "2026-12-10T02:36:39.404Z",
+  "windowHours": 72,
+  "feeds": [
+    {
+      "id": "aws",
+      "ok": true,
+      "items": 100,
+      "kept": 2
+    },
+    {
+      "id": "capacity",
+      "ok": true,
+      "items": 10,
+      "kept": 3
+    },
+    {
+      "id": "dcd",
+      "ok": true,
+      "items": 20,
+      "kept": 14
+    },
+    {
+      "id": "dcf",
+      "ok": true,
+      "items": 25,
+      "kept": 5
+    },
+    {
+      "id": "dck",
+      "ok": true,
+      "items": 50,
+      "kept": 6
+    },
+    {
+      "id": "dcpost",
+      "ok": true,
+      "items": 100,
+      "kept": 5
+    },
+    {
+      "id": "dcr",
+      "ok": true,
+      "items": 20,
+      "kept": 3
+    },
+    {
+      "id": "equinix",
+      "ok": true,
+      "items": 6,
+      "kept": 0
+    },
+    {
+      "id": "nextplatform",
+      "ok": true,
+      "items": 86,
+      "kept": 0
+    },
+    {
+      "id": "nvidia",
+      "ok": true,
+      "items": 20,
+      "kept": 0
+    },
+    {
+      "id": "register",
+      "ok": true,
+      "items": 50,
+      "kept": 0
+    },
+    {
+      "id": "sth",
+      "ok": true,
+      "items": 6,
+      "kept": 1
+    },
+    {
+      "id": "uptime",
+      "ok": true,
+      "items": 10,
+      "kept": 0
+    },
+    {
+      "id": "wmedia",
+      "ok": true,
+      "items": 10,
+      "kept": 8
+    }
+  ],
+  "items": [
+    {
+      "id": "2cec3f26f28f",
+      "title": "Reech Corporations Group signs Heads of Terms for US$ 2.8 billion, 260 MW AI data center in Vietnam",
+      "url": "https://w.media/reech-corporations-group-signs-heads-of-terms-for-us-2-8-billion-260-mw-ai-data-center-in-vietnam",
+      "date": "2026-12-09T07:59:22.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Reech Corporations Group (RCG), a Dubai-based multi-sector, technology-enabled investment group, through its dedicated data center investment and development platform Nodelis Global Data Centers, has signed Heads of Terms with KN Industrial City (KNIC), the industrial real estate arm of KN Holdings, for the development of a 260 MW AI data center. The facility will come […]",
+      "figures": [
+        "$ 2.8 billion",
+        "260 MW"
+      ],
+      "score": 13
+    },
+    {
+      "id": "e9e0c51ee346",
+      "title": "ResetData secures AU$200m lease agreement with South Korea multinational",
+      "url": "https://www.datacenterdynamics.com/en/news/resetdata-secures-au200m-lease-agreement-with-south-korea-multinational",
+      "date": "2026-12-09T16:25:28.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Will include initial deployment of 2MW",
+      "figures": [
+        "$200m",
+        "2MW"
+      ],
+      "score": 12
+    },
+    {
+      "id": "50c67e77f1cb",
+      "title": "Digital Realty plans 264 MW data center campus in Neuss, Germany",
+      "url": "https://w.media/digital-realty-plans-264-mw-data-center-campus-in-neuss-germany",
+      "date": "2026-12-09T04:44:09.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Digital Realty has agreed to acquire a 65 acre site in Neuss, near Düsseldorf, Germany, from aluminium producer Speira to develop a data center campus with up to 264 MW of capacity. The planned campus will comprise three data center buildings, serving hyperscale, AI, and enterprise colocation workloads while the acquisition is subject to closing […]",
+      "figures": [
+        "264 MW"
+      ],
+      "score": 12
+    },
+    {
+      "id": "bb1e0aa447e1",
+      "title": "When Days Cost Millions: Foresight Examines the Financial Impact of Data Center Delays",
+      "url": "https://datacenterpost.com/when-days-cost-millions-foresight-examines-the-financial-impact-of-data-center-delays",
+      "date": "2026-12-09T21:30:32.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR New research commissioned by Foresight finds that 79% of surveyed data center leaders estimate that contracts and insurance cover less than half of their financial exposure to project delays. A four-month delay on an illustrative 60 MW data center development could leave $74 million to $80 million in tenant compensation unrecovered from contractors. The […] The post When Days Cost Millions: Foresight Examines the Financial Impact of Data Center Delays appeared first on Data Center POST .",
+      "figures": [
+        "60 MW",
+        "$74 million",
+        "$80 million"
+      ],
+      "score": 11
+    },
+    {
+      "id": "3481ef76087e",
+      "title": "Reech Corporations Group plans 260MW data center in Dong Nai, Vietnam",
+      "url": "https://www.datacenterdynamics.com/en/news/reech-corporations-group-plans-260mw-data-center-in-dong-nai-vietnam",
+      "date": "2026-12-09T14:40:43.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Signs Heads of Terms agreement with KNIC",
+      "figures": [
+        "260MW"
+      ],
+      "score": 10
+    },
+    {
+      "id": "b6e2015aea72",
+      "title": "China Telecom launches Hong Kong data center",
+      "url": "https://www.datacenterdynamics.com/en/news/china-telecom-launches-hong-kong-data-center",
+      "date": "2026-12-09T14:23:28.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Has a total planned capacity of 100MW",
+      "figures": [
+        "100MW"
+      ],
+      "score": 10
+    },
+    {
+      "id": "664cdf4061bf",
+      "title": "India’s next data centre frontier",
+      "url": "https://capacityglobal.com/news/indias-next-data-centre-frontier",
+      "date": "2026-12-09T12:37:22.000Z",
+      "publisher": "Capacity Media",
+      "feed": "capacity",
+      "kind": "general",
+      "summary": "With Bharti Airtel planning 45MW of data centre capacity across Assam and Tripura, telecom-led investment is beginning to broaden India's digital infrastructure footprint beyond its established hubs The post India’s next data centre frontier appeared first on Capacity .",
+      "figures": [
+        "45MW"
+      ],
+      "score": 10
+    },
+    {
+      "id": "34f8edb33a40",
+      "title": "Datagrid signs deal with Transpower to build substation for planned 300MW data center campus in Southland, New Zealand",
+      "url": "https://www.datacenterdynamics.com/en/news/datagrid-signs-deal-with-transpower-to-build-substation-for-planned-300mw-data-center-campus-in-southland-new-zealand",
+      "date": "2026-12-09T12:17:03.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Construction at the site expected to commence in early 2027",
+      "figures": [
+        "300MW"
+      ],
+      "score": 9
+    },
+    {
+      "id": "0b0fb9a8791c",
+      "title": "South Korea eases regulations for AI data center, semiconductor, and battery investments",
+      "url": "https://w.media/45983-2",
+      "date": "2026-12-09T10:50:52.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "The South Korean government plans to introduce new standards and certifications for emerging industries, including used batteries, eco-design and biopharmaceutical materials, while easing regulations to accelerate 16.4 trillion won (US$ 12.4 million) in corporate investment in AI data centers, semiconductors, and secondary batteries. These measures were announced on December 9 under the third round of […]",
+      "figures": [
+        "$ 12.4 million"
+      ],
+      "score": 9
+    },
+    {
+      "id": "d087d116113f",
+      "title": "Samsung and the Industrialization of AI Data Center Cooling",
+      "url": "https://www.datacenterfrontier.com/cooling/article/55424229/samsung-and-the-industrialization-of-ai-data-center-cooling",
+      "date": "2026-12-09T21:20:07.000Z",
+      "publisher": "Data Center Frontier",
+      "feed": "dcf",
+      "kind": "trade",
+      "summary": "Samsung's $14.5 billion agreement to acquire Modexus Solutions underscores how manufacturing capacity, thermal engineering and hyperscale customer relationships are reshaping the economics of AI infrastructure.",
+      "figures": [
+        "$14.5 billion"
+      ],
+      "score": 8
+    },
+    {
+      "id": "f9957e735ee1",
+      "title": "Plans progress for 1GW AI data center campus in Southern Italy",
+      "url": "https://www.datacenterdynamics.com/en/news/plans-progress-for-1gw-ai-data-center-campus-in-southern-italy",
+      "date": "2026-12-09T12:02:25.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Discussions are ongoing with several international hyperscalers and infrastructure investors",
+      "figures": [
+        "1GW"
+      ],
+      "score": 8
+    },
+    {
+      "id": "6f5d790b3923",
+      "title": "AEMC consults on mandatory firming obligation for Australia’s data centres",
+      "url": "https://w.media/aemc-consults-on-mandatory-firming-obligation-for-australias-data-centres",
+      "date": "2026-12-10T00:27:17.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "The Australian Energy Market Commission (AEMC) is seeking feedback on a proposed requirement for large data centres to demonstrate that their electricity demand is backed by firmed energy, as regulators develop a broader framework to manage the impact of rapidly growing digital infrastructure on the national electricity market (NEM). The consultation paper follows a rule […]",
+      "figures": [],
+      "score": 6
+    },
+    {
+      "id": "3814ae132282",
+      "title": "India’s data center boom – the new driving force for innovation",
+      "url": "https://www.datacenterdynamics.com/en/opinions/indias-data-center-boom-the-new-driving-force-for-innovation",
+      "date": "2026-12-09T15:30:37.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "And the sustainability changes that need to be made",
+      "figures": [],
+      "score": 6
+    },
+    {
+      "id": "7728f4619a0b",
+      "title": "Viettel launches two data centers in Vietnam, signs MoU for sovereign AI deployment",
+      "url": "https://www.datacenterdynamics.com/en/news/viettel-launches-two-data-centers-in-vietnam-signs-mou-for-sovereign-ai-deployment",
+      "date": "2026-12-09T11:40:00.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Sovereign AI infrastructure will be housed at one of the new data centers",
+      "figures": [],
+      "score": 6
+    },
+    {
+      "id": "857428c63f48",
+      "title": "CapitaLand Investment commences development of data center in Osaka",
+      "url": "https://w.media/capitaland-investment-commences-development-of-data-center-in-osaka",
+      "date": "2026-12-09T11:00:33.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "CapitaLand Investment Limited (CLI), a global real asset manager, has commenced development of its data center project in Osaka, Japan. Named CapitaLand Data Centre Osaka 01, the project is expected to be completed in 2H 2029. CLI has partnered a consortium of global institutional capital partners and financial investors on the development of the Osaka […]",
+      "figures": [],
+      "score": 6
+    },
+    {
+      "id": "19ddc5ec791c",
+      "title": "Malaysia to reject new data center applications if water supply is insufficient",
+      "url": "https://w.media/malaysia-to-reject-new-data-center-applications-if-water-supply-is-insufficient",
+      "date": "2026-12-09T07:08:33.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "New data center applications will not be considered if the proposed sites lack sufficient water supply or risk affecting existing consumers, as per Malaysia’s Deputy Minister of Energy Transition and Water Transformation Datuk Seri Abdul Rahman Mohamad. Abdul Rahman was responding to Nurul Amin Hamid (PN-Padang Terap), Member of the House of Representatives of Malaysia, […]",
+      "figures": [],
+      "score": 6
+    },
+    {
+      "id": "2a643c9d219d",
+      "title": "SCX.ai to launch second sovereign AI compute node in Melbourne",
+      "url": "https://w.media/scx-ai-to-launch-second-sovereign-ai-compute-node-in-melbourne",
+      "date": "2026-12-09T04:44:01.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Australian AI infrastructure provider SCX.ai has selected Melbourne for its second compute deployment, with commercial operations expected to begin in early 2027. The company said that Node 2 will be hosted at Equinix’s ME1 data centre, building on its Node 1 deployment at Equinix’s SY5 facility in Sydney and giving it a presence in Australia’s […]",
+      "figures": [],
+      "score": 6
+    },
+    {
+      "id": "d0b22f77c0cb",
+      "title": "A Data Center’s Load Is Not the Same as Its Available Grid Capacity",
+      "url": "https://datacenterpost.com/a-data-centers-load-is-not-the-same-as-its-available-grid-capacity",
+      "date": "2026-12-09T21:55:10.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR Expected load and available grid capacity are distinct metrics that should not be treated as interchangeable during early site screening. Facility load evolves over time as rack density, cooling design, white-space plans, and build-out phasing become more detailed. Reported grid capacity is often ambiguous, requiring project teams to clarify connection points, voltage, peak demand […] The post A Data Center’s Load Is Not the Same as Its Available Grid Capacity appeared first on Data Center POST .",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "710b9a5f164c",
+      "title": "Hot Bricks Could Unlock Clean Data Center Power",
+      "url": "https://www.datacenterknowledge.com/energy-power-supply/hot-bricks-could-unlock-clean-data-center-power",
+      "date": "2026-12-09T18:36:57.000Z",
+      "publisher": "Data Center Knowledge",
+      "feed": "dck",
+      "kind": "trade",
+      "summary": "Thermal storage paired with renewables and steam turbines could power data centers without initial grid or gas connections, although commercial deployment will require further testing.",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "d77fbf68a3a0",
+      "title": "Building Resilient OOBM for the AI Data Center: The Case for PON",
+      "url": "https://datacenterpost.com/building-resilient-oobm-for-the-ai-data-center-the-case-for-pon",
+      "date": "2026-12-09T18:30:16.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR Out-of-band management (OOBM) serves as a critical recovery network of last resort when production networks fail, especially as AI increases rack density, power demands, and operational complexity. Nokia research indicates PON-based OOBM can reduce power consumption by up to 50% and shrink switch footprint by as much as 90% compared to traditional switched Ethernet […] The post Building Resilient OOBM for the AI Data Center: The Case for PON appeared first on Data Center POST .",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "c74069ee8b6f",
+      "title": "Microsoft’s AI Safety Proposal: Implications for Data Centers",
+      "url": "https://www.datacenterfrontier.com/frontier-computing/article/55424051/microsofts-ai-safety-proposal-implications-for-data-centers",
+      "date": "2026-12-09T15:25:21.000Z",
+      "publisher": "Data Center Frontier",
+      "feed": "dcf",
+      "kind": "trade",
+      "summary": "Microsoft President Brad Smith's sweeping warnings about AI risks and the Data Center Coalition's new community commitments raise fundamental questions about accountability for both what data centers consume and what their computing power enables.",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "11fad1cc5c7e",
+      "title": "Hitachi Energy signs MoU with EcoDataCenter on sustainable data center power infrastructure",
+      "url": "https://www.datacenterdynamics.com/en/news/hitachi-energy-signs-mou-with-ecodatacenter-on-sustainable-data-center-power-infrastructure",
+      "date": "2026-12-09T13:46:24.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Non-binding agreement intends to develop an integrated approach to power infrastructure",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "2e4bc4e27b4b",
+      "title": "TerraFlow Energy partners with Dell, Nvidia, WWT, and DG Matrix to pilot flow battery power and modular data center infrastructure for AI",
+      "url": "https://www.datacenterdynamics.com/en/news/terraflow-energy-partners-with-dell-nvidia-wwt-and-dg-matrix-to-pilot-flow-battery-power-and-modular-data-center-infrastructure-for-ai",
+      "date": "2026-12-09T12:31:30.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "A test case for vanadium redox flow battery systems",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "ab3e4134f6a1",
+      "title": "Neuromorphic Chips May Reach Data Centers Soon",
+      "url": "https://www.datacenterknowledge.com/data-center-chips/neuromorphic-chips-may-reach-data-centers-soon",
+      "date": "2026-12-09T10:00:00.000Z",
+      "publisher": "Data Center Knowledge",
+      "feed": "dck",
+      "kind": "trade",
+      "summary": "Neuromorphic chips are not yet mainstream, but their energy efficiency could make them an important option for data centers planning for AI-era power limits.",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "83d4180f7165",
+      "title": "Data Center Coalition adds community conditions for membership",
+      "url": "https://www.datacenterdynamics.com/en/news/data-center-coalition-adds-community-conditions-for-membership",
+      "date": "2026-12-09T17:00:40.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Include commitments to disclose and address water usage",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "42cb771a01bc",
+      "title": "Bulk Infrastructure selected as data center provider for Norwegian Tax Administration",
+      "url": "https://www.datacenterdynamics.com/en/news/bulk-infrastructure-selected-as-data-center-provider-for-norwegian-tax-administration",
+      "date": "2026-12-09T16:43:18.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Will use Bulk's OS-IX data center in Oslo",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "3bcdea72e294",
+      "title": "Primary Digital Infrastructure sells Lambda-leased Missouri data center campus to new AI investment firm Numerios.AI",
+      "url": "https://www.datacenterdynamics.com/en/news/primary-digital-infrastructure-sells-lambda-leased-missouri-data-center-campus-to-new-ai-investment-firm-numeriosai",
+      "date": "2026-12-09T16:34:18.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Primary affiliate Primary Digital Development will retain an interest in the facility",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "89058b376074",
+      "title": "Alatyr plans first data center in space by 2030",
+      "url": "https://www.datacenterdynamics.com/en/news/alatyr-plans-first-data-center-in-space-by-2030",
+      "date": "2026-12-09T14:30:40.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "French startup aims for modular systems managed by robots",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "3f872b2a98bb",
+      "title": "Viettel opens two AI data centers in Hanoi and Ho Chi Minh City",
+      "url": "https://w.media/viettel-opens-two-ai-data-centers-in-hanoi-and-ho-chi-minh-city",
+      "date": "2026-12-09T08:32:30.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Viettel, the Vietnamese state-owned telecommunications, technology, and defense conglomerate, has announced the opening of two data centers, An Khanh Data Center in Hanoi and Hoang Hoa Tham Data Center in Ho Chi Minh City to provide Vietnamese businesses with access to modern digital infrastructure. With the addition of these two facilities, Viettel now operates 17 […]",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "02c25a0efb9e",
+      "title": "How to test whether data centre teams can challenge an AI handover",
+      "url": "https://datacentrereview.com/2026/12/how-to-test-whether-data-centre-teams-can-challenge-an-ai-handover",
+      "date": "2026-12-09T08:00:00.000Z",
+      "publisher": "Data Centre Review",
+      "feed": "dcr",
+      "kind": "trade",
+      "summary": "Gleb Tsipursky sets out how to test whether data centre teams can question an AI handover, recognise problems and retain operational judgement.",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "4ea0370d6fe7",
+      "title": "AWS launches UK Semiconductor Accelerator, commits £25m in cloud credits and specialized support",
+      "url": "https://www.datacenterdynamics.com/en/news/aws-launches-uk-semiconductor-accelerator-commits-25m-in-cloud-credits-and-specialized-support",
+      "date": "2026-12-09T16:30:00.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Applications open in Q1 2027",
+      "figures": [],
+      "score": 3
+    }
+  ]
+}

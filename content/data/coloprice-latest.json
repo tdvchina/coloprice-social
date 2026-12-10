@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T02:31:26.934Z",
+ "generated": "2026-12-10T02:36:40.263Z",
  "base": "https://coloprice.com",
  "mode": "remote",
  "license": "Coloprice data: CC BY 4.0 (own data). Read-only snapshot.",
@@ -479,7 +479,7 @@
   },
   "gpuHistory": {
    "title": "GPU rental price history",
-   "asOf": "2026-12-04",
+   "asOf": "2026-12-09",
    "url": "https://coloprice.com/api/history/gpu-prices.json",
    "format": [
     "date",
@@ -627,7 +627,7 @@
       3.4
      ],
      [
-      "2026-12-02",
+      "2026-12-09",
       4.8,
       2.09,
       13.78,
@@ -678,7 +678,7 @@
       null
      ],
      [
-      "2026-12-02",
+      "2026-12-09",
       8.4,
       2.99,
       16.11,
@@ -722,7 +722,7 @@
       10.58
      ],
      [
-      "2026-12-02",
+      "2026-12-09",
       13.25,
       8,
       27.04,
@@ -773,7 +773,7 @@
       1.59
      ],
      [
-      "2026-12-02",
+      "2026-12-09",
       1.75,
       0.53,
       5.07,
@@ -817,7 +817,7 @@
       1.09
      ],
      [
-      "2026-12-02",
+      "2026-12-09",
       1.53,
       0.38,
       3.77,
@@ -868,7 +868,7 @@
       1.91
      ],
      [
-      "2026-12-02",
+      "2026-12-09",
       2.99,
       1.71,
       12,
@@ -912,7 +912,7 @@
       4.25
      ],
      [
-      "2026-12-02",
+      "2026-12-09",
       7,
       5.99,
       8.6,
@@ -956,7 +956,7 @@
       null
      ],
      [
-      "2026-12-02",
+      "2026-12-09",
       0.72,
       0.25,
       1.09,
@@ -1000,7 +1000,7 @@
       0.27
      ],
      [
-      "2026-12-02",
+      "2026-12-09",
       0.42,
       0.13,
       0.74,
@@ -1011,7 +1011,7 @@
   },
   "coloHistory": {
    "title": "Wholesale colocation price history",
-   "asOf": "2026-12-02",
+   "asOf": "2026-12-09",
    "url": "https://coloprice.com/api/history/colo-index.json",
    "format": [
     "date",
@@ -1057,7 +1057,7 @@
       196
      ],
      [
-      "2026-12-02",
+      "2026-12-09",
       196
      ]
     ],
@@ -1099,7 +1099,7 @@
       173
      ],
      [
-      "2026-12-02",
+      "2026-12-09",
       173
      ]
     ],
@@ -1137,7 +1137,7 @@
       403
      ],
      [
-      "2026-12-02",
+      "2026-12-09",
       403
      ]
     ],
@@ -1155,7 +1155,7 @@
       215
      ],
      [
-      "2026-12-02",
+      "2026-12-09",
       215
      ]
     ],
@@ -1173,7 +1173,7 @@
       250
      ],
      [
-      "2026-12-02",
+      "2026-12-09",
       250
      ]
     ],
@@ -1191,7 +1191,7 @@
       280
      ],
      [
-      "2026-12-02",
+      "2026-12-09",
       280
      ]
     ],
@@ -1209,7 +1209,7 @@
       295
      ],
      [
-      "2026-12-02",
+      "2026-12-09",
       295
      ]
     ],
@@ -1227,7 +1227,7 @@
       188
      ],
      [
-      "2026-12-02",
+      "2026-12-09",
       188
      ]
     ],
@@ -1245,7 +1245,7 @@
       260
      ],
      [
-      "2026-12-02",
+      "2026-12-09",
       260
      ]
     ],
@@ -1263,7 +1263,7 @@
       200
      ],
      [
-      "2026-12-02",
+      "2026-12-09",
       200
      ]
     ],
@@ -1281,7 +1281,7 @@
       190
      ],
      [
-      "2026-12-02",
+      "2026-12-09",
       190
      ]
     ],
@@ -1299,7 +1299,7 @@
       160
      ],
      [
-      "2026-12-02",
+      "2026-12-09",
       160
      ]
     ],
@@ -1313,7 +1313,7 @@
       213
      ],
      [
-      "2026-12-02",
+      "2026-12-09",
       213
      ]
     ],
@@ -1327,7 +1327,7 @@
       180
      ],
      [
-      "2026-12-02",
+      "2026-12-09",
       180
      ]
     ],
@@ -1341,7 +1341,7 @@
       190
      ],
      [
-      "2026-12-02",
+      "2026-12-09",
       190
      ]
     ],
@@ -1355,7 +1355,7 @@
       173
      ],
      [
-      "2026-12-02",
+      "2026-12-09",
       173
      ]
     ],
@@ -1369,7 +1369,7 @@
       180
      ],
      [
-      "2026-12-02",
+      "2026-12-09",
       180
      ]
     ],
@@ -1383,7 +1383,7 @@
       213
      ],
      [
-      "2026-12-02",
+      "2026-12-09",
       213
      ]
     ],
@@ -1397,7 +1397,7 @@
       195
      ],
      [
-      "2026-12-02",
+      "2026-12-09",
       195
      ]
     ],
@@ -1411,7 +1411,7 @@
       193
      ],
      [
-      "2026-12-02",
+      "2026-12-09",
       193
      ]
     ],
@@ -1425,7 +1425,7 @@
       238
      ],
      [
-      "2026-12-02",
+      "2026-12-09",
       238
      ]
     ],
@@ -1439,7 +1439,7 @@
       205
      ],
      [
-      "2026-12-02",
+      "2026-12-09",
       205
      ]
     ],
@@ -1453,7 +1453,7 @@
       213
      ],
      [
-      "2026-12-02",
+      "2026-12-09",
       213
      ]
     ]
@@ -1464,7 +1464,7 @@
    "citeAs": "Coloprice pipeline tracker",
    "url": "https://coloprice.com/data/data-center-pipeline.csv",
    "page": "https://coloprice.com/pipeline/",
-   "asOf": "2026-12-09",
+   "asOf": "2026-12-10",
    "note": "Coloprice — Data Center Construction Pipeline · published capacity only · CC BY 4.0 · cite coloprice.com/pipeline/",
    "rows": [
     {
@@ -1964,7 +1964,7 @@
    "citeAs": "Coloprice M&A tracker",
    "url": "https://coloprice.com/data/transactions.csv",
    "page": "https://coloprice.com/transactions/",
-   "asOf": "2026-12-09",
+   "asOf": "2026-12-10",
    "deals": [
     {
      "target": "Aligned Data Centers",
@@ -2609,11 +2609,11 @@
    "url": "https://coloprice.com/data/operator-rankings.json",
    "page": "https://coloprice.com/companies/",
    "license": "CC BY 4.0 — free to use with a visible link to https://coloprice.com",
-   "asOf": "2026-12-08",
+   "asOf": "2026-12-09",
    "method": "Counts of facilities tracked in the Coloprice catalogue per operator (one company = one canonical name; joint ventures counted separately). MW = sum of published capacity only; mwCount = how many of the operator’s sites publish MW.",
    "totals": {
-    "operators": 2331,
-    "facilities": 6202,
+    "operators": 2332,
+    "facilities": 6204,
     "countries": 184
    },
    "global": {
@@ -3125,7 +3125,7 @@
    "byCountry": {
     "usa": {
      "countryName": "United States",
-     "facilities": 1363,
+     "facilities": 1364,
      "operatorsTotal": 344,
      "page": "https://coloprice.com/companies/usa/",
      "operators": [
@@ -6547,8 +6547,8 @@
     },
     "iraq": {
      "countryName": "Iraq",
-     "facilities": 15,
-     "operatorsTotal": 11,
+     "facilities": 16,
+     "operatorsTotal": 12,
      "page": "https://coloprice.com/companies/iraq/",
      "operators": [
       {
@@ -6583,9 +6583,9 @@
       },
       {
        "rank": 4,
-       "name": "Earthlink Telecommunications",
-       "slug": "earthlink-telecommunications",
-       "page": "https://coloprice.com/providers/earthlink-telecommunications/",
+       "name": "C Bank",
+       "slug": "c-bank",
+       "page": "https://coloprice.com/providers/c-bank/",
        "facilities": 1,
        "mw": 0,
        "mwCount": 0,
@@ -6593,9 +6593,9 @@
       },
       {
        "rank": 5,
-       "name": "GSL Telecom (Golden Sky Links)",
-       "slug": "gsl-telecom-golden-sky-links",
-       "page": "https://coloprice.com/providers/gsl-telecom-golden-sky-links/",
+       "name": "Earthlink Telecommunications",
+       "slug": "earthlink-telecommunications",
+       "page": "https://coloprice.com/providers/earthlink-telecommunications/",
        "facilities": 1,
        "mw": 0,
        "mwCount": 0,
@@ -7407,7 +7407,7 @@
     }
    },
    "facts": [
-    "Catalogue: 2331 operators, 6202 facilities in 184 countries (as of 2026-12-08)",
+    "Catalogue: 2332 operators, 6204 facilities in 184 countries (as of 2026-12-09)",
     "Largest by tracked facilities — #1 Equinix: 269 tracked facilities in 37 countries, 125 MW published (5 of 269 sites publish MW)",
     "Largest by tracked facilities — #2 Digital Realty: 231 tracked facilities in 29 countries, 290 MW published (13 of 231 sites publish MW)",
     "Largest by tracked facilities — #3 NTT Global Data Centers: 82 tracked facilities in 17 countries, 1,756 MW published (64 of 82 sites publish MW)",
@@ -7428,11 +7428,11 @@
     "Largest by published MW — #8 AirTrunk: 22 tracked facilities in 6 countries, 4,615 MW published (20 of 22 sites publish MW)",
     "Largest by published MW — #9 CDC Data Centres: 19 tracked facilities in 2 countries, 3,308 MW published (13 of 19 sites publish MW)",
     "Largest by published MW — #10 OpenAI (developer Octans GA LLC): 1 tracked facilities in 1 country, 3,210 MW published (1 of 1 sites publish MW)",
-    "United States (1363 facilities, top 5) — #1 Digital Realty: 78 tracked facilities in undefined countries, 91 MW published (7 of 78 sites publish MW)",
-    "United States (1363 facilities, top 5) — #2 Equinix: 76 tracked facilities in undefined countries",
-    "United States (1363 facilities, top 5) — #3 DataBank: 75 tracked facilities in undefined countries, 1,020 MW published (75 of 75 sites publish MW)",
-    "United States (1363 facilities, top 5) — #4 Flexential: 45 tracked facilities in undefined countries, 408 MW published (42 of 45 sites publish MW)",
-    "United States (1363 facilities, top 5) — #5 QTS Data Centers: 44 tracked facilities in undefined countries, 2,473 MW published (23 of 44 sites publish MW)",
+    "United States (1364 facilities, top 5) — #1 Digital Realty: 78 tracked facilities in undefined countries, 91 MW published (7 of 78 sites publish MW)",
+    "United States (1364 facilities, top 5) — #2 Equinix: 76 tracked facilities in undefined countries",
+    "United States (1364 facilities, top 5) — #3 DataBank: 75 tracked facilities in undefined countries, 1,020 MW published (75 of 75 sites publish MW)",
+    "United States (1364 facilities, top 5) — #4 Flexential: 45 tracked facilities in undefined countries, 408 MW published (42 of 45 sites publish MW)",
+    "United States (1364 facilities, top 5) — #5 QTS Data Centers: 44 tracked facilities in undefined countries, 2,473 MW published (23 of 44 sites publish MW)",
     "India (318 facilities, top 5) — #1 ST Telemedia Global Data Centres: 34 tracked facilities in undefined countries, 685 MW published (32 of 34 sites publish MW)",
     "India (318 facilities, top 5) — #2 Nxtra Data: 26 tracked facilities in undefined countries, 234 MW published (19 of 26 sites publish MW)",
     "India (318 facilities, top 5) — #3 NTT Global Data Centers: 20 tracked facilities in undefined countries, 301 MW published (14 of 20 sites publish MW)",
@@ -7723,11 +7723,11 @@
     "Ecuador (16 facilities, top 5) — #3 Corporación Nacional de Telecomunicaciones (CNT EP): 2 tracked facilities in undefined countries",
     "Ecuador (16 facilities, top 5) — #4 Grupo Bravco S.A. (TEUNO): 2 tracked facilities in undefined countries",
     "Ecuador (16 facilities, top 5) — #5 Telconet S.A.: 2 tracked facilities in undefined countries",
-    "Iraq (15 facilities, top 5) — #1 Asiacell: 4 tracked facilities in undefined countries",
-    "Iraq (15 facilities, top 5) — #2 International Smart Card QiCard: 2 tracked facilities in undefined countries",
-    "Iraq (15 facilities, top 5) — #3 T964: 1 tracked facilities in undefined countries, 12 MW published (1 of 1 sites publish MW)",
-    "Iraq (15 facilities, top 5) — #4 Earthlink Telecommunications: 1 tracked facilities in undefined countries",
-    "Iraq (15 facilities, top 5) — #5 GSL Telecom (Golden Sky Links): 1 tracked facilities in undefined countries",
+    "Iraq (16 facilities, top 5) — #1 Asiacell: 4 tracked facilities in undefined countries",
+    "Iraq (16 facilities, top 5) — #2 International Smart Card QiCard: 2 tracked facilities in undefined countries",
+    "Iraq (16 facilities, top 5) — #3 T964: 1 tracked facilities in undefined countries, 12 MW published (1 of 1 sites publish MW)",
+    "Iraq (16 facilities, top 5) — #4 C Bank: 1 tracked facilities in undefined countries",
+    "Iraq (16 facilities, top 5) — #5 Earthlink Telecommunications: 1 tracked facilities in undefined countries",
     "Jordan (15 facilities, top 5) — #1 35D (Aqaba Digital Hub): 2 tracked facilities in undefined countries, 6 MW published (1 of 2 sites publish MW)",
     "Jordan (15 facilities, top 5) — #2 Al Mirnaah for Investment and Business Development: 2 tracked facilities in undefined countries",
     "Jordan (15 facilities, top 5) — #3 Orange Jordan: 2 tracked facilities in undefined countries",
