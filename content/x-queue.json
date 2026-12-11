@@ -670,6 +670,19 @@
    ]
   },
   {
+   "id": "cp-d13-1030",
+   "date": "2026-12-26",
+   "slot": "10:30",
+   "series": "meme",
+   "format": "musk-meme",
+   "image": "assets/x-cards/cp-e07-speedrun.jpg",
+   "alt": "AI data center speedrun card: 122 days, Colossus 1",
+   "text": "Colossus 1: 122 days from empty building to 100k GPUs training.\n\nThe rest of the industry measures this in years. @elonmusk",
+   "src": [
+    "Elon Musk, 02.09.2024: Colossus online, \"done in 122 days\""
+   ]
+  },
+  {
    "id": "cp-d13-2030",
    "date": "2026-12-26",
    "slot": "20:30",
@@ -703,6 +716,21 @@
    "media": "Card",
    "src": [
     "coloprice.com/gpu (GPU Price Tracker, 04.12.2026)"
+   ]
+  },
+  {
+   "id": "cp-d14-1030",
+   "date": "2026-12-27",
+   "slot": "10:30",
+   "series": "meme",
+   "format": "musk-meme",
+   "image": "assets/x-cards/cp-e01-step2.jpg",
+   "alt": "Card quoting Elon Step 1 Step 2 Step 3 and the answer: rent Colossus to Anthropic",
+   "text": "Step 2 has been found.",
+   "src": [
+    "https://x.com/elonmusk/status/2057228707606196434",
+    "https://x.com/elonmusk/status/2059880289514696927",
+    "Elon Musk, 04.09.2025: \"Step 1: Buy a sh*tload of GPUs\""
    ]
   },
   {
@@ -743,6 +771,118 @@
     ],
     "minutes": 1440
    }
+  },
+  {
+   "id": "cp-d15-1030",
+   "date": "2026-12-28",
+   "slot": "10:30",
+   "series": "meme",
+   "format": "musk-meme",
+   "image": "assets/x-cards/cp-e04-si-unit.jpg",
+   "alt": "Card: 1 Colossus = 1.21 gigawatts ≈ 1 million US homes",
+   "text": "We're adopting it as the official Coloprice unit of power. @elonmusk",
+   "src": [
+    "https://x.com/elonmusk/status/1969035770049495121",
+    "EIA average household ~1.2 kW"
+   ]
+  },
+  {
+   "id": "cp-d16-1030",
+   "date": "2026-12-29",
+   "slot": "10:30",
+   "series": "meme",
+   "format": "musk-meme",
+   "image": "assets/x-cards/cp-e02-gpu-chart.jpg",
+   "alt": "Bar chart: xAI GPUs 230k, 550k, goal 50M H100-equivalents, log scale",
+   "text": "230,000 → 550,000 → 50,000,000.\n\nThe third bar is the plan for the next 5 years.",
+   "src": [
+    "https://x.com/elonmusk/status/1947701807389515912",
+    "https://x.com/elonmusk/status/1947704195844608094"
+   ]
+  },
+  {
+   "id": "cp-d17-1030",
+   "date": "2026-12-30",
+   "slot": "10:30",
+   "series": "meme",
+   "format": "musk-meme",
+   "image": "assets/x-cards/cp-e05-starship.jpg",
+   "alt": "Starship at sunset with a caption about launching data centers to orbit",
+   "text": "The grid queue is 4 years long. The launch queue is shorter.",
+   "src": [
+    "https://x.com/elonmusk/status/2088306926442430578",
+    "Photo: Jared Krahn, CC BY-SA 4.0"
+   ]
+  },
+  {
+   "id": "cp-d18-1030",
+   "date": "2026-12-31",
+   "slot": "10:30",
+   "series": "meme",
+   "format": "musk-meme",
+   "image": "assets/x-cards/cp-e03-terafab.jpg",
+   "alt": "Earth at night with caption: US electricity 0.5 TW, Terafab goal 1 TW, put it in space",
+   "text": "TERAFAB math: a terawatt of compute a year vs ~0.5 TW of US electricity.\n\nThat's why ~80% of it is meant for space.",
+   "src": [
+    "https://x.com/elonmusk/status/2035506574182199757"
+   ]
+  },
+  {
+   "id": "cp-d19-1030",
+   "date": "2027-01-01",
+   "slot": "10:30",
+   "series": "meme",
+   "format": "musk-meme",
+   "image": "assets/x-cards/cp-e06-elon-pack.jpg",
+   "alt": "Starter pack: 122 days, own power plant, 500 kV, Airstream, MACROHARD roof, orbit",
+   "text": "Elon's data center starter pack. What did we miss?",
+   "src": [
+    "Elon Musk 02.09.2024 (122 days)",
+    "https://x.com/elonmusk/status/2127108500866126131",
+    "https://x.com/heyitsmeCarolyn/status/2101021392544145577",
+    "https://x.com/cb_doge/status/1977250146720346228"
+   ]
+  },
+  {
+   "id": "cp-d20-1030",
+   "date": "2027-01-02",
+   "slot": "10:30",
+   "series": "meme",
+   "format": "musk-meme",
+   "image": "assets/x-cards/cp-e08-jensen.jpg",
+   "alt": "Quote card: Jensen Huang calls Elon the most world-class builder",
+   "text": "When the guy who sells everyone the chips says it.",
+   "src": [
+    "https://x.com/muskonomy/status/1971552581098127639",
+    "https://x.com/elonmusk/status/2041754402239975479"
+   ]
+  },
+  {
+   "id": "cp-d21-1030",
+   "date": "2027-01-03",
+   "slot": "10:30",
+   "series": "meme",
+   "format": "musk-meme",
+   "image": "assets/x-cards/cp-e09-macrohard.jpg",
+   "alt": "Card: Microsoft vs MACROHARD painted on a gigawatt data center roof",
+   "text": "Branding, Memphis edition.",
+   "src": [
+    "https://x.com/cb_doge/status/1977250146720346228"
+   ]
+  },
+  {
+   "id": "cp-d22-1030",
+   "date": "2027-01-04",
+   "slot": "10:30",
+   "series": "meme",
+   "format": "musk-meme",
+   "image": "assets/x-cards/cp-e10-orbit-price.jpg",
+   "alt": "Earth at night with caption: Ashburn colocation price, low Earth orbit price not listed yet",
+   "text": "First data center price index to list orbit. Eventually.\n\n@elonmusk what's the $/kW in LEO?",
+   "src": [
+    "Coloprice index: Ashburn $173/kW/mo (CBRE 2026)",
+    "https://x.com/elonmusk/status/2088306926442430578"
+   ]
   }
  ]
 }
