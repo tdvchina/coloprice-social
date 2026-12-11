@@ -5,6 +5,9 @@
 //   node scripts/publish-x.mjs --dry-run --slug=<s>   # preview any queued carousel (even if not on Instagram yet)
 //   node scripts/publish-x.mjs                        # post (1 per run)
 //   node scripts/publish-x.mjs --no-notify            # skip Telegram
+//   node scripts/publish-x.mjs --queue [--dry-run] [--id=<item>] [--next]
+//        native posts from content/x-queue.json (scripts/lib/xqueue.mjs): due by date+slot (Bangkok),
+//        only when the queue (or the item) is approved; limits config/limits.json → x.queue; state → state.xq
 //
 // Post = text ≤ 280 weighted chars (no URL: links cut reach and are billed ~13x) + up to 4 images
 // with alt text; then ONE reply "Full table + sources: coloprice.com/<page>". See scripts/lib/xpost.mjs.
@@ -30,6 +33,8 @@ import { loadState } from './validate-carousel.mjs';
 import { notify as tg } from './lib/telegram.mjs';
 import { oauthHeader } from './lib/oauth1.mjs';
 import { buildXPost, xPostErrors, tweetLength } from './lib/xpost.mjs';
+import { pickDue, queueErrors, itemErrors, tweetBody, QUEUE_DEFAULTS } from './lib/xqueue.mjs';
+import { ROOT } from './lib/env.mjs';
 
 loadEnv();
 const args = parseArgs();
@@ -170,6 +175,92 @@ function alertFor(e, slug) {
     return `⏳ Coloprice X: лимит запросов (429) — ${slug} не опубликован, повтор при следующем запуске (сброс лимита: ${when})`;
   }
   return `⚠️ Coloprice X: ошибка публикации ${slug}: ${d.slice(0, 300)}`;
+}
+
+// ── --queue: native posts from content/x-queue.json (not carousel cross-posts) ──
+if (args.queue) {
+  const QL = { ...QUEUE_DEFAULTS, ...(L.queue || {}) };
+  const qFile = resolve(ROOT, 'content/x-queue.json');
+  if (!existsSync(qFile)) {
+    console.log('✓ no content/x-queue.json — nothing to post');
+    process.exit(0);
+  }
+  const q = JSON.parse(await readFile(qFile, 'utf8'));
+  state.xq ||= {};
+  const saveQ = async () => {
+    const fresh = await loadState();
+    fresh.xq = { ...(fresh.xq || {}), ...state.xq };
+    await writeFile(STATE_FILE, JSON.stringify(fresh, null, 2) + '\n');
+  };
+  const qErrors = queueErrors(q);
+  if (qErrors.length) {
+    qErrors.forEach((e) => console.error('  - ' + e));
+    await fail(`content/x-queue.json fails the checks (${qErrors.length})`, `⚠️ Coloprice X: очередь x-queue.json не прошла проверки (${qErrors.length}) — ничего не опубликовано. Подробности в логе Actions`);
+  }
+  let pick;
+  if (args.id) {
+    const it = (q.items || []).find((i) => i.id === args.id);
+    if (!it) await fail(`no queue item with id "${args.id}"`);
+    if (!DRY && state.xq[it.id]?.id) await fail(`"${it.id}" is already on X (${state.xq[it.id].url}) — refusing to re-post`);
+    if (!DRY && !(typeof it.approved === 'boolean' ? it.approved : q.approved)) await fail(`"${it.id}" is not approved (x-queue.json approved=false)`);
+    pick = { skip: [], item: it };
+  } else pick = pickDue(q, state.xq, new Date(), QL);
+  const approved = (q.items || []).filter((i) => (typeof i.approved === 'boolean' ? i.approved : q.approved)).length;
+  const left = (q.items || []).filter((i) => !state.xq[i.id]).length;
+  console.log(`queue: ${q.items?.length || 0} items, ${approved} approved, ${left} not posted/skipped yet`);
+  for (const [id, why] of pick.skip) {
+    console.log(`  skip ${id}: ${why}`);
+    if (!DRY) state.xq[id] = { skipped: why, at: new Date().toISOString() };
+  }
+  if (pick.skip.length && !DRY) await saveQ();
+  if (!pick.item) {
+    await output('action', pick.skip.length ? 'skipped' : 'none');
+    console.log(`✓ ${pick.blocked || pick.idle}`);
+    if (args['dry-run'] && args.next) {
+      const nxt = (q.items || []).find((i) => !state.xq[i.id]);
+      if (nxt) console.log(`\nnext in queue: ${nxt.id} (${nxt.date} ${nxt.slot} BKK)\n${nxt.text}`);
+    }
+    process.exit(0);
+  }
+  const it = pick.item;
+  const img = it.image ? resolve(ROOT, it.image) : null;
+  if (img) {
+    if (!existsSync(img)) await fail(`${it.id}: image ${it.image} not found`);
+    if (!/\.jpe?g$/i.test(img)) await fail(`${it.id}: image must be .jpg`);
+    if ((await stat(img)).size > IMAGE_MAX) await fail(`${it.id}: image > 5 MB`);
+  }
+  console.log(`→ ${it.id} (${it.series}/${it.format}, due ${it.date} ${it.slot} BKK)\n\n${it.text}\n`);
+  console.log(`${tweetLength(it.text)}/280 weighted chars${it.poll ? ` · poll: ${it.poll.options.join(' | ')}` : ''}${img ? ` · image ${it.image}` : ''}`);
+  console.log(`sources: ${it.src.join(' · ')}${it.note ? `\nnote: ${it.note}` : ''}`);
+  console.log(`Estimated X API cost ≈ $${(0.015 + (img ? 0.005 : 0)).toFixed(3)}`);
+  if (DRY) {
+    console.log('\n— DRY RUN — nothing sent to X');
+    process.exit(0);
+  }
+  const miss = needCreds();
+  if (miss) await fail(`missing env ${miss.join(', ')}`, `⚠️ Coloprice X: не заданы секреты ${miss.join(', ')} — очередь X не публикуется`);
+  try {
+    const mediaIds = img ? [await uploadImage(img, it.alt || '')] : [];
+    let id = null;
+    let duplicate = false;
+    try {
+      id = (await x('POST', '/2/tweets', { json: tweetBody(it, mediaIds) })).data.id;
+    } catch (e) {
+      if (!isDuplicate(e)) throw e;
+      duplicate = true;
+      id = (await findRecent(it.text))?.id || null;
+    }
+    state.xq[it.id] = { id, url: id ? postUrl(id) : null, postedAt: new Date().toISOString(), bangkokDate: today, ...(duplicate ? { duplicate: true } : {}) };
+    await saveQ();
+    await output('action', duplicate ? 'duplicate' : 'posted');
+    await output('slug', it.id);
+    console.log(`✓ posted: ${state.xq[it.id].url}${duplicate ? ' (duplicate — was already there)' : ''}`);
+    const head = it.text.split('\n')[0].slice(0, 90);
+    await notify(`🐦 Coloprice X${it.series === 'musk' ? ' · Musk/Colossus' : ''}: «${head}» — ${state.xq[it.id].url || 'дубль, ссылка не найдена'}`);
+  } catch (e) {
+    await fail(e.message, alertFor(e, it.id));
+  }
+  process.exit(0);
 }
 
 // ── 1. a main post whose reply did not go out yet → finish it first (this run's one action) ──

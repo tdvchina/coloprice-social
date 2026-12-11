@@ -1,0 +1,99 @@
+name: X queue
+
+# Native X posts for @coloprice from content/x-queue.json (research/social-viral-2026-12 queue:
+# daily Musk/Colossus "price tag" at 20:30 + two core posts). Deterministic node, no Claude.
+# Gate: nothing is posted while content/x-queue.json has "approved": false (or per-item approved:false).
+# Limits: config/limits.json → x.queue (perDay, minHoursBetween, maxLateHours); 1 post per run.
+on:
+  schedule:
+    - cron: '30 0 * * *'  # 07:30 Asia/Bangkok — US evening
+    - cron: '30 13 * * *' # 20:30 Asia/Bangkok — US East morning (Musk/Colossus slot)
+    - cron: '30 16 * * *' # 23:30 Asia/Bangkok — US midday
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Dry run (print what would be posted; send nothing)'
+        type: boolean
+        default: true
+      id:
+        description: 'Optional: a specific queue item id (e.g. cp-d01-2030)'
+        type: string
+        default: ''
+
+concurrency:
+  group: x-post # shared with the carousel cross-post workflow: never two X writers at once
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      X_API_KEY: ${{ secrets.X_API_KEY }}
+      X_API_SECRET: ${{ secrets.X_API_SECRET }}
+      X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+      X_ACCESS_SECRET: ${{ secrets.X_ACCESS_SECRET }}
+      X_HANDLE: ${{ vars.X_HANDLE }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      CONTENT_DENYLIST: ${{ secrets.CONTENT_DENYLIST }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Post next due queue item (or dry run)
+        id: post
+        env:
+          ID: ${{ inputs.id }}
+        run: |
+          flags="--queue"
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.dry_run }}" = "true" ]; then flags="$flags --dry-run --next"; fi
+          [ -n "$ID" ] && flags="$flags --id=$ID"
+          node scripts/publish-x.mjs $flags
+
+      # Only content/state.json → xq changes here; re-apply our xq entries onto the newest main.
+      - name: Commit state
+        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.dry_run) }}
+        env:
+          ID: ${{ steps.post.outputs.slug }}
+          ACTION: ${{ steps.post.outputs.action }}
+        run: |
+          if git diff --quiet -- content/state.json; then echo "no state change"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp content/state.json "$RUNNER_TEMP/state.mine.json"
+          case "$ACTION" in
+            posted|duplicate) msg="social: x queue posted ${ID}" ;;
+            *) msg="social: x queue skipped stale items" ;;
+          esac
+          for i in 1 2 3; do
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            node -e '
+              const fs=require("fs");
+              const mine=JSON.parse(fs.readFileSync(process.argv[1],"utf8"));
+              const cur=JSON.parse(fs.readFileSync("content/state.json","utf8"));
+              cur.xq={...(cur.xq||{}),...(mine.xq||{})};
+              fs.writeFileSync("content/state.json",JSON.stringify(cur,null,2)+"\n");' "$RUNNER_TEMP/state.mine.json"
+            git add content/state.json
+            if git diff --cached --quiet; then echo "state already on main"; exit 0; fi
+            git commit -q -m "$msg"
+            if git push -q origin HEAD:main; then echo "pushed: $msg"; exit 0; fi
+            sleep $((i * 5))
+          done
+          echo "could not push state after 3 attempts"; exit 1
+
+      - name: Telegram on failure
+        if: failure()
+        run: |
+          [ -f "$RUNNER_TEMP/x-notified" ] && exit 0
+          node scripts/notify.mjs "⚠️ Coloprice X: воркфлоу X queue упал — ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
