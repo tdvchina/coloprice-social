@@ -1085,6 +1085,30 @@
         3,
         4
       ]
+    },
+    "how-dc-work-22-cost-per-mw": {
+      "skipped": "not in content/queue",
+      "at": "2026-12-11T15:34:49.769Z"
+    },
+    "how-dc-work-23-ppa": {
+      "skipped": "not in content/queue",
+      "at": "2026-12-11T15:34:49.769Z"
+    },
+    "how-dc-work-24-water": {
+      "skipped": "not in content/queue",
+      "at": "2026-12-11T15:34:49.769Z"
+    },
+    "gpu-rent-check-2026-12-08": {
+      "id": "2131412409093132628",
+      "url": "https://x.com/coloprice/status/2131412409093132628",
+      "postedAt": "2026-12-11T15:34:52.998Z",
+      "bangkokDate": "2026-12-11",
+      "slides": [
+        1,
+        2,
+        3,
+        4
+      ]
     }
   }
 }
