@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T02:36:40.263Z",
+ "generated": "2026-12-11T02:36:24.953Z",
  "base": "https://coloprice.com",
  "mode": "remote",
  "license": "Coloprice data: CC BY 4.0 (own data). Read-only snapshot.",
@@ -1464,14 +1464,14 @@
    "citeAs": "Coloprice pipeline tracker",
    "url": "https://coloprice.com/data/data-center-pipeline.csv",
    "page": "https://coloprice.com/pipeline/",
-   "asOf": "2026-12-10",
+   "asOf": "2026-12-11",
    "note": "Coloprice — Data Center Construction Pipeline · published capacity only · CC BY 4.0 · cite coloprice.com/pipeline/",
    "rows": [
     {
      "level": "total",
      "name": "World",
-     "projects": 642,
-     "underConstructionMw": 56648,
+     "projects": 644,
+     "underConstructionMw": 56760,
      "announcedMw": 66725
     },
     {
@@ -1484,8 +1484,8 @@
     {
      "level": "country",
      "name": "India",
-     "projects": 62,
-     "underConstructionMw": 2622,
+     "projects": 63,
+     "underConstructionMw": 2674,
      "announcedMw": 9721
     },
     {
@@ -1575,8 +1575,8 @@
     {
      "level": "country",
      "name": "Vietnam",
-     "projects": 8,
-     "underConstructionMw": 490,
+     "projects": 9,
+     "underConstructionMw": 550,
      "announcedMw": 400
     },
     {
@@ -1964,7 +1964,7 @@
    "citeAs": "Coloprice M&A tracker",
    "url": "https://coloprice.com/data/transactions.csv",
    "page": "https://coloprice.com/transactions/",
-   "asOf": "2026-12-10",
+   "asOf": "2026-12-11",
    "deals": [
     {
      "target": "Aligned Data Centers",
@@ -2609,11 +2609,11 @@
    "url": "https://coloprice.com/data/operator-rankings.json",
    "page": "https://coloprice.com/companies/",
    "license": "CC BY 4.0 — free to use with a visible link to https://coloprice.com",
-   "asOf": "2026-12-09",
+   "asOf": "2026-12-10",
    "method": "Counts of facilities tracked in the Coloprice catalogue per operator (one company = one canonical name; joint ventures counted separately). MW = sum of published capacity only; mwCount = how many of the operator’s sites publish MW.",
    "totals": {
-    "operators": 2332,
-    "facilities": 6204,
+    "operators": 2333,
+    "facilities": 6206,
     "countries": 184
    },
    "global": {
@@ -3183,7 +3183,7 @@
     },
     "india": {
      "countryName": "India",
-     "facilities": 318,
+     "facilities": 319,
      "operatorsTotal": 89,
      "page": "https://coloprice.com/companies/india/",
      "operators": [
@@ -4747,6 +4747,64 @@
       }
      ]
     },
+    "vietnam": {
+     "countryName": "Vietnam",
+     "facilities": 48,
+     "operatorsTotal": 22,
+     "page": "https://coloprice.com/companies/vietnam/",
+     "operators": [
+      {
+       "rank": 1,
+       "name": "Viettel IDC",
+       "slug": "viettel-idc",
+       "page": "https://coloprice.com/providers/viettel-idc/",
+       "facilities": 11,
+       "mw": 230,
+       "mwCount": 3,
+       "cities": 5
+      },
+      {
+       "rank": 2,
+       "name": "VNPT",
+       "slug": "vnpt",
+       "page": "https://coloprice.com/providers/vnpt/",
+       "facilities": 8,
+       "mw": 0,
+       "mwCount": 0,
+       "cities": 3
+      },
+      {
+       "rank": 3,
+       "name": "CMC Telecom",
+       "slug": "cmc-telecom",
+       "page": "https://coloprice.com/providers/cmc-telecom/",
+       "facilities": 5,
+       "mw": 30,
+       "mwCount": 1,
+       "cities": 3
+      },
+      {
+       "rank": 4,
+       "name": "FPT",
+       "slug": "fpt",
+       "page": "https://coloprice.com/providers/fpt/",
+       "facilities": 5,
+       "mw": 0,
+       "mwCount": 0,
+       "cities": 3
+      },
+      {
+       "rank": 5,
+       "name": "Eco Data Center",
+       "slug": "eco-data-center",
+       "page": "https://coloprice.com/providers/eco-data-center/",
+       "facilities": 2,
+       "mw": 0,
+       "mwCount": 0,
+       "cities": 1
+      }
+     ]
+    },
     "philippines": {
      "countryName": "Philippines",
      "facilities": 47,
@@ -4802,64 +4860,6 @@
        "mw": 12,
        "mwCount": 1,
        "cities": 3
-      }
-     ]
-    },
-    "vietnam": {
-     "countryName": "Vietnam",
-     "facilities": 47,
-     "operatorsTotal": 21,
-     "page": "https://coloprice.com/companies/vietnam/",
-     "operators": [
-      {
-       "rank": 1,
-       "name": "Viettel IDC",
-       "slug": "viettel-idc",
-       "page": "https://coloprice.com/providers/viettel-idc/",
-       "facilities": 11,
-       "mw": 230,
-       "mwCount": 3,
-       "cities": 5
-      },
-      {
-       "rank": 2,
-       "name": "VNPT",
-       "slug": "vnpt",
-       "page": "https://coloprice.com/providers/vnpt/",
-       "facilities": 8,
-       "mw": 0,
-       "mwCount": 0,
-       "cities": 3
-      },
-      {
-       "rank": 3,
-       "name": "CMC Telecom",
-       "slug": "cmc-telecom",
-       "page": "https://coloprice.com/providers/cmc-telecom/",
-       "facilities": 5,
-       "mw": 30,
-       "mwCount": 1,
-       "cities": 3
-      },
-      {
-       "rank": 4,
-       "name": "FPT",
-       "slug": "fpt",
-       "page": "https://coloprice.com/providers/fpt/",
-       "facilities": 5,
-       "mw": 0,
-       "mwCount": 0,
-       "cities": 3
-      },
-      {
-       "rank": 5,
-       "name": "Eco Data Center",
-       "slug": "eco-data-center",
-       "page": "https://coloprice.com/providers/eco-data-center/",
-       "facilities": 2,
-       "mw": 0,
-       "mwCount": 0,
-       "cities": 1
       }
      ]
     },
@@ -7407,7 +7407,7 @@
     }
    },
    "facts": [
-    "Catalogue: 2332 operators, 6204 facilities in 184 countries (as of 2026-12-09)",
+    "Catalogue: 2333 operators, 6206 facilities in 184 countries (as of 2026-12-10)",
     "Largest by tracked facilities — #1 Equinix: 269 tracked facilities in 37 countries, 125 MW published (5 of 269 sites publish MW)",
     "Largest by tracked facilities — #2 Digital Realty: 231 tracked facilities in 29 countries, 290 MW published (13 of 231 sites publish MW)",
     "Largest by tracked facilities — #3 NTT Global Data Centers: 82 tracked facilities in 17 countries, 1,756 MW published (64 of 82 sites publish MW)",
@@ -7433,11 +7433,11 @@
     "United States (1364 facilities, top 5) — #3 DataBank: 75 tracked facilities in undefined countries, 1,020 MW published (75 of 75 sites publish MW)",
     "United States (1364 facilities, top 5) — #4 Flexential: 45 tracked facilities in undefined countries, 408 MW published (42 of 45 sites publish MW)",
     "United States (1364 facilities, top 5) — #5 QTS Data Centers: 44 tracked facilities in undefined countries, 2,473 MW published (23 of 44 sites publish MW)",
-    "India (318 facilities, top 5) — #1 ST Telemedia Global Data Centres: 34 tracked facilities in undefined countries, 685 MW published (32 of 34 sites publish MW)",
-    "India (318 facilities, top 5) — #2 Nxtra Data: 26 tracked facilities in undefined countries, 234 MW published (19 of 26 sites publish MW)",
-    "India (318 facilities, top 5) — #3 NTT Global Data Centers: 20 tracked facilities in undefined countries, 301 MW published (14 of 20 sites publish MW)",
-    "India (318 facilities, top 5) — #4 Sify Technologies: 19 tracked facilities in undefined countries, 121 MW published (8 of 19 sites publish MW)",
-    "India (318 facilities, top 5) — #5 CtrlS Datacenters: 17 tracked facilities in undefined countries, 402 MW published (11 of 17 sites publish MW)",
+    "India (319 facilities, top 5) — #1 ST Telemedia Global Data Centres: 34 tracked facilities in undefined countries, 685 MW published (32 of 34 sites publish MW)",
+    "India (319 facilities, top 5) — #2 Nxtra Data: 26 tracked facilities in undefined countries, 234 MW published (19 of 26 sites publish MW)",
+    "India (319 facilities, top 5) — #3 NTT Global Data Centers: 20 tracked facilities in undefined countries, 301 MW published (14 of 20 sites publish MW)",
+    "India (319 facilities, top 5) — #4 Sify Technologies: 19 tracked facilities in undefined countries, 121 MW published (8 of 19 sites publish MW)",
+    "India (319 facilities, top 5) — #5 CtrlS Datacenters: 17 tracked facilities in undefined countries, 402 MW published (11 of 17 sites publish MW)",
     "Germany (274 facilities, top 5) — #1 Digital Realty: 28 tracked facilities in undefined countries",
     "Germany (274 facilities, top 5) — #2 euNetworks Group: 17 tracked facilities in undefined countries",
     "Germany (274 facilities, top 5) — #3 Equinix: 13 tracked facilities in undefined countries",
@@ -7568,16 +7568,16 @@
     "Austria (49 facilities, top 5) — #3 Digital Realty: 3 tracked facilities in undefined countries",
     "Austria (49 facilities, top 5) — #4 eww: 3 tracked facilities in undefined countries",
     "Austria (49 facilities, top 5) — #5 BIK Breitbandinitiative Kärnten: 2 tracked facilities in undefined countries",
+    "Vietnam (48 facilities, top 5) — #1 Viettel IDC: 11 tracked facilities in undefined countries, 230 MW published (3 of 11 sites publish MW)",
+    "Vietnam (48 facilities, top 5) — #2 VNPT: 8 tracked facilities in undefined countries",
+    "Vietnam (48 facilities, top 5) — #3 CMC Telecom: 5 tracked facilities in undefined countries, 30 MW published (1 of 5 sites publish MW)",
+    "Vietnam (48 facilities, top 5) — #4 FPT: 5 tracked facilities in undefined countries",
+    "Vietnam (48 facilities, top 5) — #5 Eco Data Center: 2 tracked facilities in undefined countries",
     "Philippines (47 facilities, top 5) — #1 STT GDC Philippines: 9 tracked facilities in undefined countries, 242 MW published (9 of 9 sites publish MW)",
     "Philippines (47 facilities, top 5) — #2 ePLDT (VITRO Inc.): 7 tracked facilities in undefined countries, 117 MW published (4 of 7 sites publish MW)",
     "Philippines (47 facilities, top 5) — #3 Globe Telecom (GTI Corporation): 7 tracked facilities in undefined countries",
     "Philippines (47 facilities, top 5) — #4 VITRO: 5 tracked facilities in undefined countries",
     "Philippines (47 facilities, top 5) — #5 Converge ICT Solutions Inc.: 4 tracked facilities in undefined countries, 12 MW published (1 of 4 sites publish MW)",
-    "Vietnam (47 facilities, top 5) — #1 Viettel IDC: 11 tracked facilities in undefined countries, 230 MW published (3 of 11 sites publish MW)",
-    "Vietnam (47 facilities, top 5) — #2 VNPT: 8 tracked facilities in undefined countries",
-    "Vietnam (47 facilities, top 5) — #3 CMC Telecom: 5 tracked facilities in undefined countries, 30 MW published (1 of 5 sites publish MW)",
-    "Vietnam (47 facilities, top 5) — #4 FPT: 5 tracked facilities in undefined countries",
-    "Vietnam (47 facilities, top 5) — #5 Eco Data Center: 2 tracked facilities in undefined countries",
     "Colombia (45 facilities, top 5) — #1 HostDime: 3 tracked facilities in undefined countries, 9 MW published (1 of 3 sites publish MW)",
     "Colombia (45 facilities, top 5) — #2 Aligned Data Centers: 3 tracked facilities in undefined countries, 2 MW published (1 of 3 sites publish MW)",
     "Colombia (45 facilities, top 5) — #3 InterNexa: 3 tracked facilities in undefined countries",
