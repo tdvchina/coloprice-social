@@ -51,6 +51,11 @@ test('item checks: length, links, sources, polls, safety', () => {
   assert.match(itemErrors(it('i', '2026-12-14', '07:30', { text: 'Strong buy on this REIT' })).join(), /investment advice/);
 });
 
+test('quote posts', () => {
+  assert.deepEqual(tweetBody(it('q', '2026-12-14', '10:30', { quote: '2115753065588400427' })), { text: 'Post q', quote_tweet_id: '2115753065588400427' });
+  assert.match(itemErrors(it('q', '2026-12-14', '10:30', { quote: 'https://x.com/a/status/1' })).join(), /numeric id/);
+});
+
 test('poll body', () => {
   assert.deepEqual(tweetBody(it('p', '2026-12-14', '07:30', { poll: { options: ['A', 'B'] } })), { text: 'Post p', poll: { options: ['A', 'B'], duration_minutes: 1440 } });
 });

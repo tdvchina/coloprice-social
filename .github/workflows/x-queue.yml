@@ -7,6 +7,7 @@ name: X queue
 on:
   schedule:
     - cron: '30 0 * * *'  # 07:30 Asia/Bangkok — US evening
+    - cron: '30 3 * * *'  # 10:30 Asia/Bangkok — US late evening (memes / viral-story quote posts)
     - cron: '30 13 * * *' # 20:30 Asia/Bangkok — US East morning (Musk/Colossus slot)
     - cron: '30 16 * * *' # 23:30 Asia/Bangkok — US midday
   workflow_dispatch:

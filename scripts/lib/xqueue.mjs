@@ -7,7 +7,9 @@
 //                  "date": "2026-12-14", "slot": "20:30",   ← Asia/Bangkok
 //                  "text": "…", "series": "musk"|"core", "format": "…",
 //                  "poll": { "options": ["A","B"], "minutes": 1440 }   (optional, 2–4 options ≤25 chars)
-//                  "image": "assets/x-cards/….jpg", "alt": "…"         (optional, ≤5 MB jpg/png)
+//                  "image": "assets/x-cards/….jpg", "alt": "…"         (optional, ≤5 MB jpg)
+//                  "quote": "2115753065588400427"                      (optional: quote-post a viral original,
+//                                                                       credits the author; no re-uploading their media)
 //                  "approved": true|false                              (optional per-item override)
 //                  "src": [ "https://…", … ], "note": "how an estimate was computed" } ] }
 // state.json → xq[id] = { id, url, postedAt, bangkokDate } | { skipped, at }
@@ -37,7 +39,10 @@ export function itemErrors(it, { env = process.env } = {}) {
     if (o.length < 2 || o.length > 4) e.push(`${p}poll needs 2–4 options`);
     o.forEach((x) => String(x).length > 25 && e.push(`${p}poll option "${x}" > 25 chars`));
     if (it.image) e.push(`${p}a post can't have both a poll and an image`);
+    if (it.quote) e.push(`${p}a post can't have both a poll and a quote`);
   }
+  if (it.quote && !/^\d{5,25}$/.test(String(it.quote))) e.push(`${p}quote must be the numeric id of the post being quoted`);
+  if (it.image && !/\.jpe?g$/i.test(it.image)) e.push(`${p}image must be a .jpg`);
   e.push(...safetyErrors(t, env, { prefix: p }));
   return e;
 }
@@ -91,5 +96,6 @@ export function tweetBody(it, mediaIds = []) {
   const body = { text: String(it.text).trim() };
   if (it.poll) body.poll = { options: it.poll.options.map(String), duration_minutes: it.poll.minutes || 1440 };
   if (mediaIds.length) body.media = { media_ids: mediaIds };
+  if (it.quote) body.quote_tweet_id = String(it.quote);
   return body;
 }

@@ -15,6 +15,20 @@
    ]
   },
   {
+   "format": "meme",
+   "image": "assets/x-cards/cp-m01-real-data-center.jpg",
+   "alt": "Long Room library at Trinity College Dublin with a caption calling it the original data center",
+   "text": "The original data center.\n\nStill online after 290 years. Zero megawatts.",
+   "src": [
+    "Trinity College Dublin: Long Room built 1712–1732, ~200,000 books",
+    "Photo: David Iliff, CC BY-SA 4.0 (Wikimedia Commons)"
+   ],
+   "id": "cp-d01-1030",
+   "date": "2026-12-14",
+   "slot": "10:30",
+   "series": "meme"
+  },
+  {
    "id": "cp-d01-2030",
    "date": "2026-12-14",
    "slot": "20:30",
@@ -56,6 +70,20 @@
    ]
   },
   {
+   "format": "story-quote",
+   "quote": "2115753065588400427",
+   "text": "Someone listed a 300-rack AI supercomputer on eBay: $60M, 9,000+ A100s, $50 shipping.\n\nThe math: 9,000 A100s rent for a median $1.75/hr = $15,750 an hour.\nAt full utilization, $60M pays back in ~5 months.\n\nThe shipping is the real steal.",
+   "src": [
+    "https://x.com/Dexerto/status/2115753065588400427",
+    "coloprice.com GPU tracker (04.12.2026)"
+   ],
+   "note": "estimate: 9,000 × $1.75 = $15,750/h; $60M / $15,750 = 3,810 h ≈ 5.2 months",
+   "id": "cp-d02-1030",
+   "date": "2026-12-15",
+   "slot": "10:30",
+   "series": "story"
+  },
+  {
    "id": "cp-d02-2030",
    "date": "2026-12-15",
    "slot": "20:30",
@@ -92,6 +120,20 @@
    "src": [
     "coloprice.com/gpu (GPU Price Tracker, 04.12.2026)"
    ]
+  },
+  {
+   "format": "meme",
+   "image": "assets/x-cards/cp-m04-doc-brown.jpg",
+   "alt": "Text meme comparing the 1.21 gigawatts movie line with Elon Musk saying Colossus 2 has 1.21 gigawatts of training compute",
+   "text": "Great Scott.",
+   "src": [
+    "https://x.com/elonmusk/status/1969035770049495121",
+    "EIA average household ~1.2 kW"
+   ],
+   "id": "cp-d03-1030",
+   "date": "2026-12-16",
+   "slot": "10:30",
+   "series": "meme"
   },
   {
    "id": "cp-d03-2030",
@@ -136,6 +178,20 @@
    ]
   },
   {
+   "format": "story-quote",
+   "quote": "2111101004242677791",
+   "text": "A bride in China gave her groom a $12,000 RTX 5090 at their wedding. He cried.\n\nColoprice math: a 5090 rents in the cloud for a median $0.72/hr. $12,000 = ~16,700 hours. That's 1.9 years of nonstop gaming.\n\nShe still made the right call.",
+   "src": [
+    "https://x.com/Polymarket/status/2111101004242677791",
+    "coloprice.com GPU tracker (04.12.2026)"
+   ],
+   "note": "12000 / 0.72 = 16,667 h; / 8,760 = 1.9 y",
+   "id": "cp-d04-1030",
+   "date": "2026-12-17",
+   "slot": "10:30",
+   "series": "story"
+  },
+  {
    "id": "cp-d04-2030",
    "date": "2026-12-17",
    "slot": "20:30",
@@ -173,6 +229,22 @@
     "https://x.com/nvidia/status/2069147938098483586"
    ],
    "note": "neutral tone, no side-taking"
+  },
+  {
+   "format": "meme",
+   "image": "assets/x-cards/cp-m02-central-park.jpg",
+   "alt": "Satellite photo of Manhattan with a caption comparing Central Park to Meta Hyperion site size",
+   "text": "Meta's Hyperion campus: ~2,250 acres, plus ~1,400 bought next door.\nCentral Park: 843 acres.\n\nThat's 4+ Central Parks for one AI campus.",
+   "src": [
+    "https://www.opportunitylouisiana.gov/news/meta-commits-more-than-50-billion-for-north-louisiana-project-becoming-one-of-the-largest-data-centers-in-history",
+    "https://fortune.com/2026/02/04/meta-hyperion-ai-data-center-louisiana-expansion/",
+    "Central Park Conservancy: 843 acres"
+   ],
+   "note": "(2,250 + 1,400) / 843 = 4.3",
+   "id": "cp-d05-1030",
+   "date": "2026-12-18",
+   "slot": "10:30",
+   "series": "meme"
   },
   {
    "id": "cp-d05-2030",
@@ -222,6 +294,20 @@
    "note": "Coloprice powered-land angle"
   },
   {
+   "format": "story-quote",
+   "quote": "2024827627056378071",
+   "text": "An 86-year-old farmer turned down $60,000 an acre to put a data center on his fields.\n\nFor scale: SpaceX's AI arm paid ~$57,000 an acre for land next to Colossus 2 in Memphis.\n\nHe knew exactly what his land was worth. And kept farming.",
+   "src": [
+    "https://x.com/nexta_tv/status/2024827627056378071",
+    "https://x.com/XFreeze/status/2122567020063666194"
+   ],
+   "note": "5.5M / 96.3 acres = $57.1k",
+   "id": "cp-d06-1030",
+   "date": "2026-12-19",
+   "slot": "10:30",
+   "series": "story"
+  },
+  {
    "id": "cp-d06-2030",
    "date": "2026-12-19",
    "slot": "20:30",
@@ -259,6 +345,22 @@
     "coloprice.com/gpu (GPU Price Tracker, 04.12.2026)"
    ],
    "note": "estimate; check current 4090 retail before posting"
+  },
+  {
+   "format": "meme",
+   "image": "assets/x-cards/cp-m05-starter-pack.jpg",
+   "alt": "Starter pack meme for building an AI data center in 2026: transformer, electrician salary, gas turbines, nuclear cooling tower, 130 kW rack, CEO in a trailer",
+   "text": "Building an AI data center in 2026. Did we miss anything?",
+   "src": [
+    "https://x.com/TheChiefNerd/status/2038315756845175002",
+    "https://x.com/heyitsmeCarolyn/status/2101021392544145577",
+    "NVIDIA GB200 NVL72 spec",
+    "Photos: Wikimedia Commons, credits on image"
+   ],
+   "id": "cp-d07-1030",
+   "date": "2026-12-20",
+   "slot": "10:30",
+   "series": "meme"
   },
   {
    "id": "cp-d07-2030",
@@ -301,6 +403,18 @@
    "note": "estimate: $3.65 × 730 h = $2,665"
   },
   {
+   "format": "story-quote",
+   "quote": "2039649697581666466",
+   "text": "The most viral data center content this year wasn't a hyperscaler launch.\n\nIt was a $6 Steam game where you route every cable by hand.\n\nTurns out people love data centers. They just never get to see inside one.",
+   "src": [
+    "https://x.com/chiefofautism/status/2039649697581666466"
+   ],
+   "id": "cp-d08-1030",
+   "date": "2026-12-21",
+   "slot": "10:30",
+   "series": "story"
+  },
+  {
    "id": "cp-d08-2030",
    "date": "2026-12-21",
    "slot": "20:30",
@@ -338,6 +452,21 @@
    "src": [
     "coloprice.com/gpu (GPU Price Tracker, 04.12.2026)"
    ]
+  },
+  {
+   "format": "meme",
+   "image": "assets/x-cards/cp-m03-nobody-power-plants.jpg",
+   "alt": "Nobody: AI companies in 2026: so anyway, we build power plants now. Photo of a gas peaker plant with batteries",
+   "text": "Meta is funding new gas plants in Louisiana. SpaceX's AI arm runs its own power plant across the line in Mississippi.\n\nThe AI lab is quietly becoming a utility.",
+   "src": [
+    "Meta/Entergy Louisiana gas plants (Meta Hyperion announcements)",
+    "https://x.com/elonmusk/status/2129280423226380508",
+    "Photo: Ysc usc, CC BY 4.0"
+   ],
+   "id": "cp-d09-1030",
+   "date": "2026-12-22",
+   "slot": "10:30",
+   "series": "meme"
   },
   {
    "id": "cp-d09-2030",
@@ -378,6 +507,18 @@
     "Epoch AI via Alex Robart LinkedIn post"
    ],
    "note": "verify Epoch AI page"
+  },
+  {
+   "format": "story-quote",
+   "quote": "1977250146720346228",
+   "text": "Elon painted MACROHARD on the roof of Colossus 2.\n\nThe biggest billboard in AI is a data center roof in Memphis. Visible from orbit. Rent: $0 a month.",
+   "src": [
+    "https://x.com/cb_doge/status/1977250146720346228"
+   ],
+   "id": "cp-d10-1030",
+   "date": "2026-12-23",
+   "slot": "10:30",
+   "series": "story"
   },
   {
    "id": "cp-d10-2030",
@@ -426,6 +567,20 @@
    ]
   },
   {
+   "format": "meme",
+   "image": "assets/x-cards/cp-m06-bottleneck.jpg",
+   "alt": "Text meme: what people think limits AI is chips; what actually limits AI is transformers, turbines, chillers, cables, permits, electricians and the queue to plug in",
+   "text": "The AI bottleneck tier list. Agree?",
+   "src": [
+    "https://x.com/elonmusk/status/2093810234141634702",
+    "https://x.com/elonmusk/status/2114167331056140414"
+   ],
+   "id": "cp-d11-1030",
+   "date": "2026-12-24",
+   "slot": "10:30",
+   "series": "meme"
+  },
+  {
    "id": "cp-d11-2030",
    "date": "2026-12-24",
    "slot": "20:30",
@@ -461,6 +616,21 @@
     "coloprice.com index (CBRE Global DC Trends 2026)"
    ],
    "note": "check vacancy claim against index notes"
+  },
+  {
+   "format": "meme",
+   "image": "assets/x-cards/cp-m07-rack-vs-house.jpg",
+   "alt": "Power draw comparison: a house 1.2 kW, a street about 100 kW, one AI rack about 130 kW, Colossus 2 1,210,000 kW",
+   "text": "Your whole street vs one AI rack.",
+   "src": [
+    "EIA household average",
+    "NVIDIA GB200 NVL72 spec",
+    "https://x.com/elonmusk/status/1969035770049495121"
+   ],
+   "id": "cp-d12-1030",
+   "date": "2026-12-25",
+   "slot": "10:30",
+   "series": "meme"
   },
   {
    "id": "cp-d12-2030",

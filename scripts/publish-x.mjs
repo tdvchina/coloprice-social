@@ -230,7 +230,7 @@ if (args.queue) {
     if ((await stat(img)).size > IMAGE_MAX) await fail(`${it.id}: image > 5 MB`);
   }
   console.log(`→ ${it.id} (${it.series}/${it.format}, due ${it.date} ${it.slot} BKK)\n\n${it.text}\n`);
-  console.log(`${tweetLength(it.text)}/280 weighted chars${it.poll ? ` · poll: ${it.poll.options.join(' | ')}` : ''}${img ? ` · image ${it.image}` : ''}`);
+  console.log(`${tweetLength(it.text)}/280 weighted chars${it.poll ? ` · poll: ${it.poll.options.join(' | ')}` : ''}${img ? ` · image ${it.image}` : ''}${it.quote ? ` · quotes https://x.com/i/status/${it.quote}` : ''}`);
   console.log(`sources: ${it.src.join(' · ')}${it.note ? `\nnote: ${it.note}` : ''}`);
   console.log(`Estimated X API cost ≈ $${(0.015 + (img ? 0.005 : 0)).toFixed(3)}`);
   if (DRY) {
