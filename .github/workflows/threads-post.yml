@@ -1,0 +1,57 @@
+name: Threads post
+
+# Threads @coloprice (EN): one post per run from content/threads-queue.json, 2 a day.
+# Deterministic node, no Claude. Gate: "approved" in the queue file; the token guard refuses
+# to post unless THREADS_ACCESS_TOKEN belongs to @coloprice. Without the secret it's a no-op.
+on:
+  schedule:
+    - cron: '0 2 * * *'  # 09:00 Asia/Bangkok
+    - cron: '0 14 * * *' # 21:00 Asia/Bangkok
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Dry run (print the next post, send nothing)'
+        type: boolean
+        default: true
+
+concurrency:
+  group: threads-post
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+      THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      CONTENT_DENYLIST: ${{ secrets.CONTENT_DENYLIST }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Publish next
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.dry_run }}" = "true" ]; then
+            node scripts/publish-threads.mjs --dry-run
+          else
+            node scripts/publish-threads.mjs
+          fi
+      - name: Commit state
+        if: always()
+        run: |
+          git config user.name "Artem Bukhkalov"
+          git config user.email "hr@dreamviewchina.com"
+          git add content/threads-state.json 2>/dev/null || true
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "threads: post (auto)"
+          git pull --rebase origin main
+          git push

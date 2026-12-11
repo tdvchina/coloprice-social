@@ -1,0 +1,232 @@
+{
+  "_comment": "Threads @coloprice (EN), 2 posts a day 09:00/21:00 Asia/Bangkok via .github/workflows/threads-post.yml. Source: research/social-viral-2026-12 (28 posts, shown to Artem in QUEUE.md). Account created by Artem 12.12.2026; publishing starts once THREADS_ACCESS_TOKEN of @coloprice is in repo secrets. Pause: approved=false. Refill: x-queue-writer.yml tops up when < 6 unpublished.",
+  "approved": true,
+  "items": [
+    {
+      "id": "cpt-001",
+      "format": "fact+contrast",
+      "text": "Renting one H100 for a month costs ~$2,660. The colocation space and power for it in Singapore: ~$400. The chip is the rent. The building is the cheap part.",
+      "src": [
+        "coloprice GPU tracker 04.12.2026",
+        "coloprice index (CBRE 2026)"
+      ]
+    },
+    {
+      "id": "cpt-002",
+      "format": "fact+question",
+      "text": "Elon's Colossus 2 is pulling another ~1 GW from the TVA grid at half a megavolt. That's roughly the average draw of 800,000 homes. Would you want one next door if it paid your town's property tax?",
+      "src": [
+        "https://x.com/elonmusk/status/2127108500866126131"
+      ]
+    },
+    {
+      "id": "cpt-003",
+      "format": "question",
+      "text": "Same GB200 chip: $8/hr at the cheapest cloud, $27/hr at Azure. Would you pay 3.4× for the logo?",
+      "src": [
+        "coloprice GPU tracker 04.12.2026"
+      ]
+    },
+    {
+      "id": "cpt-004",
+      "format": "one-liner",
+      "text": "Hot take: the scarcest thing in AI right now isn't GPUs. It's transformers. The electrical kind.",
+      "src": [
+        "https://x.com/elonmusk/status/2093810234141634702"
+      ]
+    },
+    {
+      "id": "cpt-005",
+      "format": "one-liner",
+      "text": "Singapore colocation: $403/kW/mo. São Paulo: $160. Guess which one has a waiting list.",
+      "src": [
+        "coloprice index (CBRE 2026)"
+      ]
+    },
+    {
+      "id": "cpt-006",
+      "format": "question",
+      "text": "What's the most surprising data center fact you know? Ours: a single AI rack now draws as much power as ~100 homes.",
+      "src": [
+        "NVL72 spec, EIA"
+      ]
+    },
+    {
+      "id": "cpt-007",
+      "format": "question",
+      "text": "Chinese grid batteries: ~$83/kWh at tender. Installed in the US: $230–320. Where does the other 70% go?",
+      "src": [
+        "coloprice BESS (CNESA Aug 2026)"
+      ]
+    },
+    {
+      "id": "cpt-008",
+      "format": "question",
+      "text": "Elon says ~15 GW of AI chips made in 2027 won't be switched on in 2027. Not enough transformers, cooling and networking. Agree or overstated?",
+      "src": [
+        "https://x.com/elonmusk/status/2093810234141634702"
+      ]
+    },
+    {
+      "id": "cpt-009",
+      "format": "one-liner",
+      "text": "Data center electricians are reportedly making $260k a year. Wrong career choice, anyone?",
+      "src": [
+        "https://x.com/TheChiefNerd/status/2038315756845175002"
+      ]
+    },
+    {
+      "id": "cpt-010",
+      "format": "fact",
+      "text": "Colocation in Chicago: +14.7% in a year. Ashburn: +1.5%. The AI money follows megawatts, not maps.",
+      "src": [
+        "coloprice index (CBRE 2026)"
+      ]
+    },
+    {
+      "id": "cpt-011",
+      "format": "question",
+      "text": "If you could put a 50 MW AI cluster anywhere on earth, where? (No 'space'. Elon already took that one.)",
+      "src": [
+        "https://x.com/elonmusk/status/2088306926442430578"
+      ]
+    },
+    {
+      "id": "cpt-012",
+      "format": "fact",
+      "text": "An H100 rents for anywhere between $1.30 and $12.29 an hour. Same card. Nine times the price. Most teams never compare.",
+      "src": [
+        "coloprice GPU tracker 04.12.2026"
+      ]
+    },
+    {
+      "id": "cpt-013",
+      "format": "fact",
+      "text": "Elon wants 50 million H100-equivalents online in 5 years. At today's rental price that's $4.4B worth of compute every single day.",
+      "src": [
+        "https://x.com/elonmusk/status/1947704195844608094",
+        "coloprice GPU tracker 04.12.2026"
+      ]
+    },
+    {
+      "id": "cpt-014",
+      "format": "opinion",
+      "text": "Unpopular opinion: data centers using 'all the water' is mostly a myth (~0.2% of US daily use). The power fight is real though.",
+      "src": [
+        "https://x.com/nvidia/status/2069147938098483586"
+      ]
+    },
+    {
+      "id": "cpt-015",
+      "format": "fact",
+      "text": "A 1 GW AI campus costs ~$38B to build. Electricity is ~$0.6B a year. Power is cheap. Getting it connected is what's expensive.",
+      "src": [
+        "Epoch AI"
+      ]
+    },
+    {
+      "id": "cpt-016",
+      "format": "one-liner",
+      "text": "What do you call a data center that needs 5 GW? Meta calls it Hyperion. Louisiana calls it a 30% bigger grid.",
+      "src": [
+        "Meta / Entergy"
+      ]
+    },
+    {
+      "id": "cpt-017",
+      "format": "question",
+      "text": "RTX 4090 cloud rental: ~$0.42/hr. Buying one: ~$2,000. You break even after ~200 days of nonstop use. Rent or buy?",
+      "src": [
+        "coloprice GPU tracker 04.12.2026"
+      ]
+    },
+    {
+      "id": "cpt-018",
+      "format": "opinion",
+      "text": "Anthropic renting compute on Elon's Colossus is the clearest sign yet: compute is a commodity now. Even rivals trade it.",
+      "src": [
+        "https://x.com/elonmusk/status/2057228707606196434"
+      ]
+    },
+    {
+      "id": "cpt-019",
+      "format": "one-liner",
+      "text": "The world's richest man lived in an Airstream next to his data center for weeks. Says a lot about where the bottleneck is.",
+      "src": [
+        "https://x.com/heyitsmeCarolyn/status/2101021392544145577"
+      ]
+    },
+    {
+      "id": "cpt-020",
+      "format": "question",
+      "text": "SpaceX bought 96 acres in Memphis for $5.5M. $57k an acre next to a gigawatt campus. Cheap or expensive?",
+      "src": [
+        "https://x.com/XFreeze/status/2122567020063666194"
+      ]
+    },
+    {
+      "id": "cpt-021",
+      "format": "question",
+      "text": "Each GPU generation costs about 2× the last to rent: A100 $1.75, H100 $3.65, B200 $8.40, GB200 $13.25. Does it deliver 2× the work?",
+      "src": [
+        "coloprice GPU tracker 04.12.2026"
+      ]
+    },
+    {
+      "id": "cpt-022",
+      "format": "opinion",
+      "text": "The biggest data center story of 2026 isn't a chip. It's that half of planned US capacity slipped. Power equipment can't keep up.",
+      "src": [
+        "Sightline/Bloomberg"
+      ]
+    },
+    {
+      "id": "cpt-023",
+      "format": "question",
+      "text": "Hong Kong $295, Tokyo $280, Frankfurt $250 per kW a month. Which market do you think rises fastest next year?",
+      "src": [
+        "coloprice index (CBRE 2026)"
+      ]
+    },
+    {
+      "id": "cpt-024",
+      "format": "one-liner",
+      "text": "Fun fact: Elon's 'cable pr0n' photo of Colossus 2 servers got 29M views. Data centers are the new car shows.",
+      "src": [
+        "https://x.com/elonmusk/status/1947715674429919279"
+      ]
+    },
+    {
+      "id": "cpt-025",
+      "format": "fact",
+      "text": "A nuclear reactor: ~1 GW. One AI campus today: up to 5 GW. We're building single sites that need several reactors.",
+      "src": [
+        "Hyperion"
+      ]
+    },
+    {
+      "id": "cpt-026",
+      "format": "question",
+      "text": "Diesel generators at data centers just sit there. Batteries at $83/kWh can sit there AND trade the grid. Diesel's days are numbered?",
+      "src": [
+        "coloprice BESS (CNESA Aug 2026)"
+      ]
+    },
+    {
+      "id": "cpt-027",
+      "format": "fact",
+      "text": "TERAFAB's goal: a terawatt of compute a year. All of America averages ~0.5 TW of electricity. Math says: space.",
+      "src": [
+        "https://x.com/elonmusk/status/2035506574182199757"
+      ]
+    },
+    {
+      "id": "cpt-028",
+      "format": "question",
+      "text": "What should we track next: GPU prices by country, power prices, land near substations, or build cost per MW?",
+      "src": [
+        "—"
+      ]
+    }
+  ]
+}

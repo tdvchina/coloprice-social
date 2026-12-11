@@ -60,8 +60,24 @@ jobs:
             --dangerously-skip-permissions \
             --output-format text
 
+      - name: Threads @coloprice runway
+        id: th
+        run: echo "left=$(node -e "const q=require('./content/threads-queue.json');const fs=require('fs');const s=fs.existsSync('content/threads-state.json')?require('./content/threads-state.json'):{};console.log(q.items.filter(i=>!s[i.id]).length)")" >> "$GITHUB_OUTPUT"
+
+      - name: Top up Threads queue with Claude
+        if: steps.th.outputs.left < 6 || inputs.force
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: |
+          npm install -g @anthropic-ai/claude-code
+          [ -f content/data/coloprice-latest.json ] || node scripts/data-hooks.mjs
+          claude -p "$(cat .github/routines/threads-writer.md)" \
+            --dangerously-skip-permissions \
+            --output-format text
+
       - name: Hard gate
         run: |
+          node scripts/publish-threads.mjs --check
           node scripts/xqueue-status.mjs --check
           node scripts/publish-x.mjs --queue --dry-run
 
@@ -69,9 +85,9 @@ jobs:
         run: |
           git config user.name "Artem Bukhkalov"
           git config user.email "hr@dreamviewchina.com"
-          git add content/x-queue.json content/inbox content/data
+          git add content/x-queue.json content/threads-queue.json content/inbox content/data
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
-          if git diff --cached --name-only | grep -q '^content/x-queue.json'; then msg="x queue: top-up (auto)"; else msg="social: intake + data refresh (auto)"; fi
+          if git diff --cached --name-only | grep -q '^content/\(x\|threads\)-queue.json'; then msg="x/threads queue: top-up (auto)"; else msg="social: intake + data refresh (auto)"; fi
           git commit -m "$msg"
           git pull --rebase origin main
           git push
@@ -81,8 +97,10 @@ jobs:
         run: |
           if [ "${{ job.status }}" != "success" ]; then
             node scripts/notify.mjs "⚠️ Coloprice X: автописатель очереди упал — ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
-          elif [ -s /tmp/announce.txt ]; then
-            node scripts/notify.mjs --file=/tmp/announce.txt
+          else
+            [ -s /tmp/announce.txt ] && node scripts/notify.mjs --file=/tmp/announce.txt
+            [ -s /tmp/announce-threads.txt ] && node scripts/notify.mjs --file=/tmp/announce-threads.txt
+            true
           fi
 
       - name: Reels runway alert (Coloprice IG reels end within 10 days)
