@@ -3,12 +3,31 @@
   "approved": true,
   "items": [
     {
+      "id": "cpt-neb-01",
+      "format": "quote",
+      "text": "“Each gigawatt is 50 billion. So we're talking about trillions here already”\n— Arkady Volozh, Nebius CEO (Invested by Aleph)\n\nWe ran the numbers. At $173/kW a month, wholesale colocation for 1 GW in Ashburn costs about $2.1B a year. $50B would pay that rent for roughly 24 years. (Our estimate.)\n\nIs AI infrastructure priced like real estate or like a factory?",
+      "src": [
+        "https://www.youtube.com/watch?v=wNz-vx1RNPE&t=2913s"
+      ]
+    },
+    {
       "id": "cpt-001",
       "format": "fact+contrast",
       "text": "Renting one H100 for a month costs ~$2,660. The colocation space and power for it in Singapore: ~$400. The chip is the rent. The building is the cheap part.",
       "src": [
         "coloprice GPU tracker 04.12.2026",
         "coloprice index (CBRE 2026)"
+      ]
+    },
+    {
+      "id": "cpt-neb-02",
+      "format": "fact+question",
+      "text": "Nebius started with a single data center in Finland. Since then: a Microsoft deal worth up to $19.4B (Vineland, NJ), a Meta deal worth up to $27B starting in 2027, and a 5 GW contracted-power target for 2026.\n\nIs this the neocloud playbook now: build fast, sign one hyperscaler, repeat?",
+      "src": [
+        "https://www.youtube.com/watch?v=wNz-vx1RNPE&t=1841s",
+        "https://www.bloomberg.com/news/articles/2025-09-08/microsoft-signs-nebius-cloud-deal-for-as-much-as-19-4-billion",
+        "https://nebius.com/newsroom/nebius-signs-new-ai-infrastructure-agreement-with-meta",
+        "https://tribune.com.pk/story/2623527/nebius-powers-past-estimates-as-customers-race-to-secure-ai-computing-power"
       ]
     },
     {
@@ -20,11 +39,35 @@
       ]
     },
     {
+      "id": "cpt-neb-03",
+      "format": "poll",
+      "text": "Arkady Volozh's four C's for an AI cloud: customers, capital, capacity, chips. He says demand is no longer the problem.\n\nWhich one is the real bottleneck in 2027?",
+      "poll": [
+        "Capital",
+        "Capacity / power",
+        "Chips & memory",
+        "Customers"
+      ],
+      "src": [
+        "https://www.youtube.com/watch?v=wNz-vx1RNPE&t=1986s",
+        "https://www.youtube.com/watch?v=wNz-vx1RNPE&t=2013s"
+      ]
+    },
+    {
       "id": "cpt-003",
       "format": "question",
       "text": "Same GB200 chip: $8/hr at the cheapest cloud, $27/hr at Azure. Would you pay 3.4× for the logo?",
       "src": [
         "coloprice GPU tracker 04.12.2026"
+      ]
+    },
+    {
+      "id": "cpt-neb-04",
+      "format": "opinion",
+      "text": "Nebius has started selling preemptible GPU capacity by auction, and Arkady Volozh wants dynamic pricing across the board. He grew up with rationing and says he's allergic to it.\n\nOur view: an auction only works if buyers know the reference price. Would you bid on compute without one?",
+      "src": [
+        "https://www.youtube.com/watch?v=wNz-vx1RNPE&t=2687s",
+        "https://www.youtube.com/watch?v=wNz-vx1RNPE&t=2801s"
       ]
     },
     {
@@ -36,11 +79,27 @@
       ]
     },
     {
+      "id": "cpt-neb-05",
+      "format": "one-liner",
+      "text": "AI data centers used to follow the users. Now they follow the megawatts. Nebius's CEO puts his site strategy as: anywhere capacity is available.",
+      "src": [
+        "https://www.youtube.com/watch?v=wNz-vx1RNPE&t=1926s"
+      ]
+    },
+    {
       "id": "cpt-005",
       "format": "one-liner",
       "text": "Singapore colocation: $403/kW/mo. São Paulo: $160. Guess which one has a waiting list.",
       "src": [
         "coloprice index (CBRE 2026)"
+      ]
+    },
+    {
+      "id": "cpt-neb-06",
+      "format": "quote",
+      "text": "“Customers started taking our sales people to lunches.”\n— Arkady Volozh, Nebius CEO (Invested by Aleph)\n\nThat's what a supply-constrained market looks like. Have you ever been courted by a vendor you were trying to buy from?",
+      "src": [
+        "https://www.youtube.com/watch?v=wNz-vx1RNPE&t=2687s"
       ]
     },
     {
@@ -52,11 +111,35 @@
       ]
     },
     {
+      "id": "cpt-neb-07",
+      "format": "fact+question",
+      "text": "On sovereign AI, Arkady Volozh is skeptical. Countries tried sovereign search, then sovereign cloud, and in the West there are still three hyperscalers. In his view AI is built by whole ecosystems, not by single countries.\n\nWill sovereign AI clouds end differently?",
+      "src": [
+        "https://www.youtube.com/watch?v=wNz-vx1RNPE&t=3253s",
+        "https://www.youtube.com/watch?v=wNz-vx1RNPE&t=3280s"
+      ]
+    },
+    {
       "id": "cpt-007",
       "format": "question",
       "text": "Chinese grid batteries: ~$83/kWh at tender. Installed in the US: $230–320. Where does the other 70% go?",
       "src": [
         "coloprice BESS (CNESA Aug 2026)"
+      ]
+    },
+    {
+      "id": "cpt-neb-08",
+      "format": "poll",
+      "text": "Nebius gives discounts to customers who prepay, and it's already selling capacity for late 2027. Our GPU tracker shows the same pattern: an H100 is about 11% cheaper on a 1-year term ($3.26/hr) than on demand ($3.65/hr).\n\nHow do you buy compute?",
+      "poll": [
+        "On demand",
+        "1-year term",
+        "Multi-year prepaid",
+        "Own GPUs + colo"
+      ],
+      "src": [
+        "https://www.youtube.com/watch?v=wNz-vx1RNPE&t=2969s",
+        "https://www.youtube.com/watch?v=wNz-vx1RNPE&t=2997s"
       ]
     },
     {
@@ -68,11 +151,30 @@
       ]
     },
     {
+      "id": "cpt-neb-09",
+      "format": "quote",
+      "text": "“They came first to buy us.”\n— Arkady Volozh, Nebius CEO (Invested by Aleph)\n\nIn 2004 Google offered about $130M for Yandex. Yandex said no, Google came in as a competitor, and Yandex survived by winning on service quality.\n\nWould you have taken the $130M?",
+      "src": [
+        "https://www.youtube.com/watch?v=wNz-vx1RNPE&t=371s",
+        "https://www.youtube.com/watch?v=wNz-vx1RNPE&t=398s",
+        "https://www.youtube.com/watch?v=wNz-vx1RNPE&t=483s"
+      ]
+    },
+    {
       "id": "cpt-009",
       "format": "one-liner",
       "text": "Data center electricians are reportedly making $260k a year. Wrong career choice, anyone?",
       "src": [
         "https://x.com/TheChiefNerd/status/2038315756845175002"
+      ]
+    },
+    {
+      "id": "cpt-neb-10",
+      "format": "opinion",
+      "text": "By Volozh's split, about 20% of the cost of an AI gigawatt is the building and infrastructure and 80% is chips and racks.\n\nOur view: the shell is the cheap part and the slow part. Building takes one to two years, which is why even Nebius leased first. Is lead time more expensive than the rent?",
+      "src": [
+        "https://www.youtube.com/watch?v=wNz-vx1RNPE&t=2068s",
+        "https://www.youtube.com/watch?v=wNz-vx1RNPE&t=1870s"
       ]
     },
     {
@@ -84,11 +186,27 @@
       ]
     },
     {
+      "id": "cpt-neb-11",
+      "format": "quote",
+      "text": "“looks like in this intersection the demand is much higher than supply, the price is going up.”\n— Arkady Volozh, Nebius CEO (Invested by Aleph)\n\nIn our GPU tracker this month, GB200 ranges from $8.00/hr to $27.04/hr on Azure, about 3.4x.\n\nWould you pay the premium?",
+      "src": [
+        "https://www.youtube.com/watch?v=wNz-vx1RNPE&t=2463s"
+      ]
+    },
+    {
       "id": "cpt-011",
       "format": "question",
       "text": "If you could put a 50 MW AI cluster anywhere on earth, where? (No 'space'. Elon already took that one.)",
       "src": [
         "https://x.com/elonmusk/status/2088306926442430578"
+      ]
+    },
+    {
+      "id": "cpt-neb-12",
+      "format": "one-liner",
+      "text": "The gigawatt is the new unit of ambition in AI. According to Nebius's CEO, each one costs about $50B.",
+      "src": [
+        "https://www.youtube.com/watch?v=wNz-vx1RNPE&t=2913s"
       ]
     },
     {
