@@ -1,0 +1,72 @@
+name: Threads token refresh
+
+# Долгий токен Threads живёт 60 дней и продлевается только пока живой
+# (grant_type=th_refresh_token). Продлеваем раз в неделю: каждый раз
+# получаем свежие 60 дней, запас — восемь недель на починку при сбое.
+# Новый токен пишется обратно в секрет репозитория и не покидает раннер.
+# Секрет пишет PAT: SECRETS_PAT (fine-grained, Secrets: Read and write на
+# этот репозиторий) или, если его нет, CROSS_REPO_PAT. GITHUB_TOKEN секреты
+# менять не умеет.
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 3 * * 1'  # понедельник 10:23 по Бангкоку
+
+concurrency:
+  group: threads-token-refresh
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Refresh token and store it
+        env:
+          OLD_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+          GH_TOKEN: ${{ secrets.SECRETS_PAT || secrets.CROSS_REPO_PAT }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          REPO: ${{ github.repository }}
+          ACCOUNT: '@coloprice'
+        run: |
+          set -uo pipefail
+          alert() {
+            echo "::error::$1"
+            echo "${TELEGRAM_CHAT_ID}" | tr -d ' ' | tr ',' '\n' | while read -r chat; do
+              [ -n "$chat" ] || continue
+              curl -s -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+                --data-urlencode "chat_id=${chat}" --data-urlencode "text=$1" > /dev/null
+            done
+          }
+
+          if [ -z "${OLD_TOKEN}" ]; then
+            echo "THREADS_ACCESS_TOKEN не задан — продлевать нечего, пропускаю"
+            exit 0
+          fi
+          if [ -z "${GH_TOKEN}" ]; then
+            alert "⚠️ Threads ${ACCOUNT}: автопродление токена не может записать секрет — в ${REPO} нет SECRETS_PAT (fine-grained PAT, Secrets: Read and write на этот репозиторий). Токен НЕ продлён."
+            exit 1
+          fi
+
+          resp=$(curl -s -G "https://graph.threads.net/refresh_access_token" \
+            --data-urlencode "grant_type=th_refresh_token" \
+            --data-urlencode "access_token=${OLD_TOKEN}")
+          new=$(printf '%s' "$resp" | jq -r '.access_token // empty')
+          if [ -z "$new" ]; then
+            err=$(printf '%s' "$resp" | jq -r '.error.message // "нет ответа"' | head -c 300)
+            alert "⛔ Threads ${ACCOUNT}: не удалось продлить токен (${err}). Если токен уже истёк — нужна переавторизация по SETUP.md, потом gh secret set THREADS_ACCESS_TOKEN -R ${REPO}."
+            exit 1
+          fi
+          echo "::add-mask::$new"
+          days=$(( $(printf '%s' "$resp" | jq -r '.expires_in // 0') / 86400 ))
+
+          if ! printf '%s' "$new" | gh secret set THREADS_ACCESS_TOKEN -R "$REPO" 2>/tmp/gh.err; then
+            alert "⛔ Threads ${ACCOUNT}: токен продлён, но записать секрет не вышло ($(head -c 200 /tmp/gh.err)). Старый токен ещё жив; проверить права PAT на Secrets."
+            exit 1
+          fi
+          echo "Токен Threads ${ACCOUNT} продлён на ${days} дн. и записан в секрет ${REPO}"
