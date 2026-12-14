@@ -1,0 +1,413 @@
+{
+  "generated": "2026-12-14T02:36:31.026Z",
+  "windowHours": 72,
+  "feeds": [
+    {
+      "id": "aws",
+      "ok": true,
+      "items": 100,
+      "kept": 0
+    },
+    {
+      "id": "capacity",
+      "ok": true,
+      "items": 10,
+      "kept": 0
+    },
+    {
+      "id": "dcd",
+      "ok": true,
+      "items": 20,
+      "kept": 13
+    },
+    {
+      "id": "dcf",
+      "ok": true,
+      "items": 25,
+      "kept": 1
+    },
+    {
+      "id": "dck",
+      "ok": true,
+      "items": 50,
+      "kept": 1
+    },
+    {
+      "id": "dcpost",
+      "ok": true,
+      "items": 100,
+      "kept": 2
+    },
+    {
+      "id": "dcr",
+      "ok": true,
+      "items": 20,
+      "kept": 0
+    },
+    {
+      "id": "equinix",
+      "ok": true,
+      "items": 6,
+      "kept": 0
+    },
+    {
+      "id": "nextplatform",
+      "ok": true,
+      "items": 85,
+      "kept": 0
+    },
+    {
+      "id": "nvidia",
+      "ok": true,
+      "items": 20,
+      "kept": 0
+    },
+    {
+      "id": "register",
+      "ok": true,
+      "items": 50,
+      "kept": 0
+    },
+    {
+      "id": "sth",
+      "ok": true,
+      "items": 6,
+      "kept": 0
+    },
+    {
+      "id": "uptime",
+      "ok": true,
+      "items": 10,
+      "kept": 0
+    },
+    {
+      "id": "wmedia",
+      "ok": true,
+      "items": 10,
+      "kept": 7
+    }
+  ],
+  "items": [
+    {
+      "id": "03740e65d3d9",
+      "title": "Sea Ltd. to develop a 40 MW AI data center in Singapore",
+      "url": "https://w.media/sea-ltd-to-develop-a-40-mw-ai-data-center-in-singapore",
+      "date": "2026-12-11T05:22:48.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Sea Limited (Sea), a Singapore-headquartered global technology conglomerate, plans to invest S$ 1.2 billion (US$ 924 million) over 10 years to develop a 40 MW artificial intelligence data center located within the 20 hectare Jurong Island Data Center Park, which is being developed by JTC Corporation and other Singapore infrastructure agencies. Sea and the Singapore […]",
+      "figures": [
+        "40 MW",
+        "$ 1.2 billion",
+        "$ 924 million"
+      ],
+      "score": 13
+    },
+    {
+      "id": "27edf9a96a69",
+      "title": "Sea gets approval for 40MW data center in Singapore",
+      "url": "https://www.datacenterdynamics.com/en/news/sea-gets-approval-for-40mw-data-center-in-singapore",
+      "date": "2026-12-11T17:23:37.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Will be located in Jurong Island Data Center Park",
+      "figures": [
+        "40MW"
+      ],
+      "score": 10
+    },
+    {
+      "id": "860882da82cf",
+      "title": "Global colocation revenues surpass $20bn in Q3 2026",
+      "url": "https://www.datacenterdynamics.com/en/news/global-colocation-revenues-surpass-20bn-in-q3-2026",
+      "date": "2026-12-11T12:07:42.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "An increase of 18 percent YoY",
+      "figures": [
+        "$20bn",
+        "18 percent"
+      ],
+      "score": 10
+    },
+    {
+      "id": "a2a8eeb87a31",
+      "title": "CTS Group opens Singapore office as a hub for its business in Asia",
+      "url": "https://w.media/cts-group-opens-singapore-office-as-a-hub-for-its-business-in-asia",
+      "date": "2026-12-11T11:25:21.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "CTS Group, a Swiss-headquartered company that designs and builds data centers, has opened an office in Singapore to serve as a hub for its Asian business. The timing is significant, as Singapore is expanding its data center capacity under new rules. Readers would recall that in August, the government provisionally allocated 200 MW of new […]",
+      "figures": [
+        "200 MW"
+      ],
+      "score": 10
+    },
+    {
+      "id": "4899fb02d6e9",
+      "title": "CoreWeave plans 192.5MW data center in Indiantown, Florida",
+      "url": "https://www.datacenterdynamics.com/en/news/coreweave-plans-1925mw-data-center-in-indiantown-florida",
+      "date": "2026-12-11T16:42:01.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Company is joining Fontainebleau Digital and Warfield 18 LLC as development partners",
+      "figures": [
+        "192.5MW"
+      ],
+      "score": 8
+    },
+    {
+      "id": "8b2dd2ee675d",
+      "title": "Digital Realty breaks ground on Cyberjaya data center",
+      "url": "https://www.datacenterdynamics.com/en/news/digital-realty-breaks-ground-on-cyberjaya-data-center",
+      "date": "2026-12-11T15:51:40.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "KUL12 to add 14MW of capacity",
+      "figures": [
+        "14MW"
+      ],
+      "score": 8
+    },
+    {
+      "id": "490e042fb029",
+      "title": "New South Wales finalizes rules requiring large data centers to match demand with new renewables and storage",
+      "url": "https://www.datacenterdynamics.com/en/news/new-south-wales-finalizes-rules-requiring-large-data-centers-to-match-demand-with-new-renewables-and-storage",
+      "date": "2026-12-11T12:37:45.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Will apply to facilities with a capacity of 15MW or more",
+      "figures": [
+        "15MW"
+      ],
+      "score": 8
+    },
+    {
+      "id": "67c720463dee",
+      "title": "Digital Realty breaks ground on third Cyberjaya data center",
+      "url": "https://w.media/digital-realty-breaks-ground-on-third-cyberjaya-data-center",
+      "date": "2026-12-11T09:51:54.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Digital Realty, a major data center real estate investment trust (REIT), has announced that development has started on KUL12, the third data center on the company’s Cyberjaya campus, with design and early development activities now advancing. KUL12 is a planned 14 MW facility that will sit alongside Digital Realty’s KUL10 and KUL11 data centers. As […]",
+      "figures": [
+        "14 MW"
+      ],
+      "score": 8
+    },
+    {
+      "id": "c8e747c4d3f5",
+      "title": "Vantage sells Johannesburg data center to African private equity firm",
+      "url": "https://w.media/vantage-sells-johannesburg-data-center-to-african-private-equity-firm",
+      "date": "2026-12-11T07:45:29.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "African Infrastructure Investment Managers (AIIM), a private equity fund manager investing in infrastructure projects across Africa, has announced that through its IDEAS Fund, it has acquired the JNB11 hyperscale data center in Johannesburg, South Africa, from Vantage Data Centers. The transaction for the 16 MW facility closed on November 30, 2026, and marked AIIM’s first […]",
+      "figures": [
+        "16 MW"
+      ],
+      "score": 8
+    },
+    {
+      "id": "62084bebd7cd",
+      "title": "Harbor Link Activates Baltimore–Washington Fiber Route and Introduces Direct Reach Digital Infrastructure",
+      "url": "https://datacenterpost.com/harbor-link-activates-baltimore-washington-fiber-route-and-introduces-direct-reach-digital-infrastructure",
+      "date": "2026-12-11T13:00:25.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR Harbor Link activates its underground fiber route connecting TierPoint and CoreSite data centers. The network activation follows a $45 million investment. Direct Reach Digital Infrastructure (DRDI) will pursue additional Mid-Atlantic connectivity opportunities. ### Harbor Link has activated its direct fiber connection between TierPoint’s Baltimore–BWI data center and CoreSite’s Washington, D.C. data centers (DC-1 and […] The post Harbor Link Activates Baltimore–Washington Fiber Route and Introduces Direct Reach Digital Infrastructure appeared first on Data Center POST .",
+      "figures": [
+        "$45 million"
+      ],
+      "score": 7
+    },
+    {
+      "id": "f951915e18a5",
+      "title": "AWS buys 150 acres for data center project in Aurora, Colorado",
+      "url": "https://www.datacenterdynamics.com/en/news/aws-buys-150-acres-for-data-center-project-in-aurora-colorado",
+      "date": "2026-12-11T12:05:26.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Land was purchased for $78.65m",
+      "figures": [
+        "150 acres",
+        "$78.65m"
+      ],
+      "score": 7
+    },
+    {
+      "id": "20b7352e5fe5",
+      "title": "NSW finalises mandatory renewable energy and network cost rules for data centres",
+      "url": "https://w.media/nsw-finalises-mandatory-renewable-energy-and-network-cost-rules-for-data-centres",
+      "date": "2026-12-14T01:15:32.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Australia’s New South Wales government has finalised regulations requiring large data centres to contract new renewable energy and firming capacity to support their electricity demand, while making operators responsible for the network infrastructure costs associated with their developments. The reforms, announced on 11 December following public consultation, form part of the state’s Data Centre Policy […]",
+      "figures": [],
+      "score": 6
+    },
+    {
+      "id": "9dde6562569c",
+      "title": "BAAJA Is Law: Rewriting the Data Center Development Playbook",
+      "url": "https://www.datacenterfrontier.com/energy/article/55424568/baaja-is-law-rewriting-the-data-center-development-playbook",
+      "date": "2026-12-11T14:59:30.000Z",
+      "publisher": "Data Center Frontier",
+      "feed": "dcf",
+      "kind": "trade",
+      "summary": "Fresh assessments from infrastructure attorneys and energy-market analysts suggest America's new permitting law could reduce development risk while reshaping the economics of securing power, financing projects and competing for access to the electric grid.",
+      "figures": [],
+      "score": 6
+    },
+    {
+      "id": "1658d99e3141",
+      "title": "Data center project in Reșița, Romania, canceled",
+      "url": "https://www.datacenterdynamics.com/en/news/data-center-project-in-re%C8%99i%C8%9Ba-romania-canceled",
+      "date": "2026-12-11T16:44:38.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "The development in western Romania failed to secure the requisite power, fiber, and water network connections",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "1311b962f651",
+      "title": "ERCOT projects Texas power demand could double by 2032, driven by data centers",
+      "url": "https://www.datacenterdynamics.com/en/news/ercot-projects-texas-power-demand-could-double-by-2032-driven-by-data-centers",
+      "date": "2026-12-11T16:37:24.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Disqualifies 18 proposed projects as part of data center audit",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "9cc874b699a5",
+      "title": "I Squared-backed LCI reaches FID on 400MW Google-linked gas and CCS plant in Illinois",
+      "url": "https://www.datacenterdynamics.com/en/news/i-squared-backed-lci-reaches-fid-on-400mw-google-linked-gas-and-ccs-plant-in-illinois",
+      "date": "2026-12-11T12:41:01.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Signed a PPA with Google last year",
+      "figures": [
+        "400MW"
+      ],
+      "score": 5
+    },
+    {
+      "id": "e3b05cabd838",
+      "title": "Apple signs 100MW offshore wind PPA with EnBW in Germany",
+      "url": "https://www.datacenterdynamics.com/en/news/apple-signs-100mw-offshore-wind-ppa-with-enbw-in-germany",
+      "date": "2026-12-11T12:03:43.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Also inks solar PPA with ib vogt",
+      "figures": [
+        "100MW"
+      ],
+      "score": 5
+    },
+    {
+      "id": "a50ccfc2906a",
+      "title": "Data Center Expansion Outpaces Monitoring, Survey Finds",
+      "url": "https://www.datacenterknowledge.com/cooling/data-center-expansion-outpaces-monitoring-survey-finds",
+      "date": "2026-12-11T17:30:39.000Z",
+      "publisher": "Data Center Knowledge",
+      "feed": "dck",
+      "kind": "trade",
+      "summary": "A Butlr-commissioned survey suggests many data centers are expanding for AI before monitoring is fully in place, increasing the risk of missed heat and cooling issues.",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "faf11028f41d",
+      "title": "ZutaCore extends Series C funding - adds NTT and Mitsubishi as investors",
+      "url": "https://www.datacenterdynamics.com/en/news/zutacore-extends-series-c-funding-adds-ntt-and-mitsubishi-as-investors",
+      "date": "2026-12-11T16:32:59.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Adds $25 million to original $100 million round",
+      "figures": [
+        "$25 million",
+        "$100 million"
+      ],
+      "score": 4
+    },
+    {
+      "id": "3cc44501cbfe",
+      "title": "Vantage sells Jo'burg data center to African Infrastructure Investment Managers",
+      "url": "https://www.datacenterdynamics.com/en/news/vantage-sells-joburg-data-center-to-african-infrastructure-investment-managers",
+      "date": "2026-12-11T15:48:44.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Vantage to continue to operate facility, AIIM eyes further data center investments in SA",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "605f89edc626",
+      "title": "Sparkle and MaiaEdge Demonstrate Quantum-Safe Connectivity for Distributed AI",
+      "url": "https://datacenterpost.com/sparkle-and-maiaedge-demonstrate-quantum-safe-connectivity-for-distributed-ai",
+      "date": "2026-12-11T13:00:09.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR At Mplify’s Member Summit – Americas in Boston, MaiaEdge and Sparkle ran a live demo of quantum-safe Ethernet connectivity with cross-border key control. Sparkle’s Quantum Safe Interconnect (QSI) ran inside MaiaEdge Path Border Controllers (PBCs). Policy was controlled from Europe, and the final keys were generated locally in Boston over a 100G link. Because […] The post Sparkle and MaiaEdge Demonstrate Quantum-Safe Connectivity for Distributed AI appeared first on Data Center POST .",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "68c2ce7bb45b",
+      "title": "IQM to deploy 54 qubit quantum computer at South Korean data center by 2027",
+      "url": "https://w.media/iqm-to-deploy-54-qubit-quantum-computer-at-south-korean-data-center-by-2027",
+      "date": "2026-12-11T10:39:54.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "IQM Quantum Computers (IQM), a Finnish-German provider of superconducting quantum computing, has recently secured an order from South Korean quantum AI infrastructure company QAI Co., Ltd. to supply a 54 qubit IQM Radiance R3 quantum computer for its data center in Seoul. The deal includes the quantum computing system and associated services. It will be […]",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "45d49f3be7bd",
+      "title": "Texas introduces bills to regulate data center development on federal land",
+      "url": "https://w.media/texas-introduces-bills-to-regulate-data-center-development-on-federal-land",
+      "date": "2026-12-11T06:59:54.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Veronica Escobar, Congresswoman and Democratic U.S. Representative for Texas’s 16th congressional district, has introduced two bills that would impose new environmental, community and tax requirements on large-scale data center development, including facilities built on federal land. The proposals would require developers to use renewable energy, limit water-intensive operations in drought-prone areas, invest in surrounding communities, […]",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "a66701a09144",
+      "title": "Nvidia to stop selling GPUs to some \"regional cloud providers,\" will instead supply \"integrated computer systems\"",
+      "url": "https://www.datacenterdynamics.com/en/news/nvidia-to-stop-selling-gpus-to-some-regional-cloud-providers-will-instead-supply-integrated-computer-systems",
+      "date": "2026-12-11T16:26:49.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Hopes the efforts will prevent chips illegally being sold on to China",
+      "figures": [],
+      "score": 3
+    }
+  ]
+}
