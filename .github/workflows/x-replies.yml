@@ -1,0 +1,70 @@
+name: X reply suggestions
+
+# Every morning: fresh popular posts about data centers / GPUs → reply drafts with our numbers →
+# Telegram. Artem sends them by hand (X API: no replies to strangers on our tier; browser
+# automation is banned). Set up 14.12.2026 at his request. Off switch: disable this workflow.
+on:
+  schedule:
+    - cron: '5 1 * * *' # 08:05 Asia/Bangkok = evening in the US
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Print the digest in the log instead of sending it'
+        type: boolean
+        default: false
+
+concurrency:
+  group: x-replies
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  suggest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Find posts
+        env:
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_SECRET: ${{ secrets.X_ACCESS_SECRET }}
+        run: |
+          node scripts/data-hooks.mjs || echo "using the committed price snapshot"
+          node scripts/x-replies.mjs --fetch
+      - name: Write replies (Claude, no tools)
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: |
+          npm install -g @anthropic-ai/claude-code
+          cd /tmp/x-replies
+          claude -p --tools "" --output-format text < prompt.txt > answer.json
+      - name: Check and send to Telegram
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          CONTENT_DENYLIST: ${{ secrets.CONTENT_DENYLIST }}
+        run: node scripts/x-replies.mjs --send ${{ inputs.dry_run && '--dry-run' || '' }}
+      - name: Remember suggested posts
+        run: |
+          git config user.name "Artem Bukhkalov"
+          git config user.email "hr@dreamviewchina.com"
+          git add content/x-replies-state.json
+          git diff --cached --quiet && exit 0
+          git commit -m "x replies: state (auto)"
+          git pull --rebase --autostash origin main
+          git push
+      - name: Alert on failure
+        if: failure()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: node scripts/notify.mjs "⚠️ Coloprice X: подборка ответов не собралась — ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

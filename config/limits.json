@@ -21,6 +21,11 @@
       "perDay": 4,
       "minHoursBetween": 2,
       "maxLateHours": 12
+    },
+    "replies": {
+      "perDay": 10,
+      "maxReads": 40,
+      "maxAgeHours": 16
     }
   },
   "carousels": false
