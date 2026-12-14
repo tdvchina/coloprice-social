@@ -31,8 +31,13 @@ Append to `items` in `content/x-queue.json`:
 ```
 Optional fields:
 - `poll`;
-- `image`: only an existing `assets/x-cards/*.jpg` that hasn't been used in the last 14 days, plus `alt`.
-- Do not create new images.
+- `card`: a data card for the post. **Every 07:30, 20:30 and 23:30 item needs one** (unless it has a `poll` or `quote`); a 10:30 item may have one.
+  - Write only the spec. `node scripts/render-xcards.mjs` draws it to `assets/x-cards/<id>.jpg` and fills `image` and `alt`. Never set those two yourself for a card.
+  - Types and fields are in the header of `scripts/lib/xcards.mjs` (`bars`, `stat`, `split`, `steps`, `quote`, `grid`). Copy the shape of recent items that have a `card`.
+  - Every number on the card must be in the post, `src` or `note`. `source` is printed on the card: dataset or publisher plus date.
+  - `bars` values are drawn to scale from zero. `quote` takes one verbatim quote; never join two.
+  - Vary type and theme: 07:30 and 20:30 mostly `dark`, 23:30 `paper`, `lime` at most once in 10 posts.
+- `image`: instead of a card, an existing `assets/x-cards/cp-m*.jpg` or `cp-e*.jpg` meme that hasn't been used in the last 14 days, plus `alt`.
 
 ## Hard rules (the validator enforces most; the publisher refuses the whole queue on any error)
 - ≤280 weighted chars. No links and no bare domains in `text`: sources go in `src`.
@@ -48,6 +53,7 @@ Optional fields:
 - English. Max one emoji per post. Hashtags: 0, or 1 if natural.
 
 ## Finish
+0. `node scripts/render-xcards.mjs`. Fix every ✗ (shorten the text), then open each new JPG with the Read tool and check it reads well.
 1. `node scripts/xqueue-status.mjs --check`. Fix every ✗ until it exits 0.
 2. `node scripts/publish-x.mjs --queue --dry-run` must not report queue errors.
 3. Do NOT commit; the workflow commits.

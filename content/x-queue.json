@@ -52,7 +52,19 @@
         "https://www.youtube.com/watch?v=wNz-vx1RNPE&t=1926s"
       ],
       "date": "2026-12-14",
-      "slot": "23:30"
+      "slot": "23:30",
+      "card": {
+        "type": "quote",
+        "kicker": "Site selection",
+        "quote": "“Anywhere it is available. **Anything that moves.**”",
+        "source": "Invested by Aleph, YouTube",
+        "theme": "paper",
+        "author": "Arkady Volozh",
+        "role": "CEO, Nebius · Invested by Aleph",
+        "note": "On where Nebius puts AI data centers"
+      },
+      "image": "assets/x-cards/cp-neb-01.jpg",
+      "alt": "“Anywhere it is available. Anything that moves.” — Arkady Volozh, CEO, Nebius · Invested by Aleph. On where Nebius puts AI data centers. Source: Invested by Aleph, YouTube."
     },
     {
       "id": "cp-d02-0730",
@@ -64,7 +76,48 @@
       "media": "Ranked list card (Coloprice Ranked format)",
       "src": [
         "coloprice.com index (CBRE Global DC Trends 2026)"
-      ]
+      ],
+      "card": {
+        "type": "bars",
+        "kicker": "Colocation",
+        "title": "Where colocation costs the most, $/kW per month",
+        "rows": [
+          {
+            "label": "Singapore",
+            "value": 403,
+            "display": "$403",
+            "hi": true
+          },
+          {
+            "label": "Hong Kong",
+            "value": 295,
+            "display": "$295"
+          },
+          {
+            "label": "Tokyo",
+            "value": 280,
+            "display": "$280"
+          },
+          {
+            "label": "Frankfurt",
+            "value": 250,
+            "display": "$250"
+          },
+          {
+            "label": "Ashburn, Virginia",
+            "value": 173,
+            "display": "$173"
+          },
+          {
+            "label": "São Paulo",
+            "value": 160,
+            "display": "$160"
+          }
+        ],
+        "source": "Coloprice index · CBRE 2026, wholesale"
+      },
+      "image": "assets/x-cards/cp-d02-0730.jpg",
+      "alt": "Where colocation costs the most, $/kW per month. Singapore: $403; Hong Kong: $295; Tokyo: $280; Frankfurt: $250; Ashburn, Virginia: $173; São Paulo: $160. Source: Coloprice index · CBRE 2026, wholesale."
     },
     {
       "format": "story-quote",
@@ -90,9 +143,32 @@
       "media": "Card: stacked counter $/hour → $/day → $/year",
       "src": [
         "https://x.com/elonmusk/status/1947701807389515912",
-        "coloprice.com/gpu (GPU Price Tracker, 04.12.2026)"
+        "coloprice.com/gpu (GPU Price Tracker, 11.12.2026)"
       ],
-      "note": "estimate: 550,000 × $10.58"
+      "note": "estimate: 550,000 × $10.58",
+      "card": {
+        "type": "steps",
+        "kicker": "Colossus 2",
+        "title": "Renting Elon's first 550,000 Colossus 2 GPUs",
+        "rows": [
+          {
+            "key": "$5.8M",
+            "text": "per hour"
+          },
+          {
+            "key": "$140M",
+            "text": "per day"
+          },
+          {
+            "key": "$51B",
+            "text": "per year",
+            "hi": true
+          }
+        ],
+        "source": "Estimate: 550k × $10.58/GPU-hr, 1-year rate · Coloprice GPU Price Tracker, 11 Dec 2026"
+      },
+      "image": "assets/x-cards/cp-d02-2030.jpg",
+      "alt": "Renting Elon's first 550,000 Colossus 2 GPUs. $5.8M: per hour; $140M: per day; $51B: per year. Source: Estimate: 550k × $10.58/GPU-hr, 1-year rate · Coloprice GPU Price Tracker, 11 Dec 2026."
     },
     {
       "id": "cp-neb-02",
@@ -104,7 +180,27 @@
       ],
       "note": "1 GW = 1,000,000 kW x $173/kW/mo = $173M/mo = $2.076B/yr. $50B / $2.076B = 24.1 years. Ashburn rate: CBRE 2026 via coloprice.com. Estimate, labelled in the post.",
       "date": "2026-12-15",
-      "slot": "23:30"
+      "slot": "23:30",
+      "card": {
+        "type": "split",
+        "kicker": "1 gigawatt",
+        "title": "What 1 GW of AI costs",
+        "left": {
+          "label": "To build it, per Volozh",
+          "figure": "$50B",
+          "sub": "“Each gigawatt is 50 billion”",
+          "hi": true
+        },
+        "right": {
+          "label": "To rent 1 GW of space in Ashburn",
+          "figure": "$2.1B/yr",
+          "sub": "Space and power at $173/kW per month"
+        },
+        "source": "Invested by Aleph · Coloprice estimate",
+        "theme": "paper"
+      },
+      "image": "assets/x-cards/cp-neb-02.jpg",
+      "alt": "What 1 GW of AI costs. To build it, per Volozh: $50B (“Each gigawatt is 50 billion”); To rent 1 GW of space in Ashburn: $2.1B/yr (Space and power at $173/kW per month). Source: Invested by Aleph · Coloprice estimate."
     },
     {
       "id": "cp-d03-0730",
@@ -112,11 +208,37 @@
       "slot": "07:30",
       "series": "core",
       "format": "price-spread",
-      "text": "H100 rental, per GPU-hour, right now:\n\nlowest $1.30\nmedian $3.65\nhighest $12.29\n\nA 9× spread for the same card. Shopping around is the cheapest optimization in AI.",
+      "text": "H100 rental, per GPU-hour, right now:\n\nlowest $1.30\nmedian $3.92\nhighest $12.29\n\nA 9× spread for the same card. Shopping around is the cheapest optimization in AI.",
       "media": "Bar card",
       "src": [
-        "coloprice.com/gpu (GPU Price Tracker, 04.12.2026)"
-      ]
+        "coloprice.com/gpu (GPU Price Tracker, 11.12.2026)"
+      ],
+      "card": {
+        "type": "bars",
+        "kicker": "GPU prices",
+        "title": "One H100, one hour: three very different prices",
+        "rows": [
+          {
+            "label": "Cheapest listing",
+            "value": 1.3,
+            "display": "$1.30",
+            "hi": true
+          },
+          {
+            "label": "Median",
+            "value": 3.92,
+            "display": "$3.92"
+          },
+          {
+            "label": "Most expensive",
+            "value": 12.29,
+            "display": "$12.29"
+          }
+        ],
+        "source": "Coloprice GPU Price Tracker, 11 Dec 2026"
+      },
+      "image": "assets/x-cards/cp-d03-0730.jpg",
+      "alt": "One H100, one hour: three very different prices. Cheapest listing: $1.30; Median: $3.92; Most expensive: $12.29. Source: Coloprice GPU Price Tracker, 11 Dec 2026."
     },
     {
       "format": "meme",
@@ -146,7 +268,38 @@
         "https://x.com/elonmusk/status/1969035770049495121",
         "https://x.com/elonmusk/status/2041754402239975479",
         "https://x.com/elonmusk/status/2127108500866126131"
-      ]
+      ],
+      "card": {
+        "type": "steps",
+        "kicker": "Colossus",
+        "title": "How fast Elon built compute in Memphis",
+        "rows": [
+          {
+            "key": "Jul 25",
+            "text": "Colossus 1 reaches 230k GPUs"
+          },
+          {
+            "key": "Aug 25",
+            "text": "Colossus 2: “world’s first gigawatt+”"
+          },
+          {
+            "key": "Sep 25",
+            "text": "1.21 GW of training compute",
+            "hi": true
+          },
+          {
+            "key": "Apr 26",
+            "text": "7 models training at once"
+          },
+          {
+            "key": "Nov 26",
+            "text": "500 kV hookup to TVA, ~1 GW more"
+          }
+        ],
+        "source": "Elon Musk's posts on X"
+      },
+      "image": "assets/x-cards/cp-d03-2030.jpg",
+      "alt": "How fast Elon built compute in Memphis. Jul 25: Colossus 1 reaches 230k GPUs; Aug 25: Colossus 2: “world’s first gigawatt+”; Sep 25: 1.21 GW of training compute; Apr 26: 7 models training at once; Nov 26: 500 kV hookup to TVA, ~1 GW more. Source: Elon Musk's posts on X."
     },
     {
       "id": "cp-neb-03",
@@ -159,7 +312,29 @@
       ],
       "note": "$50B x 20% = $10B building and infrastructure; $50B x 80% = $40B chips and racks. 1 GW of Ashburn rent at $173/kW/mo = $2.076B/yr; $10B / $2.076B = 4.8 years.",
       "date": "2026-12-16",
-      "slot": "23:30"
+      "slot": "23:30",
+      "card": {
+        "type": "bars",
+        "kicker": "1 gigawatt",
+        "title": "Where $50B per gigawatt goes",
+        "rows": [
+          {
+            "label": "Chips and racks",
+            "value": 40,
+            "display": "~$40B",
+            "hi": true
+          },
+          {
+            "label": "Building and infrastructure",
+            "value": 10,
+            "display": "~$10B"
+          }
+        ],
+        "source": "Coloprice math from Volozh, Invested by Aleph",
+        "theme": "paper"
+      },
+      "image": "assets/x-cards/cp-neb-03.jpg",
+      "alt": "Where $50B per gigawatt goes. Chips and racks: ~$40B; Building and infrastructure: ~$10B. Source: Coloprice math from Volozh, Invested by Aleph."
     },
     {
       "id": "cp-d04-0730",
@@ -167,12 +342,36 @@
       "slot": "07:30",
       "series": "core",
       "format": "scale-compare",
-      "text": "China generates more electricity than the US and EU combined. By about 40%.\n\nElon's take: China will exceed America by 3× \"either this year or next\".\n\nIn AI, the chip is the easy part.",
+      "text": "China generates more electricity than the US and EU combined. By more than 45%.\n\nElon's take: China will exceed America by 3× \"either this year or next\".\n\nIn AI, the chip is the easy part.",
       "media": "Map card: China vs US+EU bars",
       "src": [
+        "https://ember-energy.org/latest-insights/global-electricity-review-2026/major-countries-and-regions",
+        "https://www.enerdata.net/publications/daily-energy-news/us-electricity-generation-hits-new-record-4430-twh-2025-says-eia.html",
         "https://x.com/stats_feed/status/2028003792948531632",
         "https://x.com/elonmusk/status/2017660075234722128"
-      ]
+      ],
+      "note": "Ember/EIA 2025: China 10,573 TWh; US 4,430 + EU 2,774 = 7,204 TWh → +47%",
+      "card": {
+        "type": "bars",
+        "kicker": "Power",
+        "title": "Electricity used in 2025, thousand TWh",
+        "rows": [
+          {
+            "label": "China",
+            "value": 10.6,
+            "display": "10.6",
+            "hi": true
+          },
+          {
+            "label": "US + EU combined",
+            "value": 7.2,
+            "display": "7.2"
+          }
+        ],
+        "source": "Ember, EIA · 2025"
+      },
+      "image": "assets/x-cards/cp-d04-0730.jpg",
+      "alt": "Electricity used in 2025, thousand TWh. China: 10.6; US + EU combined: 7.2. Source: Ember, EIA · 2025."
     },
     {
       "format": "story-quote",
@@ -194,25 +393,55 @@
       "slot": "20:30",
       "series": "musk",
       "format": "musk-pricetag",
-      "text": "Elon's xAI goal: 50 million H100-equivalents online within 5 years.\n\nAt today's median H100 rental price ($3.65/hr) that much compute would be worth:\n$182M per hour.\n$4.4B per day.\n\nPer day.",
+      "text": "Elon's xAI goal: 50 million H100-equivalents online within 5 years.\n\nAt today's median H100 rental price ($3.92/hr) that much compute would be worth:\n$196M per hour.\n$4.7B per day.\n\nPer day.",
       "media": "Card: big lime \"$4.4B / day\"",
       "src": [
         "https://x.com/elonmusk/status/1947704195844608094",
-        "coloprice.com/gpu (GPU Price Tracker, 04.12.2026)"
+        "coloprice.com/gpu (GPU Price Tracker, 11.12.2026)"
       ],
-      "note": "estimate: 50,000,000 × $3.65 = $182.5M/hr"
+      "note": "estimate: 50,000,000 × $3.92 = $196M/hr × 24 = $4.7B/day",
+      "card": {
+        "type": "stat",
+        "kicker": "xAI goal",
+        "figure": "$4.7B",
+        "label": "a day to rent 50 million H100s",
+        "note": "That is the fleet Elon wants online within 5 years, in H100-equivalents.",
+        "source": "Estimate: 50M × $3.92/hr · Coloprice GPU Price Tracker, 11 Dec 2026",
+        "theme": "lime"
+      },
+      "image": "assets/x-cards/cp-d04-2030.jpg",
+      "alt": "$4.7B. a day to rent 50 million H100s. That is the fleet Elon wants online within 5 years, in H100-equivalents. Source: Estimate: 50M × $3.92/hr · Coloprice GPU Price Tracker, 11 Dec 2026."
     },
     {
       "id": "cp-neb-04",
       "series": "core",
       "format": "quote+math",
-      "text": "“we provide discounts to people who are ready to prepay and finance this build.”\n— Arkady Volozh, Nebius CEO (Invested by Aleph)\n\nOur tracker shows the same trade: H100 median $3.65/hr on demand vs ~$3.26/hr on a 1-year term. About 11% off for committing.",
+      "text": "“we provide discounts to people who are ready to prepay and finance this build.”\n— Arkady Volozh, Nebius CEO (Invested by Aleph)\n\nOur tracker shows the same trade: H100 median $3.92/hr on demand vs ~$3.26/hr on a 1-year term. About 17% off for committing.",
       "src": [
         "https://www.youtube.com/watch?v=wNz-vx1RNPE&t=2969s"
       ],
-      "note": "($3.65 - $3.26) / $3.65 = 10.7%, rounded to about 11%. Coloprice GPU tracker, Dec 2026.",
+      "note": "(3.92 - 3.26) / 3.92 = 16.8%",
       "date": "2026-12-17",
-      "slot": "23:30"
+      "slot": "23:30",
+      "card": {
+        "type": "split",
+        "kicker": "H100 prices",
+        "title": "What committing for a year saves you",
+        "left": {
+          "label": "On demand, median",
+          "figure": "$3.92/hr"
+        },
+        "right": {
+          "label": "1-year contract",
+          "figure": "$3.26/hr",
+          "sub": "About 17% less",
+          "hi": true
+        },
+        "source": "Coloprice GPU Price Tracker, 11 Dec 2026",
+        "theme": "paper"
+      },
+      "image": "assets/x-cards/cp-neb-04.jpg",
+      "alt": "What committing for a year saves you. On demand, median: $3.92/hr; 1-year contract: $3.26/hr (About 17% less). Source: Coloprice GPU Price Tracker, 11 Dec 2026."
     },
     {
       "id": "cp-d05-0730",
@@ -225,7 +454,17 @@
       "src": [
         "https://x.com/nvidia/status/2069147938098483586"
       ],
-      "note": "neutral tone, no side-taking"
+      "note": "neutral tone, no side-taking",
+      "card": {
+        "type": "stat",
+        "kicker": "Water",
+        "figure": "0.2%",
+        "label": "of US daily water use goes to data centers",
+        "note": "Power is the real constraint. Water is mostly a local siting question.",
+        "source": "Manhattan Institute, via NVIDIA"
+      },
+      "image": "assets/x-cards/cp-d05-0730.jpg",
+      "alt": "0.2%. of US daily water use goes to data centers. Power is the real constraint. Water is mostly a local siting question. Source: Manhattan Institute, via NVIDIA."
     },
     {
       "format": "meme",
@@ -254,7 +493,19 @@
       "src": [
         "https://x.com/elonmusk/status/2093810234141634702",
         "https://x.com/elonmusk/status/2114167331056140414"
-      ]
+      ],
+      "card": {
+        "type": "quote",
+        "kicker": "Bottlenecks",
+        "quote": "“**Everything is hard** about bringing massive compute online at extremely high speed.”",
+        "source": "Elon Musk on X",
+        "theme": "dark",
+        "author": "Elon Musk",
+        "role": "On AI data centers",
+        "note": "His estimate: ~15 GW of 2027 AI compute can’t be switched on in 2027"
+      },
+      "image": "assets/x-cards/cp-d05-2030.jpg",
+      "alt": "“Everything is hard about bringing massive compute online at extremely high speed.” — Elon Musk, On AI data centers. His estimate: ~15 GW of 2027 AI compute can’t be switched on in 2027. Source: Elon Musk on X."
     },
     {
       "id": "cp-neb-05",
@@ -266,7 +517,19 @@
         "https://www.youtube.com/watch?v=wNz-vx1RNPE&t=483s"
       ],
       "date": "2026-12-18",
-      "slot": "23:30"
+      "slot": "23:30",
+      "card": {
+        "type": "quote",
+        "kicker": "Google vs Yandex",
+        "quote": "“And they started competing and **almost killed us.**”",
+        "source": "Invested by Aleph, YouTube",
+        "theme": "paper",
+        "author": "Arkady Volozh",
+        "role": "CEO, Nebius · Invested by Aleph",
+        "note": "On Google, which first came to buy Yandex"
+      },
+      "image": "assets/x-cards/cp-neb-05.jpg",
+      "alt": "“And they started competing and almost killed us.” — Arkady Volozh, CEO, Nebius · Invested by Aleph. On Google, which first came to buy Yandex. Source: Invested by Aleph, YouTube."
     },
     {
       "id": "cp-d06-0730",
@@ -279,7 +542,17 @@
       "src": [
         "https://x.com/XFreeze/status/2122567020063666194"
       ],
-      "note": "Coloprice powered-land angle"
+      "note": "Coloprice powered-land angle",
+      "card": {
+        "type": "stat",
+        "kicker": "Powered land",
+        "figure": "$57,000",
+        "label": "per acre, minutes from Colossus 2",
+        "note": "96.3 acres in Whitehaven, Memphis, for $5.5M. Buyer: an affiliate of SpaceX’s AI arm.",
+        "source": "Purchase reported on X, Nov 2026"
+      },
+      "image": "assets/x-cards/cp-d06-0730.jpg",
+      "alt": "$57,000. per acre, minutes from Colossus 2. 96.3 acres in Whitehaven, Memphis, for $5.5M. Buyer: an affiliate of SpaceX’s AI arm. Source: Purchase reported on X, Nov 2026."
     },
     {
       "format": "story-quote",
@@ -305,7 +578,26 @@
       "media": "Photo of Airstream at site if licensed, else Colossus aerial",
       "src": [
         "https://x.com/heyitsmeCarolyn/status/2101021392544145577"
-      ]
+      ],
+      "card": {
+        "type": "split",
+        "kicker": "Colossus",
+        "title": "How the richest man on Earth ran the Memphis build",
+        "left": {
+          "label": "His home on site",
+          "figure": "1 trailer",
+          "sub": "An Airstream, for weeks"
+        },
+        "right": {
+          "label": "What he was switching on",
+          "figure": "1 gigawatt",
+          "sub": "Concrete, copper, turbines, transformers",
+          "hi": true
+        },
+        "source": "Posts on X, 2026"
+      },
+      "image": "assets/x-cards/cp-d06-2030.jpg",
+      "alt": "How the richest man on Earth ran the Memphis build. His home on site: 1 trailer (An Airstream, for weeks); What he was switching on: 1 gigawatt (Concrete, copper, turbines, transformers). Source: Posts on X, 2026."
     },
     {
       "id": "cp-neb-06",
@@ -316,7 +608,18 @@
         "https://www.youtube.com/watch?v=wNz-vx1RNPE&t=2687s"
       ],
       "date": "2026-12-19",
-      "slot": "23:30"
+      "slot": "23:30",
+      "card": {
+        "type": "quote",
+        "kicker": "Seller’s market",
+        "quote": "“Customers started taking our **sales people to lunches.**”",
+        "source": "Invested by Aleph, YouTube",
+        "theme": "paper",
+        "author": "Arkady Volozh",
+        "role": "CEO, Nebius · Invested by Aleph"
+      },
+      "image": "assets/x-cards/cp-neb-06.jpg",
+      "alt": "“Customers started taking our sales people to lunches.” — Arkady Volozh, CEO, Nebius · Invested by Aleph. Source: Invested by Aleph, YouTube."
     },
     {
       "id": "cp-d07-0730",
@@ -324,12 +627,31 @@
       "slot": "07:30",
       "series": "core",
       "format": "price-spread",
-      "text": "Renting an RTX 4090 in the cloud: ~$0.42/hour median.\n\nBuying one: ~$2,000.\n\nBreak-even: ~4,800 hours. About 200 days of 24/7 use.",
+      "text": "Renting an RTX 4090 in the cloud: ~$0.42/hour median.\n\nBuying one used on eBay: ~$3,400. It launched at $1,599 in 2022.\n\nBreak-even: ~8,100 hours. About 11 months of 24/7 use.",
       "media": "Card",
       "src": [
-        "coloprice.com/gpu (GPU Price Tracker, 04.12.2026)"
+        "coloprice.com/gpu (GPU Price Tracker, 11.12.2026)",
+        "https://aliteq.com/rtx-4090-price.md"
       ],
-      "note": "estimate; check current 4090 retail before posting"
+      "note": "3400 / 0.42 = 8,095 h = 337 days. Used = median eBay asking price, 136 listings (ResalePrices, 30.11.2026, via aliteq.com)",
+      "card": {
+        "type": "split",
+        "kicker": "RTX 4090",
+        "title": "Rent it or buy it?",
+        "left": {
+          "label": "Rent in the cloud, median",
+          "figure": "$0.42/hr",
+          "hi": true
+        },
+        "right": {
+          "label": "Buy one used on eBay, median ask",
+          "figure": "$3,400",
+          "sub": "Pays off after ~8,100 hours, about 11 months nonstop"
+        },
+        "source": "Coloprice GPU Price Tracker, 11 Dec 2026 · ResalePrices, 30 Nov 2026"
+      },
+      "image": "assets/x-cards/cp-d07-0730.jpg",
+      "alt": "Rent it or buy it?. Rent in the cloud, median: $0.42/hr; Buy one used on eBay, median ask: $3,400 (Pays off after ~8,100 hours, about 11 months nonstop). Source: Coloprice GPU Price Tracker, 11 Dec 2026 · ResalePrices, 30 Nov 2026."
     },
     {
       "format": "meme",
@@ -358,7 +680,30 @@
       "src": [
         "cb_doge/SawyerMerritt 31.01.2026 FCC filing",
         "https://x.com/elonmusk/status/2088306926442430578"
-      ]
+      ],
+      "card": {
+        "type": "steps",
+        "kicker": "Orbital compute",
+        "title": "Elon's next data center isn't on Earth",
+        "rows": [
+          {
+            "key": "Jan 26",
+            "text": "SpaceX asks the FCC for up to 1M compute satellites"
+          },
+          {
+            "key": "Aug 26",
+            "text": "Orbit is “the only way to scale AI” by ~2029"
+          },
+          {
+            "key": "Sep 26",
+            "text": "Space “will round up to 100%” of compute",
+            "hi": true
+          }
+        ],
+        "source": "FCC filing · Elon Musk's posts on X"
+      },
+      "image": "assets/x-cards/cp-d07-2030.jpg",
+      "alt": "Elon's next data center isn't on Earth. Jan 26: SpaceX asks the FCC for up to 1M compute satellites; Aug 26: Orbit is “the only way to scale AI” by ~2029; Sep 26: Space “will round up to 100%” of compute. Source: FCC filing · Elon Musk's posts on X."
     },
     {
       "id": "cp-neb-07",
@@ -369,7 +714,18 @@
         "https://www.youtube.com/watch?v=wNz-vx1RNPE&t=2632s"
       ],
       "date": "2026-12-20",
-      "slot": "23:30"
+      "slot": "23:30",
+      "card": {
+        "type": "quote",
+        "kicker": "Chip prices",
+        "quote": "“Now even **Nvidia** is starting to **raise prices.**”",
+        "source": "Invested by Aleph, YouTube",
+        "theme": "paper",
+        "author": "Arkady Volozh",
+        "role": "CEO, Nebius · Invested by Aleph"
+      },
+      "image": "assets/x-cards/cp-neb-07.jpg",
+      "alt": "“Now even Nvidia is starting to raise prices.” — Arkady Volozh, CEO, Nebius · Invested by Aleph. Source: Invested by Aleph, YouTube."
     },
     {
       "id": "cp-d08-0730",
@@ -377,13 +733,34 @@
       "slot": "07:30",
       "series": "core",
       "format": "question",
-      "text": "Which costs more per month to run 1 kW of IT in Singapore?\n\nA) Colocation space & power: ~$403\nB) Renting one H100 for a month: ~$2,660\n\nSame order of magnitude? Not even close. The chip rental is 6.6× the room.",
+      "text": "Which costs more per month to run 1 kW of IT in Singapore?\n\nA) Colocation space & power: ~$403\nB) Renting one H100 for a month: ~$2,860\n\nSame order of magnitude? Not even close. The chip rental is 7× the room.",
       "media": "Card",
       "src": [
         "coloprice.com index (CBRE Global DC Trends 2026)",
-        "coloprice.com/gpu (GPU Price Tracker, 04.12.2026)"
+        "coloprice.com/gpu (GPU Price Tracker, 11.12.2026)"
       ],
-      "note": "estimate: $3.65 × 730 h = $2,665"
+      "note": "estimate: $3.92 × 730 h = $2,862; / 403 = 7.1",
+      "card": {
+        "type": "bars",
+        "kicker": "Singapore",
+        "title": "One month in Singapore: the room vs the chip",
+        "rows": [
+          {
+            "label": "1 kW of colocation",
+            "value": 403,
+            "display": "$403"
+          },
+          {
+            "label": "One H100, rented nonstop",
+            "value": 2860,
+            "display": "$2,860",
+            "hi": true
+          }
+        ],
+        "source": "Coloprice index · CBRE 2026, wholesale · Coloprice GPU Price Tracker, 11 Dec 2026 (global median)"
+      },
+      "image": "assets/x-cards/cp-d08-0730.jpg",
+      "alt": "One month in Singapore: the room vs the chip. 1 kW of colocation: $403; One H100, rented nonstop: $2,860. Source: Coloprice index · CBRE 2026, wholesale · Coloprice GPU Price Tracker, 11 Dec 2026 (global median)."
     },
     {
       "format": "story-quote",
@@ -408,7 +785,30 @@
       "src": [
         "https://x.com/elonmusk/status/2057228707606196434",
         "https://x.com/elonmusk/status/2059880289514696927"
-      ]
+      ],
+      "card": {
+        "type": "steps",
+        "kicker": "Colossus",
+        "title": "Anthropic rents compute on Elon’s Colossus",
+        "rows": [
+          {
+            "key": "180",
+            "text": "days: the lease term",
+            "hi": true
+          },
+          {
+            "key": "90",
+            "text": "days: notice to cancel, for either side"
+          },
+          {
+            "key": "2",
+            "text": "AI rivals, one building"
+          }
+        ],
+        "source": "Elon Musk's posts on X, 2026"
+      },
+      "image": "assets/x-cards/cp-d08-2030.jpg",
+      "alt": "Anthropic rents compute on Elon’s Colossus. 180: days: the lease term; 90: days: notice to cancel, for either side; 2: AI rivals, one building. Source: Elon Musk's posts on X, 2026."
     },
     {
       "id": "cp-neb-08",
@@ -420,7 +820,18 @@
         "https://finviz.com/news/421548/nebius-reports-third-quarter-2026-financial-results"
       ],
       "date": "2026-12-21",
-      "slot": "23:30"
+      "slot": "23:30",
+      "card": {
+        "type": "stat",
+        "kicker": "Nebius capex",
+        "figure": "$7.3B",
+        "label": "spent by Nebius in one quarter",
+        "note": "“Now we understand that 2 billion dollars is nothing in this business.” Arkady Volozh, CEO",
+        "source": "Nebius Q3 2026 results · Invested by Aleph",
+        "theme": "paper"
+      },
+      "image": "assets/x-cards/cp-neb-08.jpg",
+      "alt": "$7.3B. spent by Nebius in one quarter. “Now we understand that 2 billion dollars is nothing in this business.” Arkady Volozh, CEO. Source: Nebius Q3 2026 results · Invested by Aleph."
     },
     {
       "id": "cp-d09-0730",
@@ -428,11 +839,53 @@
       "slot": "07:30",
       "series": "core",
       "format": "price-ladder",
-      "text": "What one GPU-hour costs, by generation (median, on-demand):\n\nRTX 4090  $0.42\nA100      $1.75\nH100      $3.65\nH200      $4.80\nB200      $8.40\nGB200     $13.25\n\nEach generation ~2× the last.",
+      "text": "What one GPU-hour costs, by generation (median, on-demand):\n\nRTX 4090  $0.42\nA100      $1.75\nH100      $3.92\nH200      $4.62\nB200      $8.34\nGB200     $13.25\n\nTop to bottom: a 32× spread.",
       "media": "Ladder card",
       "src": [
-        "coloprice.com/gpu (GPU Price Tracker, 04.12.2026)"
-      ]
+        "coloprice.com/gpu (GPU Price Tracker, 11.12.2026)"
+      ],
+      "note": "13.25 / 0.42 = 31.5",
+      "card": {
+        "type": "bars",
+        "kicker": "GPU prices",
+        "title": "One GPU-hour, by chip: median on demand",
+        "rows": [
+          {
+            "label": "RTX 4090",
+            "value": 0.42,
+            "display": "$0.42"
+          },
+          {
+            "label": "A100",
+            "value": 1.75,
+            "display": "$1.75"
+          },
+          {
+            "label": "H100",
+            "value": 3.92,
+            "display": "$3.92"
+          },
+          {
+            "label": "H200",
+            "value": 4.62,
+            "display": "$4.62"
+          },
+          {
+            "label": "B200",
+            "value": 8.34,
+            "display": "$8.34"
+          },
+          {
+            "label": "GB200",
+            "value": 13.25,
+            "display": "$13.25",
+            "hi": true
+          }
+        ],
+        "source": "Coloprice GPU Price Tracker, 11 Dec 2026"
+      },
+      "image": "assets/x-cards/cp-d09-0730.jpg",
+      "alt": "One GPU-hour, by chip: median on demand. RTX 4090: $0.42; A100: $1.75; H100: $3.92; H200: $4.62; B200: $8.34; GB200: $13.25. Source: Coloprice GPU Price Tracker, 11 Dec 2026."
     },
     {
       "format": "meme",
@@ -459,9 +912,28 @@
       "media": "Card: transmission line photo",
       "src": [
         "https://x.com/elonmusk/status/2127108500866126131",
-        "coloprice.com/gpu (GPU Price Tracker, 04.12.2026)"
+        "coloprice.com/gpu (GPU Price Tracker, 11.12.2026)"
       ],
-      "note": "estimate; GPU rent ref = $51B/yr post day 2"
+      "note": "estimate; GPU rent ref = $51B/yr post day 2",
+      "card": {
+        "type": "split",
+        "kicker": "Colossus 2",
+        "title": "A year of Colossus 2 at 1 GW",
+        "left": {
+          "label": "Electricity",
+          "figure": "$610M",
+          "sub": "8.8 TWh at ~$0.07/kWh",
+          "hi": true
+        },
+        "right": {
+          "label": "Market rent for the GPUs",
+          "figure": "$51B",
+          "sub": "550k GPUs at $10.58/hr"
+        },
+        "source": "Coloprice estimates · Coloprice GPU Price Tracker, 11 Dec 2026"
+      },
+      "image": "assets/x-cards/cp-d09-2030.jpg",
+      "alt": "A year of Colossus 2 at 1 GW. Electricity: $610M (8.8 TWh at ~$0.07/kWh); Market rent for the GPUs: $51B (550k GPUs at $10.58/hr). Source: Coloprice estimates · Coloprice GPU Price Tracker, 11 Dec 2026."
     },
     {
       "id": "cp-neb-09",
@@ -472,7 +944,35 @@
         "https://www.youtube.com/watch?v=wNz-vx1RNPE&t=3509s"
       ],
       "date": "2026-12-22",
-      "slot": "23:30"
+      "slot": "23:30",
+      "card": {
+        "type": "steps",
+        "kicker": "Basic neocloud",
+        "title": "How to start a neocloud, per the CEO of Nebius",
+        "rows": [
+          {
+            "key": "1",
+            "text": "“Rent some data center”"
+          },
+          {
+            "key": "2",
+            "text": "“Buy some racks from somebody”"
+          },
+          {
+            "key": "3",
+            "text": "“Put basic software layer”"
+          },
+          {
+            "key": "4",
+            "text": "“Sell it wholesale”",
+            "hi": true
+          }
+        ],
+        "source": "Arkady Volozh, Invested by Aleph",
+        "theme": "paper"
+      },
+      "image": "assets/x-cards/cp-neb-09.jpg",
+      "alt": "How to start a neocloud, per the CEO of Nebius. 1: “Rent some data center”; 2: “Buy some racks from somebody”; 3: “Put basic software layer”; 4: “Sell it wholesale”. Source: Arkady Volozh, Invested by Aleph."
     },
     {
       "id": "cp-d10-0730",
@@ -480,12 +980,38 @@
       "slot": "07:30",
       "series": "core",
       "format": "myth",
-      "text": "Myth: GPUs are the expensive part of a data center.\n\nReality for a 1 GW AI campus (Epoch AI estimate): ~$38B to build, of which electricity is ~$0.6B a year.\n\nPower is 7% of the bill. And 100% of the bottleneck.",
+      "text": "Myth: electricity is what makes an AI campus expensive.\n\nEpoch AI’s estimate for 1 GW: $8.5B a year all-in. Servers ~$5B. Energy ~$0.6B.\n\nPower is 7% of the bill. It’s also the part you can’t just order.",
       "media": "Myth/fact card",
       "src": [
-        "Epoch AI via Alex Robart LinkedIn post"
+        "https://epoch.ai/data-insights/ai-datacenter-cost-breakdown"
       ],
-      "note": "verify Epoch AI page"
+      "note": "594 / 8,514 = 7%. Epoch AI 14.05.2026: $38B upfront, $8.5B/yr annualized, servers 5,021, energy 594 ($M)",
+      "card": {
+        "type": "bars",
+        "kicker": "1 GW AI campus",
+        "title": "Yearly cost of a 1 GW AI data center",
+        "rows": [
+          {
+            "label": "Servers",
+            "value": 5,
+            "display": "$5.0B"
+          },
+          {
+            "label": "Everything else",
+            "value": 2.9,
+            "display": "$2.9B"
+          },
+          {
+            "label": "Electricity",
+            "value": 0.6,
+            "display": "$0.6B",
+            "hi": true
+          }
+        ],
+        "source": "Epoch AI, May 2026 · $8.5B a year in total"
+      },
+      "image": "assets/x-cards/cp-d10-0730.jpg",
+      "alt": "Yearly cost of a 1 GW AI data center. Servers: $5.0B; Everything else: $2.9B; Electricity: $0.6B. Source: Epoch AI, May 2026 · $8.5B a year in total."
     },
     {
       "format": "story-quote",
@@ -510,7 +1036,30 @@
       "src": [
         "https://x.com/XFreeze/status/2103529342353707063",
         "https://x.com/elonmusk/status/2125667762324541673"
-      ]
+      ],
+      "card": {
+        "type": "steps",
+        "kicker": "Memphis + Southaven",
+        "title": "SpaceX’s AI build-out, per the company",
+        "rows": [
+          {
+            "key": "$90B+",
+            "text": "invested in the region",
+            "hi": true
+          },
+          {
+            "key": "7,500",
+            "text": "local jobs supported"
+          },
+          {
+            "key": "3",
+            "text": "sites: Colossus 1, Colossus 2, a power plant"
+          }
+        ],
+        "source": "Company figures shared on X, 2026"
+      },
+      "image": "assets/x-cards/cp-d10-2030.jpg",
+      "alt": "SpaceX’s AI build-out, per the company. $90B+: invested in the region; 7,500: local jobs supported; 3: sites: Colossus 1, Colossus 2, a power plant. Source: Company figures shared on X, 2026."
     },
     {
       "id": "cp-neb-10",
@@ -538,11 +1087,31 @@
       "slot": "07:30",
       "series": "core",
       "format": "price-spread",
-      "text": "AMD MI300X rents for a median $2.99/hr. NVIDIA H100: $3.65.\n\n18% cheaper, 2.4× the memory (192 GB vs 80 GB).\n\nSo why does everyone still queue for NVIDIA? (Hint: software.)",
+      "text": "AMD MI300X rents for a median $2.99/hr. NVIDIA H100: $3.92.\n\n24% cheaper, 2.4× the memory (192 GB vs 80 GB).\n\nSo why does everyone still queue for NVIDIA? (Hint: software.)",
       "media": "Two-card compare",
       "src": [
-        "coloprice.com/gpu (GPU Price Tracker, 04.12.2026)"
-      ]
+        "coloprice.com/gpu (GPU Price Tracker, 11.12.2026)"
+      ],
+      "note": "(3.92 - 2.99) / 3.92 = 23.7%",
+      "card": {
+        "type": "split",
+        "kicker": "AMD vs NVIDIA",
+        "title": "Less money, more memory",
+        "left": {
+          "label": "AMD MI300X · 192 GB",
+          "figure": "$2.99/hr",
+          "sub": "24% cheaper, 2.4× the memory",
+          "hi": true
+        },
+        "right": {
+          "label": "NVIDIA H100 · 80 GB",
+          "figure": "$3.92/hr",
+          "sub": "Still the one with the queue"
+        },
+        "source": "Coloprice GPU Price Tracker, 11 Dec 2026"
+      },
+      "image": "assets/x-cards/cp-d11-0730.jpg",
+      "alt": "Less money, more memory. AMD MI300X · 192 GB: $2.99/hr (24% cheaper, 2.4× the memory); NVIDIA H100 · 80 GB: $3.92/hr (Still the one with the queue). Source: Coloprice GPU Price Tracker, 11 Dec 2026."
     },
     {
       "format": "meme",
@@ -568,7 +1137,18 @@
       "media": "Quote card",
       "src": [
         "https://x.com/elonmusk/status/2084744157470351541"
-      ]
+      ],
+      "card": {
+        "type": "quote",
+        "kicker": "Colossus chips",
+        "quote": "“SpaceX has committed to using Nvidia GPUs exclusively because **they are the best.**”",
+        "source": "Elon Musk on X, Aug 2026",
+        "theme": "dark",
+        "author": "Elon Musk",
+        "role": "August 2026"
+      },
+      "image": "assets/x-cards/cp-d11-2030.jpg",
+      "alt": "“SpaceX has committed to using Nvidia GPUs exclusively because they are the best.” — Elon Musk, August 2026. Source: Elon Musk on X, Aug 2026."
     },
     {
       "id": "cp-neb-11",
@@ -597,12 +1177,49 @@
       "slot": "07:30",
       "series": "core",
       "format": "ranked",
-      "text": "Cheapest big colocation markets (wholesale $/kW/mo):\n\n1. São Paulo $160\n2. Ashburn $173\n3. Dallas $173\n4. Amsterdam $180\n5. Houston $180\n\nCheapest ≠ available. Vacancy in Ashburn is near zero.",
+      "text": "Cheapest big colocation markets (wholesale $/kW/mo):\n\n1. São Paulo $160\n2. Ashburn $173\n3. Dallas $173\n4. Amsterdam $180\n5. Houston $180\n\nCheapest ≠ available. Vacancy in Ashburn: 0.2%.",
       "media": "Ranked card",
       "src": [
-        "coloprice.com index (CBRE Global DC Trends 2026)"
+        "coloprice.com index (CBRE Global DC Trends 2026)",
+        "https://www.cbre.com/insights/books/north-america-data-center-trends-h1-2026/northern-virginia-data-center-market"
       ],
-      "note": "check vacancy claim against index notes"
+      "note": "CBRE H1 2026: Northern Virginia vacancy 0.2%",
+      "card": {
+        "type": "bars",
+        "kicker": "Colocation",
+        "title": "Cheapest big colocation markets, $/kW per month",
+        "rows": [
+          {
+            "label": "São Paulo",
+            "value": 160,
+            "display": "$160",
+            "hi": true
+          },
+          {
+            "label": "Ashburn, Virginia",
+            "value": 173,
+            "display": "$173"
+          },
+          {
+            "label": "Dallas",
+            "value": 173,
+            "display": "$173"
+          },
+          {
+            "label": "Amsterdam",
+            "value": 180,
+            "display": "$180"
+          },
+          {
+            "label": "Houston",
+            "value": 180,
+            "display": "$180"
+          }
+        ],
+        "source": "Coloprice index · CBRE 2026, wholesale"
+      },
+      "image": "assets/x-cards/cp-d12-0730.jpg",
+      "alt": "Cheapest big colocation markets, $/kW per month. São Paulo: $160; Ashburn, Virginia: $173; Dallas: $173; Amsterdam: $180; Houston: $180. Source: Coloprice index · CBRE 2026, wholesale."
     },
     {
       "format": "meme",
@@ -629,7 +1246,28 @@
       "media": "Card: TW vs US grid bar",
       "src": [
         "https://x.com/elonmusk/status/2035506574182199757"
-      ]
+      ],
+      "card": {
+        "type": "bars",
+        "kicker": "Terafab",
+        "title": "Terafab’s goal vs the US grid",
+        "rows": [
+          {
+            "label": "Compute Terafab wants to make per year",
+            "value": 1,
+            "display": "1 TW",
+            "hi": true
+          },
+          {
+            "label": "Average US electricity output",
+            "value": 0.5,
+            "display": "~0.5 TW"
+          }
+        ],
+        "source": "Elon Musk on X · EIA 2025"
+      },
+      "image": "assets/x-cards/cp-d12-2030.jpg",
+      "alt": "Terafab’s goal vs the US grid. Compute Terafab wants to make per year: 1 TW; Average US electricity output: ~0.5 TW. Source: Elon Musk on X · EIA 2025."
     },
     {
       "id": "cp-neb-12",
@@ -644,7 +1282,35 @@
         "https://tribune.com.pk/story/2623527/nebius-powers-past-estimates-as-customers-race-to-secure-ai-computing-power"
       ],
       "date": "2026-12-25",
-      "slot": "23:30"
+      "slot": "23:30",
+      "card": {
+        "type": "steps",
+        "kicker": "Nebius",
+        "title": "From one data center in Finland to 5 GW",
+        "rows": [
+          {
+            "key": "1",
+            "text": "data center in Finland"
+          },
+          {
+            "key": "$19.4B",
+            "text": "Microsoft deal, up to"
+          },
+          {
+            "key": "$27B",
+            "text": "Meta deal, up to, from 2027"
+          },
+          {
+            "key": "5 GW",
+            "text": "contracted power, 2026 target",
+            "hi": true
+          }
+        ],
+        "source": "Nebius newsroom, Bloomberg",
+        "theme": "paper"
+      },
+      "image": "assets/x-cards/cp-neb-12.jpg",
+      "alt": "From one data center in Finland to 5 GW. 1: data center in Finland; $19.4B: Microsoft deal, up to; $27B: Meta deal, up to, from 2027; 5 GW: contracted power, 2026 target. Source: Nebius newsroom, Bloomberg."
     },
     {
       "id": "cp-d13-0730",
@@ -655,8 +1321,27 @@
       "text": "Honest question for AI founders:\n\nWould you rather rent H100s at $1.30/hr from a small neocloud, or $12.29/hr from a hyperscaler with SLAs?\n\nWhere's your line?",
       "media": "Text only",
       "src": [
-        "coloprice.com/gpu (GPU Price Tracker, 04.12.2026)"
-      ]
+        "coloprice.com/gpu (GPU Price Tracker, 11.12.2026)"
+      ],
+      "card": {
+        "type": "split",
+        "kicker": "Your call",
+        "title": "Same H100. Which one do you rent?",
+        "left": {
+          "label": "Small neocloud",
+          "figure": "$1.30/hr",
+          "sub": "Lowest listing we track",
+          "hi": true
+        },
+        "right": {
+          "label": "Hyperscaler",
+          "figure": "$12.29/hr",
+          "sub": "Highest listing we track"
+        },
+        "source": "Coloprice GPU Price Tracker, 11 Dec 2026"
+      },
+      "image": "assets/x-cards/cp-d13-0730.jpg",
+      "alt": "Same H100. Which one do you rent?. Small neocloud: $1.30/hr (Lowest listing we track); Hyperscaler: $12.29/hr (Highest listing we track). Source: Coloprice GPU Price Tracker, 11 Dec 2026."
     },
     {
       "id": "cp-d13-1030",
@@ -681,7 +1366,8 @@
       "media": "Quote-post Elon tweet (no re-upload)",
       "src": [
         "https://x.com/elonmusk/status/1947715674429919279"
-      ]
+      ],
+      "quote": "1947715674429919279"
     },
     {
       "id": "cp-neb-13",
@@ -696,7 +1382,18 @@
       ],
       "note": "20 GW/yr x $50B/GW = $1T/yr. Our estimate from his two figures. His on-air '$10 trillion' at 34:58 was a slip the host corrected, so don't use it.",
       "date": "2026-12-26",
-      "slot": "23:30"
+      "slot": "23:30",
+      "card": {
+        "type": "stat",
+        "kicker": "AI build-out",
+        "figure": "$1T",
+        "label": "a year of new data centers",
+        "note": "~20 GW of new builds a year × ~$50B per GW. Both figures are Arkady Volozh’s.",
+        "source": "Coloprice estimate from Volozh, Invested by Aleph",
+        "theme": "paper"
+      },
+      "image": "assets/x-cards/cp-neb-13.jpg",
+      "alt": "$1T. a year of new data centers. ~20 GW of new builds a year × ~$50B per GW. Both figures are Arkady Volozh’s. Source: Coloprice estimate from Volozh, Invested by Aleph."
     },
     {
       "id": "cp-d14-0730",
@@ -704,11 +1401,38 @@
       "slot": "07:30",
       "series": "core",
       "format": "price-spread",
-      "text": "Same GPU, two continents:\n\nH100, 1-year contract: ~$3.26/hr median.\nOn-demand median: $3.65.\n\nCommitting a year saves only ~11%. The real discount is shopping across providers (as low as $1.30).",
+      "text": "Same GPU, three ways to pay:\n\nH100 on demand: $3.92/hr median.\n1-year contract: ~$3.26.\nCheapest listing: $1.30.\n\nCommitting for a year saves ~17%. Shopping across providers can save far more.",
       "media": "Card",
       "src": [
-        "coloprice.com/gpu (GPU Price Tracker, 04.12.2026)"
-      ]
+        "coloprice.com/gpu (GPU Price Tracker, 11.12.2026)"
+      ],
+      "note": "(3.92 - 3.26) / 3.92 = 16.8%",
+      "card": {
+        "type": "bars",
+        "kicker": "H100 prices",
+        "title": "Three ways to pay for the same H100",
+        "rows": [
+          {
+            "label": "On demand, median",
+            "value": 3.92,
+            "display": "$3.92"
+          },
+          {
+            "label": "1-year contract",
+            "value": 3.26,
+            "display": "$3.26"
+          },
+          {
+            "label": "Cheapest on-demand listing",
+            "value": 1.3,
+            "display": "$1.30",
+            "hi": true
+          }
+        ],
+        "source": "Coloprice GPU Price Tracker, 11 Dec 2026"
+      },
+      "image": "assets/x-cards/cp-d14-0730.jpg",
+      "alt": "Three ways to pay for the same H100. On demand, median: $3.92; 1-year contract: $3.26; Cheapest on-demand listing: $1.30. Source: Coloprice GPU Price Tracker, 11 Dec 2026."
     },
     {
       "id": "cp-d14-1030",
@@ -739,9 +1463,44 @@
         "https://x.com/elonmusk/status/2041754402239975479",
         "https://x.com/elonmusk/status/2127108500866126131",
         "https://x.com/elonmusk/status/1947704195844608094",
-        "coloprice.com/gpu (GPU Price Tracker, 04.12.2026)"
+        "coloprice.com/gpu (GPU Price Tracker, 11.12.2026)"
       ],
-      "note": "estimate"
+      "note": "estimate",
+      "card": {
+        "type": "steps",
+        "kicker": "Colossus",
+        "title": "Colossus, by the numbers",
+        "rows": [
+          {
+            "key": "230k",
+            "text": "GPUs at Colossus 1"
+          },
+          {
+            "key": "550k",
+            "text": "GB200/GB300, first batch at Colossus 2"
+          },
+          {
+            "key": "1.21 GW",
+            "text": "of training compute",
+            "hi": true
+          },
+          {
+            "key": "7",
+            "text": "models training at once"
+          },
+          {
+            "key": "500 kV",
+            "text": "grid hookup to TVA"
+          },
+          {
+            "key": "50M",
+            "text": "H100-equivalents: the goal"
+          }
+        ],
+        "source": "Elon Musk's posts on X"
+      },
+      "image": "assets/x-cards/cp-d14-2030.jpg",
+      "alt": "Colossus, by the numbers. 230k: GPUs at Colossus 1; 550k: GB200/GB300, first batch at Colossus 2; 1.21 GW: of training compute; 7: models training at once; 500 kV: grid hookup to TVA; 50M: H100-equivalents: the goal. Source: Elon Musk's posts on X."
     },
     {
       "id": "cp-neb-14",
@@ -753,7 +1512,18 @@
         "https://www.youtube.com/watch?v=wNz-vx1RNPE&t=2801s"
       ],
       "date": "2026-12-27",
-      "slot": "23:30"
+      "slot": "23:30",
+      "card": {
+        "type": "stat",
+        "kicker": "Fair price",
+        "figure": "$1.30 – $12.29",
+        "label": "for the same H100, for the same hour",
+        "note": "A market this wide needs an index.",
+        "source": "Coloprice GPU Price Tracker, 11 Dec 2026",
+        "theme": "paper"
+      },
+      "image": "assets/x-cards/cp-neb-14.jpg",
+      "alt": "$1.30 – $12.29. for the same H100, for the same hour. A market this wide needs an index. Source: Coloprice GPU Price Tracker, 11 Dec 2026."
     },
     {
       "id": "cp-d15-1030",
@@ -781,7 +1551,20 @@
         "NVIDIA GB200 NVL72 spec ~120-132 kW",
         "EIA"
       ],
-      "note": "already covered in reel ex-01: reuse visual"
+      "note": "already covered in reel ex-01: reuse visual",
+      "card": {
+        "type": "grid",
+        "kicker": "Scale",
+        "n": 100,
+        "cols": 20,
+        "figureLeft": "1 rack",
+        "labelLeft": "One AI rack draws ~130 kW",
+        "figureRight": "~100 homes",
+        "labelRight": "A US home averages ~1.2 kW",
+        "source": "NVIDIA GB200 NVL72 specs · EIA"
+      },
+      "image": "assets/x-cards/cp-d01-2330.jpg",
+      "alt": "1 rack, One AI rack draws ~130 kW = ~100 homes, A US home averages ~1.2 kW. Source: NVIDIA GB200 NVL72 specs · EIA."
     },
     {
       "id": "cp-d16-1030",
@@ -807,7 +1590,29 @@
       "media": "Two-number split card",
       "src": [
         "coloprice.com index (CBRE Global DC Trends 2026)"
-      ]
+      ],
+      "card": {
+        "type": "bars",
+        "kicker": "Colocation",
+        "title": "Colocation price growth, year over year",
+        "rows": [
+          {
+            "label": "Chicago",
+            "value": 14.7,
+            "display": "+14.7%",
+            "hi": true
+          },
+          {
+            "label": "Ashburn, Virginia",
+            "value": 1.5,
+            "display": "+1.5%"
+          }
+        ],
+        "source": "Coloprice index · CBRE 2026, wholesale",
+        "theme": "paper"
+      },
+      "image": "assets/x-cards/cp-d02-2330.jpg",
+      "alt": "Colocation price growth, year over year. Chicago: +14.7%; Ashburn, Virginia: +1.5%. Source: Coloprice index · CBRE 2026, wholesale."
     },
     {
       "id": "cp-d17-1030",
@@ -834,7 +1639,18 @@
       "src": [
         "https://x.com/TheChiefNerd/status/2038315756845175002"
       ],
-      "note": "quote-tweet the original if possible"
+      "note": "quote-tweet the original if possible",
+      "card": {
+        "type": "stat",
+        "kicker": "Jobs",
+        "figure": "$260,000",
+        "label": "a year for a young data center electrician",
+        "note": "No college debt.",
+        "source": "Mike Rowe, 2026",
+        "theme": "lime"
+      },
+      "image": "assets/x-cards/cp-d03-2330.jpg",
+      "alt": "$260,000. a year for a young data center electrician. No college debt. Source: Mike Rowe, 2026."
     },
     {
       "id": "cp-d18-1030",
@@ -859,7 +1675,27 @@
       "media": "Split card China vs US",
       "src": [
         "coloprice.com/bess (CNESA Aug 2026 tender print)"
-      ]
+      ],
+      "card": {
+        "type": "split",
+        "kicker": "Grid batteries",
+        "title": "Same battery, two prices",
+        "left": {
+          "label": "China, tender average",
+          "figure": "$83/kWh",
+          "sub": "4-hour system",
+          "hi": true
+        },
+        "right": {
+          "label": "Installed in the US",
+          "figure": "$230–320/kWh",
+          "sub": "3–4× the price"
+        },
+        "source": "Coloprice BESS · CNESA tenders, Aug 2026",
+        "theme": "paper"
+      },
+      "image": "assets/x-cards/cp-d04-2330.jpg",
+      "alt": "Same battery, two prices. China, tender average: $83/kWh (4-hour system); Installed in the US: $230–320/kWh (3–4× the price). Source: Coloprice BESS · CNESA tenders, Aug 2026."
     },
     {
       "id": "cp-d19-1030",
@@ -918,13 +1754,23 @@
       "slot": "23:30",
       "series": "core",
       "format": "pricetag-news",
-      "text": "Meta's Hyperion campus in Louisiana: up to 5 GW, $50B planned.\n\nFor scale: 5 GW ≈ the average draw of ~4 million US homes.\n\nOne building site. One company.",
+      "text": "Meta's Hyperion campus in Louisiana: up to 5 GW, $50B+ planned.\n\nFor scale: 5 GW ≈ the average draw of ~4 million US homes.\n\nOne building site. One company.",
       "media": "Card",
       "src": [
-        "LinkedIn/Meta Rachel Peterson post; Meta press",
+        "https://www.datacenterdynamics.com/en/news/meta-expands-data-center-campus-in-richland-parish-louisiana-to-5gw-will-invest-50bn/",
         "EIA"
       ],
-      "note": "verify current Meta figure before posting"
+      "note": "verify current Meta figure before posting",
+      "card": {
+        "type": "stat",
+        "kicker": "Meta Hyperion",
+        "figure": "5 GW",
+        "label": "on one site in Louisiana",
+        "note": "About the average draw of 4 million US homes. Planned investment: $50B+.",
+        "source": "Meta, July 2026 · EIA"
+      },
+      "image": "assets/x-cards/cp-d06-2330.jpg",
+      "alt": "5 GW. on one site in Louisiana. About the average draw of 4 million US homes. Planned investment: $50B+. Source: Meta, July 2026 · EIA."
     },
     {
       "id": "cp-d21-1030",
@@ -945,12 +1791,34 @@
       "slot": "23:30",
       "series": "core",
       "format": "breaking-fact",
-      "text": "Half of the US data center capacity planned for 2026 is delayed or canceled.\n\n~16 GW planned. ~5 GW actually under construction (Sightline Climate).\n\nNot a money problem. A transformer, turbine and permit problem.",
+      "text": "Up to half of the data center capacity due in 2026 worldwide is unlikely to arrive on time.\n\n~16 GW announced for the year. Only ~5 GW was under construction in March (Sightline Climate).\n\nAnnouncing a gigawatt is easy. Energizing one isn’t.",
       "media": "Card: 16 vs 5 bars",
       "src": [
-        "Sightline Climate / Bloomberg via LinkedIn posts"
+        "https://www.utilitydive.com/press-release/20260305-sightline-climate-launches-powerstack-newsletter-with-analysis-finding-30-5-1"
       ],
-      "note": "verify figures in original Sightline report"
+      "note": "Sightline: 30–50% of global 2026 capacity unlikely online before year-end; 16 GW, ~140 projects, ~5 GW under construction",
+      "card": {
+        "type": "bars",
+        "kicker": "2026 pipeline",
+        "title": "Data center capacity due online in 2026, worldwide",
+        "rows": [
+          {
+            "label": "Announced for 2026",
+            "value": 16,
+            "display": "16 GW"
+          },
+          {
+            "label": "Actually under construction",
+            "value": 5,
+            "display": "~5 GW",
+            "hi": true
+          }
+        ],
+        "source": "Sightline Climate, March 2026",
+        "theme": "paper"
+      },
+      "image": "assets/x-cards/cp-d07-2330.jpg",
+      "alt": "Data center capacity due online in 2026, worldwide. Announced for 2026: 16 GW; Actually under construction: ~5 GW. Source: Sightline Climate, March 2026."
     },
     {
       "id": "cp-d22-1030",
@@ -972,13 +1840,34 @@
       "slot": "23:30",
       "series": "core",
       "format": "scale-compare",
-      "text": "OpenAI + NVIDIA: 10 GW of GPUs.\n\n10 GW ≈ the entire average power demand of New York State.\n\nGigawatt is the new unit of AI ambition.",
+      "text": "OpenAI + NVIDIA: 10 GW of GPUs.\n\nThat’s almost a third of what all of New York State draws at its summer peak.\n\nGigawatt is the new unit of AI ambition.",
       "media": "Card",
       "src": [
         "nvidia tweet 10GW OpenAI partnership",
-        "EIA NY avg load ~17 GW peak"
+        "NYISO / NYSRC: Summer 2025 Hot Weather Operating Conditions"
       ],
-      "note": "check NY comparison: use \"about half of NY State peak\" if safer"
+      "note": "10 / 31.857 GW (NYISO summer 2025 peak, 24.06.2025) = 31%",
+      "card": {
+        "type": "bars",
+        "kicker": "10 gigawatts",
+        "title": "OpenAI + NVIDIA vs the whole of New York State",
+        "rows": [
+          {
+            "label": "New York State, 2025 summer peak",
+            "value": 31.9,
+            "display": "31.9 GW"
+          },
+          {
+            "label": "OpenAI + NVIDIA plan",
+            "value": 10,
+            "display": "10 GW",
+            "hi": true
+          }
+        ],
+        "source": "NVIDIA · NYISO"
+      },
+      "image": "assets/x-cards/cp-d08-2330.jpg",
+      "alt": "OpenAI + NVIDIA vs the whole of New York State. New York State, 2025 summer peak: 31.9 GW; OpenAI + NVIDIA plan: 10 GW. Source: NVIDIA · NYISO."
     },
     {
       "id": "cp-d09-2330",
@@ -991,7 +1880,18 @@
       "src": [
         "https://x.com/cb_doge/status/2122384078683111829"
       ],
-      "note": "neutral framing"
+      "note": "neutral framing",
+      "card": {
+        "type": "stat",
+        "kicker": "Property tax",
+        "figure": "$3.26M",
+        "label": "for South Memphis, from Colossus 1 property tax",
+        "note": "Home repairs, local jobs and neighborhood improvements.",
+        "source": "Shared on X, Nov 2026",
+        "theme": "paper"
+      },
+      "image": "assets/x-cards/cp-d09-2330.jpg",
+      "alt": "$3.26M. for South Memphis, from Colossus 1 property tax. Home repairs, local jobs and neighborhood improvements. Source: Shared on X, Nov 2026."
     },
     {
       "id": "cp-d10-2330",
@@ -1020,11 +1920,32 @@
       "slot": "23:30",
       "series": "core",
       "format": "scale-compare",
-      "text": "A hyperscale data center campus today: 1–5 GW.\n\nA large nuclear reactor: ~1 GW.\n\nWe're now building single buildings that need several nuclear plants.",
+      "text": "The largest AI campuses now planned: up to 5 GW.\n\nA large nuclear reactor: ~1 GW.\n\nWe’re now planning single sites that need several reactors’ worth of power.",
       "media": "Card",
       "src": [
-        "general knowledge; Hyperion 5 GW"
-      ]
+        "Meta Hyperion 5 GW plan: https://www.datacenterdynamics.com/en/news/meta-expands-data-center-campus-in-richland-parish-louisiana-to-5gw-will-invest-50bn/"
+      ],
+      "card": {
+        "type": "bars",
+        "kicker": "Scale",
+        "title": "One AI campus vs one nuclear reactor",
+        "rows": [
+          {
+            "label": "Largest AI campuses planned",
+            "value": 5,
+            "display": "up to 5 GW",
+            "hi": true
+          },
+          {
+            "label": "A large nuclear reactor",
+            "value": 1,
+            "display": "~1 GW"
+          }
+        ],
+        "source": "Meta Hyperion plan, 2026"
+      },
+      "image": "assets/x-cards/cp-d11-2330.jpg",
+      "alt": "One AI campus vs one nuclear reactor. Largest AI campuses planned: up to 5 GW; A large nuclear reactor: ~1 GW. Source: Meta Hyperion plan, 2026."
     },
     {
       "id": "cp-d12-2330",
@@ -1037,7 +1958,18 @@
       "src": [
         "coloprice.com/bess (CNESA Aug 2026 tender print)"
       ],
-      "note": "estimate equipment-only; excludes EPC"
+      "note": "estimate equipment-only; excludes EPC",
+      "card": {
+        "type": "stat",
+        "kicker": "Backup power",
+        "figure": "$3.3M",
+        "label": "for a 10 MW battery that runs 4 hours",
+        "note": "Equipment only, at China tender prices. Installation is extra.",
+        "source": "Estimate: 40 MWh × $83/kWh · CNESA tenders, Aug 2026",
+        "theme": "paper"
+      },
+      "image": "assets/x-cards/cp-d12-2330.jpg",
+      "alt": "$3.3M. for a 10 MW battery that runs 4 hours. Equipment only, at China tender prices. Installation is extra. Source: Estimate: 40 MWh × $83/kWh · CNESA tenders, Aug 2026."
     },
     {
       "id": "cp-d13-2330",
@@ -1049,7 +1981,26 @@
       "media": "Split card",
       "src": [
         "coloprice.com index (CBRE Global DC Trends 2026)"
-      ]
+      ],
+      "card": {
+        "type": "split",
+        "kicker": "Colocation",
+        "title": "What scarcity does to a price",
+        "left": {
+          "label": "Hong Kong",
+          "figure": "$295/kW",
+          "sub": "per month"
+        },
+        "right": {
+          "label": "Singapore",
+          "figure": "$403/kW",
+          "sub": "per month · paused new data centers for years",
+          "hi": true
+        },
+        "source": "Coloprice index · CBRE 2026, wholesale"
+      },
+      "image": "assets/x-cards/cp-d13-2330.jpg",
+      "alt": "What scarcity does to a price. Hong Kong: $295/kW (per month); Singapore: $403/kW (per month · paused new data centers for years). Source: Coloprice index · CBRE 2026, wholesale."
     },
     {
       "id": "cp-d14-2330",

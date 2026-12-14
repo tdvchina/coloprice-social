@@ -239,6 +239,14 @@ if (args.queue) {
   }
   const miss = needCreds();
   if (miss) await fail(`missing env ${miss.join(', ')}`, `⚠️ Coloprice X: не заданы секреты ${miss.join(', ')} — очередь X не публикуется`);
+  // 14.12.2026: the account was "protected" for weeks and every post got 0–2 views while CI stayed green
+  let hidden = false;
+  try {
+    hidden = (await x('GET', '/2/users/me', { query: { 'user.fields': 'protected' }, retries: 1 })).data?.protected === true;
+  } catch (e) {
+    console.log(`  (could not check account visibility: ${e.message})`);
+  }
+  if (hidden) await fail('the X account is protected — nobody would see the post', '🔒 Coloprice X: аккаунт закрыт («Protect your posts»), посты никто не видит. Публикация остановлена. Открыть: X → Settings → Privacy and safety → Audience, media and tagging');
   try {
     const mediaIds = img ? [await uploadImage(img, it.alt || '')] : [];
     let id = null;

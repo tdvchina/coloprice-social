@@ -77,6 +77,7 @@ jobs:
 
       - name: Hard gate
         run: |
+          node scripts/render-xcards.mjs
           node scripts/publish-threads.mjs --check
           node scripts/xqueue-status.mjs --check
           node scripts/publish-x.mjs --queue --dry-run
@@ -85,7 +86,7 @@ jobs:
         run: |
           git config user.name "Artem Bukhkalov"
           git config user.email "hr@dreamviewchina.com"
-          git add content/x-queue.json content/threads-queue.json content/inbox content/data
+          git add content/x-queue.json content/threads-queue.json content/inbox content/data assets/x-cards
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
           if git diff --cached --name-only | grep -q '^content/\(x\|threads\)-queue.json'; then msg="x/threads queue: top-up (auto)"; else msg="social: intake + data refresh (auto)"; fi
           git commit -m "$msg"

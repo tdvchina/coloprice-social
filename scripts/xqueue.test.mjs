@@ -1,5 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { renderCard } from './lib/xcards.mjs';
 import { readFileSync } from 'node:fs';
 import { pickDue, itemErrors, queueErrors, tweetBody, dueAt } from './lib/xqueue.mjs';
 
@@ -63,4 +64,10 @@ test('poll body', () => {
 test('content/x-queue.json passes every check', () => {
   const q = JSON.parse(readFileSync(new URL('../content/x-queue.json', import.meta.url), 'utf8'));
   assert.deepEqual(queueErrors(q, { env: {} }), []);
+});
+
+test('every card in the queue renders without overflow', () => {
+  const q = JSON.parse(readFileSync(new URL('../content/x-queue.json', import.meta.url), 'utf8'));
+  for (const i of q.items.filter((x) => x.card)) assert.deepEqual(renderCard(i.card).issues, [], i.id);
+  assert.match(renderCard({ type: 'stat', figure: '1', label: 'x' }).issues.join(), /source/);
 });
