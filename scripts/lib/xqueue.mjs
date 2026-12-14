@@ -41,7 +41,9 @@ export function itemErrors(it, { env = process.env } = {}) {
     if (it.image) e.push(`${p}a post can't have both a poll and an image`);
     if (it.quote) e.push(`${p}a post can't have both a poll and a quote`);
   }
-  if (it.quote && !/^\d{5,25}$/.test(String(it.quote))) e.push(`${p}quote must be the numeric id of the post being quoted`);
+  // docs.x.com (checked 14.12.2026): quote_tweet_id needs an Enterprise plan; unsolicited @mentions break the automation rules
+  if (it.quote) e.push(`${p}quote posts are not available on our X API tier — use a card and credit the source on it`);
+  if (/(^|[^\w.])@[A-Za-z0-9_]{2,15}\b/.test(t)) e.push(`${p}no @mentions in automated posts — write the name without @`);
   if (it.image && !/\.jpe?g$/i.test(it.image)) e.push(`${p}image must be a .jpg`);
   e.push(...safetyErrors(t, env, { prefix: p }));
   return e;

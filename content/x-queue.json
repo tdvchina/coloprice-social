@@ -121,7 +121,6 @@
     },
     {
       "format": "story-quote",
-      "quote": "2115753065588400427",
       "text": "Someone listed a 300-rack AI supercomputer on eBay: $60M, 9,000+ A100s, $50 shipping.\n\nThe math: 9,000 A100s rent for a median $1.75/hr = $15,750 an hour.\nAt full utilization, $60M pays back in ~5 months.\n\nThe shipping is the real steal.",
       "src": [
         "https://x.com/Dexerto/status/2115753065588400427",
@@ -131,7 +130,30 @@
       "id": "cp-d02-1030",
       "date": "2026-12-15",
       "slot": "10:30",
-      "series": "story"
+      "series": "story",
+      "card": {
+        "type": "steps",
+        "kicker": "Seen on eBay",
+        "title": "300-rack AI supercomputer, used",
+        "rows": [
+          {
+            "key": "$60M",
+            "text": "asking price",
+            "hi": true
+          },
+          {
+            "key": "9,000+",
+            "text": "A100 GPUs inside"
+          },
+          {
+            "key": "$50",
+            "text": "shipping"
+          }
+        ],
+        "source": "eBay listing, shared by @Dexerto on X"
+      },
+      "image": "assets/x-cards/cp-d02-1030.jpg",
+      "alt": "300-rack AI supercomputer, used. $60M: asking price; 9,000+: A100 GPUs inside; $50: shipping. Source: eBay listing, shared by @Dexerto on X."
     },
     {
       "id": "cp-d02-2030",
@@ -375,7 +397,6 @@
     },
     {
       "format": "story-quote",
-      "quote": "2111101004242677791",
       "text": "A bride in China gave her groom a $12,000 RTX 5090 at their wedding. He cried.\n\nColoprice math: a 5090 rents in the cloud for a median $0.72/hr. $12,000 = ~16,700 hours. That's 1.9 years of nonstop gaming.\n\nShe still made the right call.",
       "src": [
         "https://x.com/Polymarket/status/2111101004242677791",
@@ -385,7 +406,26 @@
       "id": "cp-d04-1030",
       "date": "2026-12-17",
       "slot": "10:30",
-      "series": "story"
+      "series": "story",
+      "card": {
+        "type": "split",
+        "kicker": "RTX 5090",
+        "title": "A very expensive wedding gift",
+        "left": {
+          "label": "The groom’s RTX 5090",
+          "figure": "$12,000",
+          "sub": "Gift from the bride, China",
+          "hi": true
+        },
+        "right": {
+          "label": "Renting one in the cloud",
+          "figure": "$0.72/hr",
+          "sub": "The gift = 1.9 years of nonstop rental"
+        },
+        "source": "Story: @Polymarket on X · Coloprice GPU Price Tracker, 11 Dec 2026"
+      },
+      "image": "assets/x-cards/cp-d04-1030.jpg",
+      "alt": "A very expensive wedding gift. The groom’s RTX 5090: $12,000 (Gift from the bride, China); Renting one in the cloud: $0.72/hr (The gift = 1.9 years of nonstop rental). Source: Story: @Polymarket on X · Coloprice GPU Price Tracker, 11 Dec 2026."
     },
     {
       "id": "cp-d04-2030",
@@ -556,7 +596,6 @@
     },
     {
       "format": "story-quote",
-      "quote": "2024827627056378071",
       "text": "An 86-year-old farmer turned down $60,000 an acre to put a data center on his fields.\n\nFor scale: SpaceX's AI arm paid ~$57,000 an acre for land next to Colossus 2 in Memphis.\n\nHe knew exactly what his land was worth. And kept farming.",
       "src": [
         "https://x.com/nexta_tv/status/2024827627056378071",
@@ -566,7 +605,26 @@
       "id": "cp-d06-1030",
       "date": "2026-12-19",
       "slot": "10:30",
-      "series": "story"
+      "series": "story",
+      "card": {
+        "type": "split",
+        "kicker": "Powered land",
+        "title": "He said no to the higher price",
+        "left": {
+          "label": "Offer the farmer turned down",
+          "figure": "$60,000/acre",
+          "sub": "He is 86. He kept farming.",
+          "hi": true
+        },
+        "right": {
+          "label": "What SpaceX’s AI arm paid",
+          "figure": "$57,000/acre",
+          "sub": "Next to Colossus 2, Memphis"
+        },
+        "source": "@nexta_tv and @XFreeze on X, 2026"
+      },
+      "image": "assets/x-cards/cp-d06-1030.jpg",
+      "alt": "He said no to the higher price. Offer the farmer turned down: $60,000/acre (He is 86. He kept farming.); What SpaceX’s AI arm paid: $57,000/acre (Next to Colossus 2, Memphis). Source: @nexta_tv and @XFreeze on X, 2026."
     },
     {
       "id": "cp-d06-2030",
@@ -764,7 +822,6 @@
     },
     {
       "format": "story-quote",
-      "quote": "2039649697581666466",
       "text": "The most viral data center content this year wasn't a hyperscaler launch.\n\nIt was a $6 Steam game where you route every cable by hand.\n\nTurns out people love data centers. They just never get to see inside one.",
       "src": [
         "https://x.com/chiefofautism/status/2039649697581666466"
@@ -772,7 +829,18 @@
       "id": "cp-d08-1030",
       "date": "2026-12-21",
       "slot": "10:30",
-      "series": "story"
+      "series": "story",
+      "card": {
+        "type": "stat",
+        "kicker": "On Steam",
+        "figure": "$6",
+        "label": "for a game where you route every data center cable by hand",
+        "note": "People love data centers. They just never get to see inside one.",
+        "source": "@chiefofautism on X, 2026",
+        "theme": "lime"
+      },
+      "image": "assets/x-cards/cp-d08-1030.jpg",
+      "alt": "$6. for a game where you route every data center cable by hand. People love data centers. They just never get to see inside one. Source: @chiefofautism on X, 2026."
     },
     {
       "id": "cp-d08-2030",
@@ -814,7 +882,7 @@
       "id": "cp-neb-08",
       "series": "story",
       "format": "quote",
-      "text": "“Now we understand that 2 billion dollars is nothing in this business”\n— Arkady Volozh, Nebius CEO (Invested by Aleph)\n\nHe isn't exaggerating. @nebiusai reported $7.3B of capex in Q3 2026 alone.",
+      "text": "“Now we understand that 2 billion dollars is nothing in this business”\n— Arkady Volozh, Nebius CEO (Invested by Aleph)\n\nHe isn't exaggerating. Nebius reported $7.3B of capex in Q3 2026 alone.",
       "src": [
         "https://www.youtube.com/watch?v=wNz-vx1RNPE&t=1581s",
         "https://finviz.com/news/421548/nebius-reports-third-quarter-2026-financial-results"
@@ -1015,7 +1083,6 @@
     },
     {
       "format": "story-quote",
-      "quote": "1977250146720346228",
       "text": "Elon painted MACROHARD on the roof of Colossus 2.\n\nThe biggest billboard in AI is a data center roof in Memphis. Visible from orbit. Rent: $0 a month.",
       "src": [
         "https://x.com/cb_doge/status/1977250146720346228"
@@ -1023,7 +1090,17 @@
       "id": "cp-d10-1030",
       "date": "2026-12-23",
       "slot": "10:30",
-      "series": "story"
+      "series": "story",
+      "card": {
+        "type": "stat",
+        "kicker": "Colossus 2 roof",
+        "figure": "$0",
+        "label": "a month for the biggest billboard in AI",
+        "note": "It says MACROHARD, and it’s a data center roof in Memphis.",
+        "source": "@cb_doge on X"
+      },
+      "image": "assets/x-cards/cp-d10-1030.jpg",
+      "alt": "$0. a month for the biggest billboard in AI. It says MACROHARD, and it’s a data center roof in Memphis. Source: @cb_doge on X."
     },
     {
       "id": "cp-d10-2030",
@@ -1273,7 +1350,7 @@
       "id": "cp-neb-12",
       "series": "story",
       "format": "fact+question",
-      "text": "@nebiusai's arc: one data center in Finland, then Microsoft (up to $19.4B, Vineland NJ), then Meta (up to $27B, from 2027). Its 2026 contracted-power target is 5 GW.\n\nWhich neocloud signs the next hyperscaler deal?",
+      "text": "Nebius's arc: one data center in Finland, then Microsoft (up to $19.4B, Vineland NJ), then Meta (up to $27B, from 2027). Its 2026 contracted-power target is 5 GW.\n\nWhich neocloud signs the next hyperscaler deal?",
       "src": [
         "https://www.youtube.com/watch?v=wNz-vx1RNPE&t=1841s",
         "https://nebius.com/newsroom/nebius-to-triple-capacity-at-finland-data-center-to-75-mw",
@@ -1351,7 +1428,7 @@
       "format": "musk-meme",
       "image": "assets/x-cards/cp-e07-speedrun.jpg",
       "alt": "AI data center speedrun card: 122 days, Colossus 1",
-      "text": "Colossus 1: 122 days from empty building to 100k GPUs training.\n\nThe rest of the industry measures this in years. @elonmusk",
+      "text": "Colossus 1: 122 days from empty building to 100k GPUs training.\n\nThe rest of the industry measures this in years.",
       "src": [
         "Elon Musk, 02.09.2024: Colossus online, \"done in 122 days\""
       ]
@@ -1367,7 +1444,29 @@
       "src": [
         "https://x.com/elonmusk/status/1947715674429919279"
       ],
-      "quote": "1947715674429919279"
+      "card": {
+        "type": "steps",
+        "kicker": "Colossus 2",
+        "title": "The data center photo 29 million people looked at",
+        "rows": [
+          {
+            "key": "29M",
+            "text": "views on “cable pr0n of xAI GB200 servers”",
+            "hi": true
+          },
+          {
+            "key": "139k",
+            "text": "likes"
+          },
+          {
+            "key": "~120 kW",
+            "text": "per rack, about 100 homes"
+          }
+        ],
+        "source": "Elon Musk on X, July 2025"
+      },
+      "image": "assets/x-cards/cp-d13-2030.jpg",
+      "alt": "The data center photo 29 million people looked at. 29M: views on “cable pr0n of xAI GB200 servers”; 139k: likes; ~120 kW: per rack, about 100 homes. Source: Elon Musk on X, July 2025."
     },
     {
       "id": "cp-neb-13",
@@ -1533,7 +1632,7 @@
       "format": "musk-meme",
       "image": "assets/x-cards/cp-e04-si-unit.jpg",
       "alt": "Card: 1 Colossus = 1.21 gigawatts ≈ 1 million US homes",
-      "text": "We're adopting it as the official Coloprice unit of power. @elonmusk",
+      "text": "We're adopting it as the official Coloprice unit of power.",
       "src": [
         "https://x.com/elonmusk/status/1969035770049495121",
         "EIA average household ~1.2 kW"
@@ -1828,7 +1927,7 @@
       "format": "musk-meme",
       "image": "assets/x-cards/cp-e10-orbit-price.jpg",
       "alt": "Earth at night with caption: Ashburn colocation price, low Earth orbit price not listed yet",
-      "text": "First data center price index to list orbit. Eventually.\n\n@elonmusk what's the $/kW in LEO?",
+      "text": "First data center price index to list orbit. Eventually.\n\nElon, what's the $/kW in LEO?",
       "src": [
         "Coloprice index: Ashburn $173/kW/mo (CBRE 2026)",
         "https://x.com/elonmusk/status/2088306926442430578"

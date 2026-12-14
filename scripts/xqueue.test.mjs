@@ -52,9 +52,9 @@ test('item checks: length, links, sources, polls, safety', () => {
   assert.match(itemErrors(it('i', '2026-12-14', '07:30', { text: 'Strong buy on this REIT' })).join(), /investment advice/);
 });
 
-test('quote posts', () => {
-  assert.deepEqual(tweetBody(it('q', '2026-12-14', '10:30', { quote: '2115753065588400427' })), { text: 'Post q', quote_tweet_id: '2115753065588400427' });
-  assert.match(itemErrors(it('q', '2026-12-14', '10:30', { quote: 'https://x.com/a/status/1' })).join(), /numeric id/);
+test('quote posts and @mentions are refused (X API tier, automation rules)', () => {
+  assert.match(itemErrors(it('q', '2026-12-14', '10:30', { quote: '2115753065588400427' })).join(), /not available on our X API tier/);
+  assert.match(itemErrors(it('m', '2026-12-14', '10:30', { text: 'What is the price, @elonmusk?' })).join(), /no @mentions/);
 });
 
 test('poll body', () => {

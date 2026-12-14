@@ -14,7 +14,7 @@ The daily slots (Asia/Bangkok) and what goes in each:
 - **20:30 `musk`**: Elon Musk / xAI / Colossus / Colossus 2 / Terafab / orbital compute, as a "price tag".
   - Take Musk's or xAI's latest public claim (last 14 days) and translate it into our numbers: $/kW/month at colocation rates, homes powered, GPUs, $ per year.
   - If there is no fresh verified claim, write an evergreen Colossus fact from an earlier item's `src`, in a new angle.
-  - Tone: admiring the engineering, numerate, never mocking. Tag @elonmusk in at most 2 of 7 posts, and only when the post is a question or tribute he could answer or repost.
+  - Tone: admiring the engineering, numerate, never mocking. Never use @mentions (X bans unsolicited ones in automated posts) or `quote` (not available on our API tier): write names without @.
 - **23:30 `core`**: a second data post. Use a different dataset from the 07:30 post of the same day.
 
 ## Inputs
@@ -31,7 +31,7 @@ Append to `items` in `content/x-queue.json`:
 ```
 Optional fields:
 - `poll`;
-- `card`: a data card for the post. **Every 07:30, 20:30 and 23:30 item needs one** (unless it has a `poll` or `quote`); a 10:30 item may have one.
+- `card`: a data card for the post. **Every 07:30, 20:30 and 23:30 item needs one** (unless it has a `poll`); a 10:30 item may have one.
   - Write only the spec. `node scripts/render-xcards.mjs` draws it to `assets/x-cards/<id>.jpg` and fills `image` and `alt`. Never set those two yourself for a card.
   - Types and fields are in the header of `scripts/lib/xcards.mjs` (`bars`, `stat`, `split`, `steps`, `quote`, `grid`). Copy the shape of recent items that have a `card`.
   - Every number on the card must be in the post, `src` or `note`. `source` is printed on the card: dataset or publisher plus date.
