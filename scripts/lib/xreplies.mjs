@@ -8,7 +8,7 @@ const BASE = 'lang:en -is:retweet -is:reply';
 // X refuses queries over 512 characters on our tier
 export const queries = () => [
   `(${ACCOUNTS.map((a) => `from:${a}`).join(' OR ')}) (${TOPICS.join(' OR ')}) ${BASE}`,
-  `(${TOPICS.join(' OR ')}) -Trump -Democrats -Republicans min_likes:150 ${BASE}`,
+  `(${TOPICS.join(' OR ')}) -Trump -Democrats -Republicans min_likes:80 ${BASE}`,
 ];
 
 const POLITICS = /\b(trump|biden|harris|newsom|democrats?|dems|republicans?|gop|maga|congress|senat(e|or|ors)|white house|election|midterms?|progressives?|socialis[tm]|communis[tm]|liberals?|conservatives?|governor|bernie|aoc|tariffs?|abortion|israel|gaza|ukraine|putin|immigra\w+|climate change|politician\w*|presidential|charlie kirk|price target|moratorium|nimby|lawsuit|protest\w*)\b/i;
@@ -102,7 +102,7 @@ const short = (n) => (n >= 1e6 ? `${(n / 1e6).toFixed(1).replace('.', ',')} мл
 export function digest(items) {
   const out = [];
   for (let i = 0; i < items.length; i += 5) {
-    const head = i === 0 ? `💬 <b>X @coloprice: ${items.length} ответов на сегодня</b>\nНажми «Ответить»: откроется X с готовым текстом, останется отправить. Проверь, что выбран @coloprice.\n\n` : '';
+    const head = i === 0 ? `💬 <b>X @coloprice: ответы на сегодня, ${items.length} шт.</b>\nНажми «Ответить»: откроется X с готовым текстом, останется отправить. Проверь, что выбран @coloprice.\n\n` : '';
     out.push(head + items.slice(i, i + 5).map((r, k) =>
       `<b>${i + k + 1}. ${esc(r.post.author ? '@' + r.post.author : 'автор')}</b> · ${short(r.post.views)} просмотров\n${esc(r.about_ru)}\n<code>${esc(r.reply.trim())}</code>\n<i>${esc(r.reply_ru)}</i>\n<a href="${esc(intentUrl(r.post.id, r.reply.trim()))}">Ответить</a> · <a href="https://x.com/i/status/${r.post.id}">Пост</a>`).join('\n\n'));
   }

@@ -42,10 +42,11 @@ async function x(path, query) {
 if (args.fetch) {
   await mkdir(TMP, { recursive: true });
   const start = new Date(Date.now() - L.maxAgeHours * 3600e3).toISOString().slice(0, 19) + 'Z';
-  const half = Math.floor(L.maxReads / 2);
   const found = new Map();
+  let budget = L.maxReads;
   for (const query of queries()) {
-    const j = await x('/2/tweets/search/recent', { query, max_results: String(Math.max(10, half)), sort_order: 'relevancy', start_time: start, 'tweet.fields': 'created_at,public_metrics,author_id,reply_settings,note_tweet' });
+    const j = await x('/2/tweets/search/recent', { query, max_results: String(Math.max(10, found.size ? budget : Math.floor(L.maxReads / 2))), sort_order: 'relevancy', start_time: start, 'tweet.fields': 'created_at,public_metrics,author_id,reply_settings,note_tweet' });
+    budget -= j.data?.length || 0;
     console.log(`search: ${j.meta?.result_count || 0} posts`);
     for (const t of j.data || []) found.set(t.id, t);
   }
