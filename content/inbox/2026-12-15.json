@@ -1,0 +1,399 @@
+{
+  "generated": "2026-12-15T02:35:55.421Z",
+  "windowHours": 72,
+  "feeds": [
+    {
+      "id": "aws",
+      "ok": true,
+      "items": 100,
+      "kept": 0
+    },
+    {
+      "id": "capacity",
+      "ok": true,
+      "items": 10,
+      "kept": 0
+    },
+    {
+      "id": "dcd",
+      "ok": true,
+      "items": 20,
+      "kept": 11
+    },
+    {
+      "id": "dcf",
+      "ok": true,
+      "items": 25,
+      "kept": 1
+    },
+    {
+      "id": "dck",
+      "ok": true,
+      "items": 50,
+      "kept": 1
+    },
+    {
+      "id": "dcpost",
+      "ok": true,
+      "items": 100,
+      "kept": 5
+    },
+    {
+      "id": "dcr",
+      "ok": true,
+      "items": 20,
+      "kept": 0
+    },
+    {
+      "id": "equinix",
+      "ok": true,
+      "items": 6,
+      "kept": 0
+    },
+    {
+      "id": "nextplatform",
+      "ok": true,
+      "items": 84,
+      "kept": 0
+    },
+    {
+      "id": "nvidia",
+      "ok": true,
+      "items": 20,
+      "kept": 0
+    },
+    {
+      "id": "register",
+      "ok": true,
+      "items": 50,
+      "kept": 0
+    },
+    {
+      "id": "sth",
+      "ok": true,
+      "items": 6,
+      "kept": 0
+    },
+    {
+      "id": "uptime",
+      "ok": true,
+      "items": 10,
+      "kept": 0
+    },
+    {
+      "id": "wmedia",
+      "ok": true,
+      "items": 10,
+      "kept": 7
+    }
+  ],
+  "items": [
+    {
+      "id": "42a072d6342e",
+      "title": "1414 Degrees secures four power proposals for Port Augusta AI data centre plan",
+      "url": "https://w.media/1414-degrees-secures-four-power-proposals-for-port-augusta-ai-data-centre-plan",
+      "date": "2026-12-15T02:23:06.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Australian energy company 1414 Degrees says it has received four priced proposals to supply firm power to modular AI data centres at its Aurora Energy Precinct near Port Augusta, South Australia, as it seeks to advance a development that could eventually support up to 1GW of firm power. The company said that the proposals, submitted […]",
+      "figures": [
+        "1GW"
+      ],
+      "score": 11
+    },
+    {
+      "id": "bbea3672fb6a",
+      "title": "Robert Kraft’s $16 Billion Data Center and the Limits of Corporate Goodwill",
+      "url": "https://www.datacenterfrontier.com/hyperscale/article/55424810/robert-krafts-16-billion-data-center-and-the-limits-of-corporate-goodwill",
+      "date": "2026-12-14T13:35:50.000Z",
+      "publisher": "Data Center Frontier",
+      "feed": "dcf",
+      "kind": "trade",
+      "summary": "A proposed 900 MW campus in Sutton, Massachusetts, exposes the growing tension between hyperscale development economics, municipal finances, state regulation and community acceptance.",
+      "figures": [
+        "$16 Billion",
+        "900 MW"
+      ],
+      "score": 11
+    },
+    {
+      "id": "8df16d0eb4eb",
+      "title": "Malaysia scrutinizes data center “phantom demand” as planned capacity approaches 23 GW",
+      "url": "https://w.media/malaysia-scrutinizes-data-center-phantom-demand-as-planned-capacity-approaches-23-gw",
+      "date": "2026-12-14T08:02:14.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "The Malaysian government may soon claw back energy allocations from data center developers who have no confirmed customers as it tries to deal with an artificial intelligence boom straining power supplies and address concerns about overinvestment in the market. Chairman of the Malaysian Investment Development Authority (MIDA) and adviser to Prime Minister Anwar Ibrahim, Tengku […]",
+      "figures": [
+        "23 GW"
+      ],
+      "score": 11
+    },
+    {
+      "id": "14d243f43acc",
+      "title": "AWS and EDB agree on proposed 100 MW data center allocation in Singapore",
+      "url": "https://w.media/aws-and-edb-agree-on-proposed-100-mw-data-center-allocation-in-singapore",
+      "date": "2026-12-14T10:23:47.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Amazon Web Services (AWS) and the Singapore Economic Development Board (EDB), a government agency under the Ministry of Energy, Trade and Industry, have signed a memorandum of understanding (MoU) for the proposed allocation of an additional 100 MW for data center capacity in Singapore. According to a press release, the additional capacity is intended to […]",
+      "figures": [
+        "100 MW"
+      ],
+      "score": 10
+    },
+    {
+      "id": "bc7cd7c626d5",
+      "title": "PUCT signs off on 1.2GW AWS power deal at Vistra's Comanche Peak nuclear plant in Texas",
+      "url": "https://www.datacenterdynamics.com/en/news/puct-signs-off-on-12gw-aws-power-deal-at-vistras-comanche-peak-nuclear-plant-in-texas",
+      "date": "2026-12-14T15:09:13.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Set to power a planned AWS data center behind the meter",
+      "figures": [
+        "1.2GW"
+      ],
+      "score": 9
+    },
+    {
+      "id": "d3367f110d85",
+      "title": "CoreWeave proposes an AI data center on former Florida steel mill site",
+      "url": "https://w.media/coreweave-proposes-an-ai-data-center-on-former-florida-steel-mill-site",
+      "date": "2026-12-14T04:50:12.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "CoreWeave, an American cloud computing and neocloud company, has proposed building a 192.5 MW AI data center campus on a former steel mill site in Indiantown, Florida. The 146-acre development, known as Project Growler in local filings, would be located on the former Florida Steel mill property. Fontainebleau Digital, and Warfield 18 LLC, which owns […]",
+      "figures": [
+        "192.5 MW"
+      ],
+      "score": 8
+    },
+    {
+      "id": "94b4944a6560",
+      "title": "Soluna and Applied Digital close JV for Project Dorothy 3 data center in Texas",
+      "url": "https://www.datacenterdynamics.com/en/news/soluna-and-applied-digital-close-jv-for-project-dorothy-3-data-center-in-texas",
+      "date": "2026-12-14T16:50:24.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "ChronoScale signs a ten-year lease for capacity",
+      "figures": [],
+      "score": 7
+    },
+    {
+      "id": "df94c06f97dd",
+      "title": "Malaysia introduces new data center regulations including higher grid connection charges",
+      "url": "https://www.datacenterdynamics.com/en/news/malaysia-introduces-new-data-center-regulations-including-higher-grid-connection-charges",
+      "date": "2026-12-14T14:27:00.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Regulations also seek to prevent speculative projects from reserving data center capacity",
+      "figures": [],
+      "score": 7
+    },
+    {
+      "id": "cdf6f96292fa",
+      "title": "Black Box secures US$ 500 million project from large hyperscaler",
+      "url": "https://w.media/black-box-secures-us-500-million-project-from-large-hyperscaler",
+      "date": "2026-12-14T12:27:35.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Black Box Ltd., a global provider of digital infrastructure solutions, delivering network and system integration, managed services, and technology products, has announced that it has secured orders with a total value of over US$ 500 million (~₹5,000 crore) from one of the world’s largest hyperscalers for a major data center infrastructure project in the United […]",
+      "figures": [
+        "$ 500 million"
+      ],
+      "score": 7
+    },
+    {
+      "id": "f47a7f751b0d",
+      "title": "Five Questions To Ask Before You Put Gas Turbines Behind The Meter",
+      "url": "https://datacenterpost.com/five-questions-to-ask-before-you-put-gas-turbines-behind-the-meter",
+      "date": "2026-12-14T16:30:21.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR Grid connection waits for large data-center campuses now often exceed the time it takes to build the data hall. That is pushing developers toward on-site, behind-the-meter gas turbines. Projects succeed when they answer five questions before ordering a turbine. These questions cover fuel supply, turbine type, redundancy, permitting and operations. Behind-the-meter generation is a […] The post Five Questions To Ask Before You Put Gas Turbines Behind The Meter appeared first on Data Center POST .",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "7afd7bee92ff",
+      "title": "Data Centers Are Now On The Grid’s Front Line, So Their Backup Batteries Should Be Planned For The Worst Day",
+      "url": "https://datacenterpost.com/data-centers-are-now-on-the-grids-front-line-so-their-backup-batteries-should-be-planned-for-the-worst-day",
+      "date": "2026-12-14T16:00:02.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR Europe’s grids have recently failed in new ways: the Iberian cascade blackout (April 2025), a Berlin arson attack (January 2026) and a cyber attack on Poland’s grid (December 2025). Outages can no longer be assumed to be short, local or accidental. Data centers are now large enough to disturb the grid themselves. Nearly 4 […] The post Data Centers Are Now On The Grid’s Front Line, So Their Backup Batteries Should Be Planned For The Worst Day appeared first on Data Center POST .",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "1ed1f50ea95d",
+      "title": "Delivered Does Not Equal Protected: Rethinking Data Center Supply Chain Resilience",
+      "url": "https://datacenterpost.com/delivered-does-not-equal-protected-rethinking-data-center-supply-chain-resilience",
+      "date": "2026-12-14T14:00:16.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR Developers are ordering transformers, cooling units and other critical equipment early to beat long lead times. That equipment can then sit for months in staging areas or on construction sites that don’t yet have permanent security. Scarcity raises the risk. A Johns Hopkins study projects that up to 76% of US data center transformer […] The post Delivered Does Not Equal Protected: Rethinking Data Center Supply Chain Resilience appeared first on Data Center POST .",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "53082329bcfc",
+      "title": "Tee Up for a Purpose: The First Annual Nomad Hoʻohui Invitational Comes to Oʻahu",
+      "url": "https://datacenterpost.com/tee-up-for-a-purpose-the-first-annual-nomad-ho%ca%bbohui-invitational-comes-to-o%ca%bbahu",
+      "date": "2026-12-14T17:30:54.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR The inaugural Nomad Hoʻohui Invitational will take place January 15-16, 2027, at Kapolei Golf Club in Oʻahu, Hawaiʻi, coinciding with the opening days of PTC’27. The two-day golf tournament brings together digital infrastructure professionals to foster industry relationships, strengthen partnerships and support a shared charitable mission. All proceeds will directly benefit the Nomad Futurist […] The post Tee Up for a Purpose: The First Annual Nomad Hoʻohui Invitational Comes to Oʻahu appeared first on Data Center POST .",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "630fca27def9",
+      "title": "Space compute for who?",
+      "url": "https://www.datacenterdynamics.com/en/analysis/space-compute-for-who",
+      "date": "2026-12-14T17:16:53.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Unpacking demand for the orbital data center revolution",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "71c5bd6ad4be",
+      "title": "Stack Infrastructure and OpenAI consider data center in Watford, UK",
+      "url": "https://www.datacenterdynamics.com/en/news/stack-infrastructure-and-openai-consider-data-center-in-watford-uk",
+      "date": "2026-12-14T16:50:12.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Stack lining up \"several billions\" in investment for project",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "2d589bd91015",
+      "title": "Republican senator proposes one-year moratorium on AI data centers",
+      "url": "https://www.datacenterdynamics.com/en/news/republican-senator-proposes-one-year-moratorium-on-ai-data-centers",
+      "date": "2026-12-14T16:47:19.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Unless they meet five stringent criteria",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "42816b7ff433",
+      "title": "GreenOak acquires Goldacre's data center development site in London - report",
+      "url": "https://www.datacenterdynamics.com/en/news/greenoak-acquires-goldacres-data-center-development-site-in-london-report",
+      "date": "2026-12-14T14:35:00.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Sunlife-owned investor moves into London's data center market",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "22e6edb65c2e",
+      "title": "EverWind taps Hypertec to build phase one of Point Tupper data center in Nova Scotia",
+      "url": "https://www.datacenterdynamics.com/en/news/everwind-taps-hypertec-to-build-phase-one-of-point-tupper-data-center-in-nova-scotia",
+      "date": "2026-12-14T14:02:04.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Works soon to commence",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "cbfefa273b6e",
+      "title": "A Practical Cloud Data Protection Checklist for Small Business",
+      "url": "https://datacenterpost.com/a-practical-cloud-data-protection-checklist-for-small-business",
+      "date": "2026-12-14T13:00:13.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR Small businesses don’t control the data center, but they do control three things: who can reach their data, what happens when it fails, and what the provider promised in writing. Start with the basics. Write down where each type of data lives, confirm in writing that it is encrypted both in transit and at […] The post A Practical Cloud Data Protection Checklist for Small Business appeared first on Data Center POST .",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "e18af9ae8ef3",
+      "title": "Why 2026 Became a Turning Point for Data Center Public Opinion",
+      "url": "https://www.datacenterknowledge.com/data-center-construction/why-2026-became-a-turning-point-for-data-center-public-opinion",
+      "date": "2026-12-14T10:00:00.000Z",
+      "publisher": "Data Center Knowledge",
+      "feed": "dck",
+      "kind": "trade",
+      "summary": "In 2026, public sentiment on data centers turned sharply negative as AI anxiety, energy-cost fears, and politics fueled growing local backlash.",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "66e848571e35",
+      "title": "UAE moves data center licensing to National Telecommunications Authority",
+      "url": "https://w.media/uae-moves-data-center-licensing-to-national-telecommunications-authority",
+      "date": "2026-12-14T09:59:57.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "The United Arab Emirates (UAE) government has issued a Federal Decree-Law amending certain provisions of the law regulating telecommunications in order to ensure greater cohesion across telecommunications, digital government, and data The Telecommunications and Digital Government Regulatory Authority has been renamed the National Telecommunications Authority. According to the Emirates News Agency, the authority’s mandate has […]",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "3f7c0e1f9363",
+      "title": "Fiber density in AI clusters: Why lanes and tiers drive network growth",
+      "url": "https://www.datacenterdynamics.com/en/whitepapers/fiber-density-in-ai-clusters-why-lanes-and-tiers-drive-network-growth",
+      "date": "2026-12-14T16:38:57.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "How AI clusters multiply fiber from the accelerator port to the campus, and how to plan for it",
+      "figures": [],
+      "score": 3
+    },
+    {
+      "id": "a538a0aa3898",
+      "title": "AI demand drives Ciena revenue growth, but $10.9bn backlog sees supply chain pressures mount",
+      "url": "https://www.datacenterdynamics.com/en/news/ai-demand-drives-ciena-revenue-growth-but-109bn-backlog-sees-supply-chain-pressures-mount",
+      "date": "2026-12-14T15:03:47.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Strong fiscal-year performance overshadowed by inventory write-downs and supply-demand imbalances",
+      "figures": [
+        "$10.9bn"
+      ],
+      "score": 3
+    },
+    {
+      "id": "bc70c7997661",
+      "title": "Etisalat to snap up 25% stake in Iraqi telco iQ Group",
+      "url": "https://www.datacenterdynamics.com/en/news/etisalat-to-snap-up-25-stake-in-iraqi-telco-iq-group",
+      "date": "2026-12-14T14:24:20.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "The UAE telco will pay $85m upfront as part of the agreement",
+      "figures": [
+        "$85m"
+      ],
+      "score": 3
+    }
+  ]
+}
