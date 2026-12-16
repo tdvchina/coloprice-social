@@ -1328,6 +1328,18 @@
     "dc-stories-09-google-15-billion": {
       "skipped": "not in content/queue",
       "at": "2026-12-15T15:34:55.284Z"
+    },
+    "dc-stories-18-nvl72-rack": {
+      "skipped": "not in content/queue",
+      "at": "2026-12-16T15:32:03.330Z"
+    },
+    "how-dc-work-36-heat-reuse": {
+      "skipped": "not in content/queue",
+      "at": "2026-12-16T15:32:03.330Z"
+    },
+    "dc-stories-19-ai-water-per-prompt": {
+      "skipped": "not in content/queue",
+      "at": "2026-12-16T15:32:03.330Z"
     }
   },
   "xq": {
