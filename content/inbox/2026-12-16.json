@@ -1,0 +1,563 @@
+{
+  "generated": "2026-12-16T02:29:09.675Z",
+  "windowHours": 72,
+  "feeds": [
+    {
+      "id": "aws",
+      "ok": true,
+      "items": 100,
+      "kept": 2
+    },
+    {
+      "id": "capacity",
+      "ok": true,
+      "items": 10,
+      "kept": 0
+    },
+    {
+      "id": "dcd",
+      "ok": true,
+      "items": 20,
+      "kept": 14
+    },
+    {
+      "id": "dcf",
+      "ok": true,
+      "items": 25,
+      "kept": 2
+    },
+    {
+      "id": "dck",
+      "ok": true,
+      "items": 50,
+      "kept": 4
+    },
+    {
+      "id": "dcpost",
+      "ok": true,
+      "items": 100,
+      "kept": 10
+    },
+    {
+      "id": "dcr",
+      "ok": true,
+      "items": 20,
+      "kept": 1
+    },
+    {
+      "id": "equinix",
+      "ok": true,
+      "items": 6,
+      "kept": 0
+    },
+    {
+      "id": "nextplatform",
+      "ok": true,
+      "items": 84,
+      "kept": 0
+    },
+    {
+      "id": "nvidia",
+      "ok": true,
+      "items": 20,
+      "kept": 0
+    },
+    {
+      "id": "register",
+      "ok": true,
+      "items": 50,
+      "kept": 0
+    },
+    {
+      "id": "sth",
+      "ok": true,
+      "items": 6,
+      "kept": 1
+    },
+    {
+      "id": "uptime",
+      "ok": true,
+      "items": 10,
+      "kept": 0
+    },
+    {
+      "id": "wmedia",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    }
+  ],
+  "items": [
+    {
+      "id": "98488453aa37",
+      "title": "Anthropic signs 15-year lease for all of Macquarie’s IC3 SuperWest data centre",
+      "url": "https://w.media/anthropic-signs-15-year-lease-for-all-of-macquaries-ic3-superwest-data-centre",
+      "date": "2026-12-15T12:03:45.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Macquarie Technology Group has signed a 15-year data centre lease with Anthropic, making the US AI company the sole tenant of its IC3 SuperWest facility in Sydney, in a deal expected to contribute approximately AU$230 million (about US$148m) in annual accounting EBITDA once fully operational. The contract covers the full capacity of the building, reported […]",
+      "figures": [
+        "$230 million",
+        "$148m"
+      ],
+      "score": 12
+    },
+    {
+      "id": "fb742c833a46",
+      "title": "Tokyo Tatemono joins CapitaLand on Osaka data center development",
+      "url": "https://www.datacenterdynamics.com/en/news/tokyo-tatemono-joins-capitaland-on-osaka-data-center-development",
+      "date": "2026-12-15T14:40:43.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "50MW project due live in 2029",
+      "figures": [
+        "50MW"
+      ],
+      "score": 10
+    },
+    {
+      "id": "59e586b11db6",
+      "title": "Bridge Data Centres and ITOCHU collaborate on DC development in Japan",
+      "url": "https://w.media/bridge-data-centres-and-itochu-collaborate-on-dc-development-in-japan",
+      "date": "2026-12-15T13:02:36.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Bridge Data Centres (BDC), a pan-Asia-Pacific digital infrastructure platform, has signed a Memorandum of Understanding (MoU) with ITOCHU Corporation (ITOCHU), a general trading firm in Japan, to jointly explore data center development and investment opportunities. BDC has been developing data centers across APAC for a decade, and in 2026, it surpassed 1 GW of capacity. The […]",
+      "figures": [
+        "1 GW"
+      ],
+      "score": 10
+    },
+    {
+      "id": "f2aabab6b696",
+      "title": "The One System Your Data Center Didn’t Make Redundant",
+      "url": "https://www.datacenterknowledge.com/colocation/the-one-system-your-data-center-didn-t-make-redundant",
+      "date": "2026-12-15T17:00:00.000Z",
+      "publisher": "Data Center Knowledge",
+      "feed": "dck",
+      "kind": "trade",
+      "summary": "Data centers plan for redundant power and cooling but often overlook in-building wireless, creating avoidable operational and leasing risks.",
+      "figures": [],
+      "score": 8
+    },
+    {
+      "id": "36a67a59e3be",
+      "title": "Omantel partners with Brookfield’s Radiant for 150MW data center in Salalah",
+      "url": "https://www.datacenterdynamics.com/en/news/omantel-partners-with-brookfields-radiant-for-150mw-data-center-in-salalah",
+      "date": "2026-12-15T15:00:17.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "First 50MW phase due live 2028",
+      "figures": [
+        "150MW",
+        "50MW"
+      ],
+      "score": 8
+    },
+    {
+      "id": "abdc7b13c4fe",
+      "title": "Glesys brings first 4MW live at Oulu data center, Finland",
+      "url": "https://www.datacenterdynamics.com/en/news/glesys-brings-first-4mw-live-at-oulu-data-center-finland",
+      "date": "2026-12-15T14:52:20.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Company brings capacity online at former Nokia site",
+      "figures": [
+        "4MW"
+      ],
+      "score": 8
+    },
+    {
+      "id": "738060a7c08d",
+      "title": "Taiwanese plastics company Formosa partners with Fubon for 80MW data center",
+      "url": "https://www.datacenterdynamics.com/en/news/taiwanese-plastics-company-formosa-partners-with-fubon-for-80mw-data-center",
+      "date": "2026-12-15T14:00:56.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Capacity to be deployed at Yilan plant",
+      "figures": [
+        "80MW"
+      ],
+      "score": 8
+    },
+    {
+      "id": "f6e380a9cbb9",
+      "title": "Equinix breaks ground on 24 MW IL5 data center in Istanbul",
+      "url": "https://w.media/equinix-breaks-ground-on-24-mw-il5-data-center-in-istanbul",
+      "date": "2026-12-15T11:06:14.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Global digital infrastructure and data center company Equinix, through its Türkiye subsidiary, has broken ground on a next-generation data center in Istanbul, expected to add 24 MW in a single phase, expanding the firm’s presence in the city. The project brings together several partners, including SERBAN, a Turkish engineering and construction firm; Turner Construction Company, […]",
+      "figures": [
+        "24 MW"
+      ],
+      "score": 8
+    },
+    {
+      "id": "0e1ce8608546",
+      "title": "Omantel leads consortium for AI data center development in Oman",
+      "url": "https://w.media/omantel-leads-consortium-for-ai-data-center-development-in-oman",
+      "date": "2026-12-15T05:09:54.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Omantel, a telecommunications and technology provider in the Sultanate of Oman, has announced a consortium to develop a 150 MW AI data center in Salalah, Dhofar Governorate. The consortium includes OQAE, a subsidiary of state-owned energy group OQ, and an Omani sovereign fund, while Radiant, an AI infrastructure company in Brookfield’s portfolio is envisaged as […]",
+      "figures": [
+        "150 MW"
+      ],
+      "score": 8
+    },
+    {
+      "id": "19b180f132ad",
+      "title": "As New Data Center Builds Slow Down, the GPUs Already Installed Matter More",
+      "url": "https://datacenterpost.com/as-new-data-center-builds-slow-down-the-gpus-already-installed-matter-more",
+      "date": "2026-12-15T20:00:51.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR New data center builds are slowing because of local opposition and moratorium plans, while demand still outstrips supply. Most capacity under construction is already preleased. That makes GPUs that are already installed, powered and connected the most valuable assets in the market, so utilization matters most. An idle GPU is lost compute. Four things […] The post As New Data Center Builds Slow Down, the GPUs Already Installed Matter More appeared first on Data Center POST .",
+      "figures": [],
+      "score": 7
+    },
+    {
+      "id": "09a3c81e0781",
+      "title": "Simplifying Team Access to Verification Messages with 2Fact.io",
+      "url": "https://datacenterpost.com/simplifying-team-access-to-verification-messages-with-2fact-io",
+      "date": "2026-12-15T18:00:26.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR A verification code sent to one employee’s phone can stall a team. 2Fact.io lets teams lease dedicated phone numbers in supported regions and view incoming 2FA messages in a shared online dashboard. Developers can also retrieve messages through an API or subscribe to webhook events, which ties message receipt into their own backend systems. […] The post Simplifying Team Access to Verification Messages with 2Fact.io appeared first on Data Center POST .",
+      "figures": [],
+      "score": 7
+    },
+    {
+      "id": "132fbcac535a",
+      "title": "AWS Direct Connect announces new location near Santiago, Chile",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-santiago-scala",
+      "date": "2026-12-15T17:00:00.000Z",
+      "publisher": "AWS What's New",
+      "feed": "aws",
+      "kind": "general",
+      "summary": "Today, AWS announced a new AWS Direct Connect location at the Scala Data Centers Huechuraba campus near Santiago, Chile. This is the second Direct Connect location in Chile. From this location, you can establish private, direct network access to all public AWS Regions (except those in China), AWS GovCloud (US) Regions, and AWS Local Zones. The site offers dedicated 10 Gbps and 100 Gbps connections, with MACsec encryption available. Direct Connect lets you establish a private, physical network connection between AWS and your data center, office, or colocation environment. These connections can ",
+      "figures": [],
+      "score": 7
+    },
+    {
+      "id": "960f4d28e000",
+      "title": "Corevex Digital launches to deploy prefabricated AI data centers at energized sites",
+      "url": "https://www.datacenterdynamics.com/en/news/corevex-digital-launches-to-deploy-prefabricated-ai-data-centers-at-energized-sites",
+      "date": "2026-12-15T13:00:48.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Claims model will circumvent interconnection bottlenecks",
+      "figures": [],
+      "score": 7
+    },
+    {
+      "id": "75ed281dc81e",
+      "title": "Applied Digital plans US$ 1.49 billion senior secured notes offering",
+      "url": "https://w.media/applied-digital-plans-us-1-49-billion-senior-secured-notes-offering",
+      "date": "2026-12-15T04:03:43.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Applied Digital, a U.S. based AI infrastructure company, plans to raise US$ 1.49 billion through a private offering of senior secured notes due 2031. The offering will be conducted by its subsidiary, APLD ComputeCo 4 LLC, to qualified institutional buyers under Rule 144A and non-U.S. investors under Regulation S of the Securities Act of 1933. […]",
+      "figures": [
+        "$ 1.49 billion"
+      ],
+      "score": 7
+    },
+    {
+      "id": "e47e7093e73d",
+      "title": "CoreWeave secures further $4.3 billion credit facility for GPU purchases",
+      "url": "https://www.datacenterdynamics.com/en/news/coreweave-secures-further-43-billion-credit-facility-for-gpu-purchases",
+      "date": "2026-12-15T14:20:37.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Adds to more than $14 billion already secured this year",
+      "figures": [
+        "$4.3 billion",
+        "$14 billion"
+      ],
+      "score": 6
+    },
+    {
+      "id": "da717bff9dc1",
+      "title": "Beyond the Megawatt: Three Considerations for AI Data Center Infrastructure",
+      "url": "https://datacenterpost.com/beyond-the-megawatt-three-considerations-for-ai-data-center-infrastructure",
+      "date": "2026-12-15T21:00:38.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR Rapidly growing AI workloads create intense cooling demands and dynamic loads, making it essential for operators to translate available power into usable computing capacity. Rather than starting from scratch, operators can adapt established technologies from sectors like power generation and aviation to address AI power and cooling needs. Coordinating power generation, distribution, cooling, and […] The post Beyond the Megawatt: Three Considerations for AI Data Center Infrastructure appeared first on Data Center POST .",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "ca0457629a3c",
+      "title": "Applied Digital CEO Wes Cummins on the Next Gigawatt",
+      "url": "https://www.datacenterfrontier.com/machine-learning/podcast/55425387/applied-digital-ceo-wes-cummins-on-the-next-gigawatt",
+      "date": "2026-12-15T20:26:14.000Z",
+      "publisher": "Data Center Frontier",
+      "feed": "dcf",
+      "kind": "trade",
+      "summary": "Applied Digital CEO Wes Cummins discusses how the company is speeding up tenant fit-out and why he thinks North Dakota could accommodate another gigawatt of data centers before two new power plants come online.",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "b959083f4a4c",
+      "title": "Data Center NDAs Lose Ground as Cities Push Back",
+      "url": "https://www.datacenterknowledge.com/regulations/data-center-ndas-lose-ground-as-cities-push-back",
+      "date": "2026-12-15T14:30:00.000Z",
+      "publisher": "Data Center Knowledge",
+      "feed": "dck",
+      "kind": "trade",
+      "summary": "Cities are demanding more transparency from data center developers as public pushback grows over water, power, noise, and secretive dealmaking.",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "b74623a8dee1",
+      "title": "Texas Firms Eye Data Center Upside Amid Cost Pressures",
+      "url": "https://www.datacenterknowledge.com/data-center-construction/texas-firms-eye-data-center-upside-amid-cost-pressures",
+      "date": "2026-12-15T10:00:00.000Z",
+      "publisher": "Data Center Knowledge",
+      "feed": "dck",
+      "kind": "trade",
+      "summary": "Texas businesses expect data center growth to boost demand, but power bottlenecks, labor shortages, and local infrastructure constraints will determine which projects move forward.",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "0676193654b2",
+      "title": "Phison Pascari X201P 15.36TB U.2 NVMe SSD Review",
+      "url": "https://www.servethehome.com/phison-pascari-x201p-15-36tb-u-2-nvme-ssd-review",
+      "date": "2026-12-15T23:00:35.000Z",
+      "publisher": "ServeTheHome",
+      "feed": "sth",
+      "kind": "general",
+      "summary": "Today, we are taking a look at Phison's latest-generation data center drive, the Pascari X201P. Based around Phison's X2 controller and SK hynix's V9 NAND, the drive delivers tremendous mixed-workload performance. The post Phison Pascari X201P 15.36TB U.2 NVMe SSD Review appeared first on ServeTheHome .",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "38327f0b63a4",
+      "title": "Energization Day Is a Handoff Problem: Keeping Lockout/Tagout and Permits Clear Between GC, Trades and Owner",
+      "url": "https://datacenterpost.com/energization-day-is-a-handoff-problem-keeping-lockout-tagout-and-permits-clear-between-gc-trades-and-owner",
+      "date": "2026-12-15T21:45:28.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR Name one owner for each energy source and each boundary between construction scope and owner-controlled equipment. Put that name on the lockout/tagout (LOTO) procedure and the permit. Re-confirm permits whenever scope, location or crew changes, and have the issuer walk the boundary. Every authorized worker should verify zero energy at the point of work, […] The post Energization Day Is a Handoff Problem: Keeping Lockout/Tagout and Permits Clear Between GC, Trades and Owner appeared first on Data Center POST .",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "f7e7560123ea",
+      "title": "Brightspeed files for Chapter 11 bankruptcy, secures $2.5bn restructuring loan",
+      "url": "https://www.datacenterdynamics.com/en/news/brightspeed-files-for-chapter-11-bankruptcy-secures-25bn-loan",
+      "date": "2026-12-15T18:38:00.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "The company says the funding will enable it to continue operating and fulfill fiber network builds",
+      "figures": [
+        "$2.5bn"
+      ],
+      "score": 4
+    },
+    {
+      "id": "03a6a6a192ec",
+      "title": "Visa to establish data center in France",
+      "url": "https://www.datacenterdynamics.com/en/news/visa-to-establish-data-center-in-france",
+      "date": "2026-12-15T16:42:39.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Will be home to the payment card services' European data center",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "6f62b09bb57b",
+      "title": "Sponsored: Grid or on-site? The AI infrastructure decision",
+      "url": "https://www.datacenterdynamics.com/en/opinions/grid-or-on-site-the-ai-infrastructure-decision",
+      "date": "2026-12-15T16:00:00.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "With grid interconnection timelines stretching past five years, the choice between waiting for utility capacity and generating your own has never carried higher stakes",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "54203ec5acc0",
+      "title": "atNorth explores using data centre waste heat to capture CO2",
+      "url": "https://datacentrereview.com/2026/12/atnorth-explores-using-data-centre-waste-heat-to-capture-co2",
+      "date": "2026-12-15T15:23:46.000Z",
+      "publisher": "Data Centre Review",
+      "feed": "dcr",
+      "kind": "trade",
+      "summary": "A study funded by atNorth will examine whether surplus heat from its upcoming Danish data centre could support a direct air capture facility.",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "dc442e59ef7c",
+      "title": "TCS piping in liquid-cooled AI data centers",
+      "url": "https://www.datacenterdynamics.com/en/whitepapers/tcs-piping-in-liquid-cooled-ai-data-centers",
+      "date": "2026-12-15T13:04:05.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Preventing contamination from design to mechanical hand-off",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "052cbadb0ccf",
+      "title": "The Cost of Overengineering: Balancing Future-Proofing and Speed in AI Data Center Design",
+      "url": "https://datacenterpost.com/the-cost-of-overengineering-balancing-future-proofing-and-speed-in-ai-data-center-design",
+      "date": "2026-12-15T13:00:04.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR AI hardware changes faster than data centers get built, and a typical project takes two to three years. Designs are often locked in long before the facility supports a real workload. Overengineering for every possible future can inflate capital costs, add complexity and lengthen lead times. It also delays the revenue a facility earns […] The post The Cost of Overengineering: Balancing Future-Proofing and Speed in AI Data Center Design appeared first on Data Center POST .",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "ed0926227e05",
+      "title": "Nscale and Ionic Digital briefly explored merger",
+      "url": "https://www.datacenterdynamics.com/en/news/nscale-and-ionic-digital-briefly-explored-merger",
+      "date": "2026-12-15T12:44:46.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Could have been a quick route to public markets for data center firm",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "a0e9a284125f",
+      "title": "etisalat group to buy into Iraqi telco iQ group for US$ 85 million",
+      "url": "https://w.media/etisalat-group-to-buy-into-iraqi-telco-iq-group-for-us-85-million",
+      "date": "2026-12-15T12:34:51.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Emirates Telecommunications Group Company PJSC (etisalat group), a major United Arab Emirates (UAE) telecommunications and technology group, has announced that it signed a binding agreement to acquire a 25 percent stake in iQ group, a telecommunications and digital infrastructure company based in Iraq. As etisalat group stated in a press release, the acquisition will take […]",
+      "figures": [
+        "$ 85 million",
+        "25 percent"
+      ],
+      "score": 4
+    },
+    {
+      "id": "9f2e06525265",
+      "title": "Sen. Hawley introduces bills to impose data center moratorium and restrict AI chip exports to China",
+      "url": "https://w.media/sen-hawley-introduces-bills-to-impose-data-center-moratorium-and-restrict-ai-chip-exports-to-china",
+      "date": "2026-12-15T06:27:43.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "U.S. Senator Joshua David Hawley has introduced two separate bills targeting artificial intelligence, one proposing a one year moratorium on AI data center construction and upgrades unless specific conditions are met, and the other seeking to restrict the export of AI technology to China. It is noteworthy that Hawley is a Republican. Data center expansion […]",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "648bea406983",
+      "title": "AWS Deadline Cloud now supports multi-region fleets",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-multi-region-fleets",
+      "date": "2026-12-15T17:00:00.000Z",
+      "publisher": "AWS What's New",
+      "feed": "aws",
+      "kind": "general",
+      "summary": "AWS Deadline Cloud now supports multi-region Service-Managed Fleets, allowing one fleet to run workers across multiple AWS Regions. Deadline Cloud is a fully managed service that helps teams run compute-intensive workloads for visual effects, animation, product design, simulation, and gaming. When a deadline moves up or a project grows, teams need to scale fast and get the compute they need, including in-demand CPU and GPU instance types. Multi-region fleets let your fleet draw on capacity across the AWS Regions you select, giving you the flexibility to handle peak demand periods and urgent pr",
+      "figures": [],
+      "score": 3
+    },
+    {
+      "id": "ff5a7d1892ed",
+      "title": "Digital Realty closes out $1.4bn for North America strategy with $600m APG investment",
+      "url": "https://www.datacenterdynamics.com/en/news/digital-realty-closes-out-14bn-for-north-america-strategy-with-600m-apg-investment",
+      "date": "2026-12-15T16:27:46.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Strategy provides exposure to stabilized North America portfolio",
+      "figures": [
+        "$1.4bn",
+        "$600m"
+      ],
+      "score": 3
+    },
+    {
+      "id": "993f88b3ef1e",
+      "title": "IBM targets $30bn in annual quantum revenue within a decade, with $5bn in orders expected by 2030",
+      "url": "https://www.datacenterdynamics.com/en/news/ibm-targeting-30bn-in-annual-quantum-revenue-within-a-decade-with-5bn-in-orders-expected-by-2030",
+      "date": "2026-12-15T15:03:00.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Plus some other recent quantum computing news",
+      "figures": [
+        "$30bn",
+        "$5bn"
+      ],
+      "score": 3
+    },
+    {
+      "id": "871938e2a370",
+      "title": "Equinix backs Amogy ammonia-to-power pilot project at Jurong Island in Singapore",
+      "url": "https://www.datacenterdynamics.com/en/news/equinix-backs-amogy-ammonia-to-power-pilot-project-at-jurong-island-in-singapore",
+      "date": "2026-12-15T13:20:34.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Will seek to demonstrate how ammonia can deliver end-to-end power generation",
+      "figures": [],
+      "score": 3
+    },
+    {
+      "id": "141fa0a947a8",
+      "title": "Medusa cable lands at Misrata, Libya, as buildout continues",
+      "url": "https://w.media/medusa-cable-lands-at-misrata-libya-as-buildout-continues",
+      "date": "2026-12-15T09:13:56.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "The Medusa Submarine Cable System, a new subsea cable aimed at connecting countries along the Mediterranean, Atlantic, and Red Sea coastlines, has announced that the cable has made landfall in Misrata, Libya. The landing was made possible through Medusa’s local partner, the Libyan International Telecom Company, an international telecommunications gateway and wholesale provider, with on-the-ground […]",
+      "figures": [],
+      "score": 3
+    },
+    {
+      "id": "8bb5e338bbca",
+      "title": "Broadcom posts record Q4 revenue driven by AI chip sales",
+      "url": "https://w.media/broadcom-posts-record-q4-revenue-driven-by-ai-chip-sales",
+      "date": "2026-12-15T08:44:18.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Broadcom Inc, a U.S. technology company, reported Q4 fiscal 2026 revenue of US$ 35.4 billion which is a 97 percent increase since 2025, driven by strong sales in AI semiconductors amid rising demand for artificial intelligence infrastructure. AI semiconductor revenue rose 245 percent year-over-year (YoY) to US$ 22.3 billion, accounting for a significant share of […]",
+      "figures": [
+        "$ 35.4 billion",
+        "97 percent",
+        "245 percent",
+        "$ 22.3 billion"
+      ],
+      "score": 3
+    }
+  ]
+}

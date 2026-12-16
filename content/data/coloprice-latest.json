@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T02:35:57.031Z",
+ "generated": "2026-12-16T02:29:10.066Z",
  "base": "https://coloprice.com",
  "mode": "remote",
  "license": "Coloprice data: CC BY 4.0 (own data). Read-only snapshot.",
@@ -10,36 +10,36 @@
    "citeAs": "Coloprice Colocation Price Index",
    "url": "https://coloprice.com/data/colocation-price-index.json",
    "page": "https://coloprice.com/index/",
-   "asOf": "2026-10-01",
-   "period": "H2 2025 – Q2 2026",
+   "asOf": "2026-12-15",
+   "period": "Q1 2026 – Q2 2026",
    "markets": [
     {
      "slug": "north-america",
      "name": "North America (avg)",
-     "wholesaleUsdKwMo": 196,
+     "wholesaleUsdKwMo": 205,
      "wholesaleRange": null,
      "retailRackUsdMo": [
       500,
       1500
      ],
-     "yoyPct": 6.5,
+     "yoyPct": null,
      "source": {
-      "label": "CBRE, North America Data Center Trends H2 2025",
-      "url": "https://www.cbre.com/insights/books/north-america-data-center-trends-h2-2025"
+      "label": "CBRE, North America Data Center Trends H1 2026 (27 Aug 2026), Fig. 3 — 250–500 kW average",
+      "url": "https://www.cbre.com/insights/books/north-america-data-center-trends-h1-2026"
      }
     },
     {
      "slug": "northern-virginia",
      "name": "Northern Virginia (Ashburn)",
-     "wholesaleUsdKwMo": 173,
+     "wholesaleUsdKwMo": 213,
      "wholesaleRange": [
-      160,
-      185
+      190,
+      235
      ],
      "retailRackUsdMo": null,
-     "yoyPct": 1.5,
+     "yoyPct": null,
      "source": {
-      "label": "CBRE, North America Data Center Trends H1 2026 (10MW+ blocks)",
+      "label": "CBRE, North America Data Center Trends H1 2026 (27 Aug 2026), Fig. 1 — 250–500 kW asking rates",
       "url": "https://www.cbre.com/insights/books/north-america-data-center-trends-h1-2026"
      }
     },
@@ -61,16 +61,16 @@
     {
      "slug": "chicago",
      "name": "Chicago",
-     "wholesaleUsdKwMo": 215,
+     "wholesaleUsdKwMo": 210,
      "wholesaleRange": [
-      200,
-      230
+      195,
+      225
      ],
      "retailRackUsdMo": null,
-     "yoyPct": 14.7,
+     "yoyPct": null,
      "source": {
-      "label": "CBRE, Global Data Center Trends 2026 (17 June 2026)",
-      "url": "https://www.cbre.com/insights/reports/global-data-center-trends-2026"
+      "label": "CBRE, North America Data Center Trends H1 2026 (27 Aug 2026), Fig. 1 — 250–500 kW asking rates",
+      "url": "https://www.cbre.com/insights/books/north-america-data-center-trends-h1-2026"
      }
     },
     {
@@ -92,7 +92,10 @@
      "slug": "tokyo",
      "name": "Tokyo",
      "wholesaleUsdKwMo": 280,
-     "wholesaleRange": null,
+     "wholesaleRange": [
+      190,
+      370
+     ],
      "retailRackUsdMo": null,
      "yoyPct": 0,
      "source": {
@@ -104,7 +107,10 @@
      "slug": "hong-kong",
      "name": "Hong Kong",
      "wholesaleUsdKwMo": 295,
-     "wholesaleRange": null,
+     "wholesaleRange": [
+      240,
+      350
+     ],
      "retailRackUsdMo": null,
      "yoyPct": null,
      "source": {
@@ -116,7 +122,10 @@
      "slug": "sydney",
      "name": "Sydney",
      "wholesaleUsdKwMo": 188,
-     "wholesaleRange": null,
+     "wholesaleRange": [
+      160,
+      215
+     ],
      "retailRackUsdMo": null,
      "yoyPct": 0,
      "source": {
@@ -348,13 +357,73 @@
       "label": "CBRE, North America Data Center Trends H1 2026 (27 Aug 2026), Fig. 1 — 250–500 kW asking rates",
       "url": "https://www.cbre.com/insights/books/north-america-data-center-trends-h1-2026"
      }
+    },
+    {
+     "slug": "austin-san-antonio",
+     "name": "Austin–San Antonio",
+     "wholesaleUsdKwMo": 173,
+     "wholesaleRange": [
+      160,
+      185
+     ],
+     "retailRackUsdMo": null,
+     "yoyPct": null,
+     "source": {
+      "label": "CBRE, North America Data Center Trends H1 2026 (27 Aug 2026), Fig. 2 — secondary markets, 250–500 kW",
+      "url": "https://www.cbre.com/insights/books/north-america-data-center-trends-h1-2026"
+     }
+    },
+    {
+     "slug": "minneapolis",
+     "name": "Minneapolis",
+     "wholesaleUsdKwMo": 170,
+     "wholesaleRange": [
+      165,
+      175
+     ],
+     "retailRackUsdMo": null,
+     "yoyPct": null,
+     "source": {
+      "label": "CBRE, North America Data Center Trends H1 2026 (27 Aug 2026), Fig. 2 — secondary markets, 250–500 kW",
+      "url": "https://www.cbre.com/insights/books/north-america-data-center-trends-h1-2026"
+     }
+    },
+    {
+     "slug": "seattle",
+     "name": "Seattle",
+     "wholesaleUsdKwMo": 165,
+     "wholesaleRange": [
+      155,
+      175
+     ],
+     "retailRackUsdMo": null,
+     "yoyPct": null,
+     "source": {
+      "label": "CBRE, North America Data Center Trends H1 2026 (27 Aug 2026), Fig. 2 — secondary markets, 250–500 kW",
+      "url": "https://www.cbre.com/insights/books/north-america-data-center-trends-h1-2026"
+     }
+    },
+    {
+     "slug": "central-washington",
+     "name": "Central Washington (Quincy)",
+     "wholesaleUsdKwMo": 165,
+     "wholesaleRange": [
+      155,
+      175
+     ],
+     "retailRackUsdMo": null,
+     "yoyPct": null,
+     "source": {
+      "label": "CBRE, North America Data Center Trends H1 2026 (27 Aug 2026), Fig. 2 — secondary markets, 250–500 kW",
+      "url": "https://www.cbre.com/insights/books/north-america-data-center-trends-h1-2026"
+     }
     }
    ],
    "facts": [
-    "North America (avg): wholesale $196/kW/month, +6.5% YoY (underlying source: CBRE, North America Data Center Trends H2 2025)",
-    "Northern Virginia (Ashburn): wholesale $173/kW/month, +1.5% YoY (underlying source: CBRE, North America Data Center Trends H1 2026 (10MW+ blocks))",
+    "North America (avg): wholesale $205/kW/month (underlying source: CBRE, North America Data Center Trends H1 2026 (27 Aug 2026), Fig. 3 — 250–500 kW average)",
+    "Northern Virginia (Ashburn): wholesale $213/kW/month (underlying source: CBRE, North America Data Center Trends H1 2026 (27 Aug 2026), Fig. 1 — 250–500 kW asking rates)",
     "Singapore: wholesale $403/kW/month (underlying source: CBRE, Global Data Center Trends 2026)",
-    "Chicago: wholesale $215/kW/month, +14.7% YoY (underlying source: CBRE, Global Data Center Trends 2026 (17 June 2026))",
+    "Chicago: wholesale $210/kW/month (underlying source: CBRE, North America Data Center Trends H1 2026 (27 Aug 2026), Fig. 1 — 250–500 kW asking rates)",
     "Frankfurt: wholesale $250/kW/month (underlying source: CBRE, Global Data Center Trends 2026 (17 June 2026))",
     "Tokyo: wholesale $280/kW/month, +0% YoY (underlying source: CBRE, Global Data Center Trends 2026 (17 June 2026))",
     "Hong Kong: wholesale $295/kW/month (underlying source: CBRE, Global Data Center Trends 2026 (17 June 2026))",
@@ -373,7 +442,11 @@
     "Atlanta: wholesale $193/kW/month, +2% YoY (underlying source: CBRE, North America Data Center Trends H1 2026 (27 Aug 2026), Fig. 1 — 250–500 kW asking rates)",
     "Silicon Valley: wholesale $238/kW/month (underlying source: CBRE, North America Data Center Trends H1 2026 (27 Aug 2026), Fig. 1 — 250–500 kW asking rates)",
     "Hillsboro (Portland): wholesale $205/kW/month (underlying source: CBRE, North America Data Center Trends H1 2026 (27 Aug 2026), Fig. 1 — 250–500 kW asking rates)",
-    "New York Tri-State: wholesale $213/kW/month (underlying source: CBRE, North America Data Center Trends H1 2026 (27 Aug 2026), Fig. 1 — 250–500 kW asking rates)"
+    "New York Tri-State: wholesale $213/kW/month (underlying source: CBRE, North America Data Center Trends H1 2026 (27 Aug 2026), Fig. 1 — 250–500 kW asking rates)",
+    "Austin–San Antonio: wholesale $173/kW/month (underlying source: CBRE, North America Data Center Trends H1 2026 (27 Aug 2026), Fig. 2 — secondary markets, 250–500 kW)",
+    "Minneapolis: wholesale $170/kW/month (underlying source: CBRE, North America Data Center Trends H1 2026 (27 Aug 2026), Fig. 2 — secondary markets, 250–500 kW)",
+    "Seattle: wholesale $165/kW/month (underlying source: CBRE, North America Data Center Trends H1 2026 (27 Aug 2026), Fig. 2 — secondary markets, 250–500 kW)",
+    "Central Washington (Quincy): wholesale $165/kW/month (underlying source: CBRE, North America Data Center Trends H1 2026 (27 Aug 2026), Fig. 2 — secondary markets, 250–500 kW)"
    ]
   },
   "gpu": {
@@ -1011,7 +1084,7 @@
   },
   "coloHistory": {
    "title": "Wholesale colocation price history",
-   "asOf": "2026-12-09",
+   "asOf": "2026-12-15",
    "url": "https://coloprice.com/api/history/colo-index.json",
    "format": [
     "date",
@@ -1057,8 +1130,8 @@
       196
      ],
      [
-      "2026-12-09",
-      196
+      "2026-12-15",
+      205
      ]
     ],
     "northern-virginia": [
@@ -1099,8 +1172,8 @@
       173
      ],
      [
-      "2026-12-09",
-      173
+      "2026-12-15",
+      213
      ]
     ],
     "singapore": [
@@ -1155,8 +1228,8 @@
       215
      ],
      [
-      "2026-12-09",
-      215
+      "2026-12-15",
+      210
      ]
     ],
     "frankfurt": [
@@ -1456,6 +1529,30 @@
       "2026-12-09",
       213
      ]
+    ],
+    "austin-san-antonio": [
+     [
+      "2026-12-15",
+      173
+     ]
+    ],
+    "minneapolis": [
+     [
+      "2026-12-15",
+      170
+     ]
+    ],
+    "seattle": [
+     [
+      "2026-12-15",
+      165
+     ]
+    ],
+    "central-washington": [
+     [
+      "2026-12-15",
+      165
+     ]
     ]
    }
   },
@@ -1464,20 +1561,20 @@
    "citeAs": "Coloprice pipeline tracker",
    "url": "https://coloprice.com/data/data-center-pipeline.csv",
    "page": "https://coloprice.com/pipeline/",
-   "asOf": "2026-12-15",
+   "asOf": "2026-12-16",
    "note": "Coloprice — Data Center Construction Pipeline · published capacity only · CC BY 4.0 · cite coloprice.com/pipeline/",
    "rows": [
     {
      "level": "total",
      "name": "World",
-     "projects": 646,
+     "projects": 647,
      "underConstructionMw": 56850,
      "announcedMw": 66725
     },
     {
      "level": "country",
      "name": "United States",
-     "projects": 196,
+     "projects": 197,
      "underConstructionMw": 36701,
      "announcedMw": 32943
     },
@@ -1964,7 +2061,7 @@
    "citeAs": "Coloprice M&A tracker",
    "url": "https://coloprice.com/data/transactions.csv",
    "page": "https://coloprice.com/transactions/",
-   "asOf": "2026-12-15",
+   "asOf": "2026-12-16",
    "deals": [
     {
      "target": "Aligned Data Centers",
@@ -2609,11 +2706,11 @@
    "url": "https://coloprice.com/data/operator-rankings.json",
    "page": "https://coloprice.com/companies/",
    "license": "CC BY 4.0 — free to use with a visible link to https://coloprice.com",
-   "asOf": "2026-12-14",
+   "asOf": "2026-12-15",
    "method": "Counts of facilities tracked in the Coloprice catalogue per operator (one company = one canonical name; joint ventures counted separately). MW = sum of published capacity only; mwCount = how many of the operator’s sites publish MW.",
    "totals": {
     "operators": 2337,
-    "facilities": 6210,
+    "facilities": 6211,
     "countries": 184
    },
    "global": {
@@ -3005,7 +3102,7 @@
       "name": "Google",
       "slug": "google",
       "page": "https://coloprice.com/providers/google/",
-      "facilities": 24,
+      "facilities": 25,
       "countries": 2,
       "mw": 2700,
       "mwCount": 1
@@ -3125,7 +3222,7 @@
    "byCountry": {
     "usa": {
      "countryName": "United States",
-     "facilities": 1365,
+     "facilities": 1366,
      "operatorsTotal": 345,
      "page": "https://coloprice.com/companies/usa/",
      "operators": [
@@ -7407,7 +7504,7 @@
     }
    },
    "facts": [
-    "Catalogue: 2337 operators, 6210 facilities in 184 countries (as of 2026-12-14)",
+    "Catalogue: 2337 operators, 6211 facilities in 184 countries (as of 2026-12-15)",
     "Largest by tracked facilities — #1 Equinix: 269 tracked facilities in 37 countries, 125 MW published (5 of 269 sites publish MW)",
     "Largest by tracked facilities — #2 Digital Realty: 231 tracked facilities in 29 countries, 290 MW published (13 of 231 sites publish MW)",
     "Largest by tracked facilities — #3 NTT Global Data Centers: 82 tracked facilities in 17 countries, 1,756 MW published (64 of 82 sites publish MW)",
@@ -7428,11 +7525,11 @@
     "Largest by published MW — #8 AirTrunk: 22 tracked facilities in 6 countries, 4,615 MW published (20 of 22 sites publish MW)",
     "Largest by published MW — #9 CDC Data Centres: 19 tracked facilities in 2 countries, 3,308 MW published (13 of 19 sites publish MW)",
     "Largest by published MW — #10 OpenAI (developer Octans GA LLC): 1 tracked facilities in 1 country, 3,210 MW published (1 of 1 sites publish MW)",
-    "United States (1365 facilities, top 5) — #1 Digital Realty: 78 tracked facilities in undefined countries, 91 MW published (7 of 78 sites publish MW)",
-    "United States (1365 facilities, top 5) — #2 Equinix: 76 tracked facilities in undefined countries",
-    "United States (1365 facilities, top 5) — #3 DataBank: 75 tracked facilities in undefined countries, 1,020 MW published (75 of 75 sites publish MW)",
-    "United States (1365 facilities, top 5) — #4 Flexential: 45 tracked facilities in undefined countries, 408 MW published (42 of 45 sites publish MW)",
-    "United States (1365 facilities, top 5) — #5 QTS Data Centers: 44 tracked facilities in undefined countries, 2,473 MW published (23 of 44 sites publish MW)",
+    "United States (1366 facilities, top 5) — #1 Digital Realty: 78 tracked facilities in undefined countries, 91 MW published (7 of 78 sites publish MW)",
+    "United States (1366 facilities, top 5) — #2 Equinix: 76 tracked facilities in undefined countries",
+    "United States (1366 facilities, top 5) — #3 DataBank: 75 tracked facilities in undefined countries, 1,020 MW published (75 of 75 sites publish MW)",
+    "United States (1366 facilities, top 5) — #4 Flexential: 45 tracked facilities in undefined countries, 408 MW published (42 of 45 sites publish MW)",
+    "United States (1366 facilities, top 5) — #5 QTS Data Centers: 44 tracked facilities in undefined countries, 2,473 MW published (23 of 44 sites publish MW)",
     "India (319 facilities, top 5) — #1 ST Telemedia Global Data Centres: 34 tracked facilities in undefined countries, 685 MW published (32 of 34 sites publish MW)",
     "India (319 facilities, top 5) — #2 Nxtra Data: 26 tracked facilities in undefined countries, 234 MW published (19 of 26 sites publish MW)",
     "India (319 facilities, top 5) — #3 NTT Global Data Centers: 20 tracked facilities in undefined countries, 301 MW published (14 of 20 sites publish MW)",
