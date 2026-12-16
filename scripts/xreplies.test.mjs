@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { queries, replyErrors, evalCalc, parseAnswer, digest, intentUrl, isPolitical } from './lib/xreplies.mjs';
+import { queries, parseTargets, groupOf, replyErrors, evalCalc, parseAnswer, digest, intentUrl, isPolitical } from './lib/xreplies.mjs';
 
 const facts = ['NVIDIA GB200: on-demand median $13.25/GPU-hr, 1-year contract $10.58'];
 const post = { id: '1', author: 'a', views: 120000, text: 'First batch of 550k GB200s goes online' };
@@ -28,4 +28,16 @@ test('answer parsing, politics filter, digest', () => {
   assert.equal(m.length, 2);
   m.forEach((t) => assert.ok(t.replace(/<[^>]+>/g, '').length < 4000));
 });
-test('search queries fit the 512-character limit', () => queries().forEach((x) => assert.ok(x.length <= 512, String(x.length))));
+test('search queries fit the 512-character limit', () => queries().forEach((x) => assert.ok(x.query.length <= 512, String(x.query.length))));
+test('watched accounts come from the secret, bad input never echoes it', () => {
+  const t = parseTargets('{"client":["@Acme_1"],"partner":["Beta"],"other":["zzz"]}');
+  assert.deepEqual(t, { client: ['Acme_1'], partner: ['Beta'] });
+  assert.equal(queries(t).length, 4);
+  assert.match(queries(t)[0].query, /^\(from:Acme_1\) lang:en/);
+  assert.equal(groupOf(t, 'acme_1'), 'client');
+  assert.equal(groupOf(t, 'nobody'), null);
+  assert.deepEqual(parseTargets(''), {});
+  assert.throws(() => parseTargets('{"client":["bad handle"]}'), (e) => !e.message.includes('bad handle"'));
+  assert.throws(() => parseTargets('{secret'), /^Error: X_TARGETS is not valid JSON$/);
+  assert.match(digest([{ ...ok, post: { ...post, group: 'client' } }])[0], /возможный клиент/);
+});

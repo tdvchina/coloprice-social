@@ -37,6 +37,7 @@ jobs:
           X_API_SECRET: ${{ secrets.X_API_SECRET }}
           X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
           X_ACCESS_SECRET: ${{ secrets.X_ACCESS_SECRET }}
+          X_TARGETS: ${{ secrets.X_TARGETS }}
         run: |
           node scripts/data-hooks.mjs || echo "using the committed price snapshot"
           node scripts/x-replies.mjs --fetch

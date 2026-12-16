@@ -25,7 +25,8 @@
     "replies": {
       "perDay": 10,
       "maxReads": 40,
-      "maxAgeHours": 24
+      "maxAgeHours": 24,
+      "watchedAgeHours": 48
     }
   },
   "carousels": false
