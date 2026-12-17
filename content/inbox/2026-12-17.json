@@ -1,0 +1,421 @@
+{
+  "generated": "2026-12-17T02:29:27.953Z",
+  "windowHours": 72,
+  "feeds": [
+    {
+      "id": "aws",
+      "ok": true,
+      "items": 100,
+      "kept": 2
+    },
+    {
+      "id": "capacity",
+      "ok": true,
+      "items": 10,
+      "kept": 0
+    },
+    {
+      "id": "dcd",
+      "ok": true,
+      "items": 20,
+      "kept": 14
+    },
+    {
+      "id": "dcf",
+      "ok": true,
+      "items": 25,
+      "kept": 3
+    },
+    {
+      "id": "dck",
+      "ok": true,
+      "items": 50,
+      "kept": 5
+    },
+    {
+      "id": "dcpost",
+      "ok": true,
+      "items": 100,
+      "kept": 11
+    },
+    {
+      "id": "dcr",
+      "ok": true,
+      "items": 20,
+      "kept": 3
+    },
+    {
+      "id": "equinix",
+      "ok": true,
+      "items": 6,
+      "kept": 0
+    },
+    {
+      "id": "nextplatform",
+      "ok": true,
+      "items": 84,
+      "kept": 0
+    },
+    {
+      "id": "nvidia",
+      "ok": true,
+      "items": 20,
+      "kept": 0
+    },
+    {
+      "id": "register",
+      "ok": true,
+      "items": 50,
+      "kept": 1
+    },
+    {
+      "id": "sth",
+      "ok": true,
+      "items": 6,
+      "kept": 1
+    },
+    {
+      "id": "uptime",
+      "ok": true,
+      "items": 10,
+      "kept": 0
+    },
+    {
+      "id": "wmedia",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    }
+  ],
+  "items": [
+    {
+      "id": "25ba98c2eda9",
+      "title": "Taiwanese chemical company plans to invest US$ 4.5 billion in an 80 MW AI data center",
+      "url": "https://w.media/title-formosa-plastics-group-plans-to-invest-us-4-5-billion-in-an-80-mw-ai-data-center",
+      "date": "2026-12-16T08:43:17.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Formosa Plastics Group (FPG), a private-sector petrochemical conglomerate based in Taiwan, plans to invest 30 billion yuan (US$ 4.5 billion) to develop an artificial intelligence data center (AIDC) in association with Fubon Financial Holdings. The 80 MW facility will be developed at its Longde plant in Yilan County, with operations targeted to begin by the […]",
+      "figures": [
+        "$ 4.5 billion",
+        "80 MW",
+        "30 billion"
+      ],
+      "score": 13
+    },
+    {
+      "id": "04b41317ef8a",
+      "title": "CDC commits AU$2.4m to national community partnerships",
+      "url": "https://w.media/cdc-commits-au2-4m-to-national-community-partnerships",
+      "date": "2026-12-17T02:25:15.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "CDC Data Centres (CDC) has committed A$2.4 million to national partnerships with Foodbank Australia and Greening Australia, funding food relief and habitat restoration as the data centre operator expands its community investment programme amid growing scrutiny of proposed developments. The investment will support food assistance for Australians experiencing hardship and a three-year programme to restore […]",
+      "figures": [
+        "$2.4m",
+        "$2.4 million"
+      ],
+      "score": 10
+    },
+    {
+      "id": "872407975bc4",
+      "title": "AirTrunk and European Energy progress 650 MW of proposed renewables",
+      "url": "https://w.media/airtrunk-and-european-energy-progress-650-mw-of-proposed-renewables",
+      "date": "2026-12-16T23:35:22.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "AirTrunk and European Energy Australia have signed an exclusivity agreement to progress 400MW of renewable generation and 250MW of battery storage in Victoria, with the proposed projects intended to support electricity demand at AirTrunk’s planned MEL3 data centre campus. The proposed arrangements would form part of AirTrunk’s broader Australian renewable energy procurement portfolio, as the […]",
+      "figures": [
+        "650 MW",
+        "400MW",
+        "250MW"
+      ],
+      "score": 10
+    },
+    {
+      "id": "cfb3ef126c27",
+      "title": "Anthropic signs 15-year lease for Macaquire data center in Sydney, Australia",
+      "url": "https://www.datacenterdynamics.com/en/news/anthropic-signs-15-year-lease-for-macaquire-data-center-in-sydney-australia",
+      "date": "2026-12-16T17:20:40.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Will be the sole tenant of IC3 SuperWest",
+      "figures": [],
+      "score": 9
+    },
+    {
+      "id": "9d007fdb65f3",
+      "title": "US DOE to provide up to $30m in funding to develop solid carbon fuel cell technology",
+      "url": "https://www.datacenterdynamics.com/en/news/us-doe-to-provide-up-to-30m-in-funding-to-develop-solid-carbon-fuel-cell-technology",
+      "date": "2026-12-16T16:06:46.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Could offer an alternative on-site power option for data centers",
+      "figures": [
+        "$30m"
+      ],
+      "score": 9
+    },
+    {
+      "id": "7967917ea30d",
+      "title": "Democrats want AI datacenters to pay for their power habit",
+      "url": "https://www.theregister.com/on-prem/2026/12/16/democrats-want-ai-datacenters-to-pay-for-their-power-habit/5317077",
+      "date": "2026-12-16T16:45:00.000Z",
+      "publisher": "The Register (On-Prem)",
+      "feed": "register",
+      "kind": "general",
+      "summary": "Sponsors say levy could raise $440B over a decade to support workers and families",
+      "figures": [
+        "$440B"
+      ],
+      "score": 8
+    },
+    {
+      "id": "c13c2e8f9002",
+      "title": "US DOE awards $19.1m in funding to advance AI-powered grid interconnection technologies",
+      "url": "https://www.datacenterdynamics.com/en/news/us-doe-awards-191m-in-funding-to-advance-ai-powered-grid-interconnection-technologies",
+      "date": "2026-12-16T15:34:49.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Funding recipients include GridCARE and Google-backed Tapestry",
+      "figures": [
+        "$19.1m"
+      ],
+      "score": 8
+    },
+    {
+      "id": "1fd8e93e469d",
+      "title": "GPU power management start-up Neuralwatt raises $7m in seed funding",
+      "url": "https://www.datacenterdynamics.com/en/news/gpu-power-management-start-up-neuralwatt-raises-7m-in-seed-funding",
+      "date": "2026-12-16T13:47:50.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Funding will support company's transition from pilot to full-stage deployment",
+      "figures": [
+        "$7m"
+      ],
+      "score": 8
+    },
+    {
+      "id": "4971176f41bb",
+      "title": "Equinix backs ammonia-to-power pilot for Singapore data centers",
+      "url": "https://w.media/equinix-backs-ammonia-to-power-pilot-for-singapore-data-centers",
+      "date": "2026-12-16T05:47:47.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Equinix, a global digital infrastructure company, is exploring low-carbon alternatives to meet growing electricity demand in Singapore by supporting a pilot project with Amogy, a clean energy company, to test ammonia-to-power technology. The project builds on Amogy’s existing ammonia-to-hydrogen collaboration at the Low-Carbon Technology Translational Testbed (LCT) on Jurong Island, hosted by the Agency for […]",
+      "figures": [],
+      "score": 7
+    },
+    {
+      "id": "6b7aa71cdc31",
+      "title": "The Evolving Role of Cable Landing Stations in Global Connectivity",
+      "url": "https://datacenterpost.com/the-evolving-role-of-cable-landing-stations-in-global-connectivity",
+      "date": "2026-12-16T17:06:55.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR Cable landing stations connect subsea cables to inland fiber, reaching key markets and keeping traffic flowing during outages. Site selection requires looking beyond the coast to check inland fiber routes, power, cooling, and customer demand. True network diversity relies on physically separate routes and multi-carrier access to avoid single points of failure. # # […] The post The Evolving Role of Cable Landing Stations in Global Connectivity appeared first on Data Center POST .",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "b90b12aacf80",
+      "title": "Europe’s Six-Year Grid Wait Pushes Data Centers Toward On-Site Power",
+      "url": "https://www.datacenterknowledge.com/energy-power-supply/europe-s-six-year-grid-wait-pushes-data-centers-toward-on-site-power",
+      "date": "2026-12-16T10:00:00.000Z",
+      "publisher": "Data Center Knowledge",
+      "feed": "dck",
+      "kind": "trade",
+      "summary": "Six-year grid connection waits are pushing European data center developers toward on-site power and phased construction, creating new infrastructure and operational challenges.",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "2371ecba5cb6",
+      "title": "Edge AI provider Perimeter Compute raises $41m in initial seed funding",
+      "url": "https://www.datacenterdynamics.com/en/news/edge-ai-provider-perimeter-compute-raises-41m-in-initial-seed-funding",
+      "date": "2026-12-16T17:40:26.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Round led by Prelude Ventures will fund deployment of capacity",
+      "figures": [
+        "$41m"
+      ],
+      "score": 4
+    },
+    {
+      "id": "a5e33a5b2eb9",
+      "title": "Renesas signs $525m agreement to acquire Japanese chip fab from Sharp",
+      "url": "https://www.datacenterdynamics.com/en/news/renesas-signs-525m-agreement-to-acquire-japanese-chip-fab-from-sharp",
+      "date": "2026-12-16T17:00:43.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Renesas will take over the site in early April 2027",
+      "figures": [
+        "$525m"
+      ],
+      "score": 4
+    },
+    {
+      "id": "55315d12df29",
+      "title": "UK's Norfolk and Norwich NHS Trust requests to keep data center on-site",
+      "url": "https://www.datacenterdynamics.com/en/news/uks-norfolk-and-norwich-nhs-trust-requests-to-keep-data-center-on-site",
+      "date": "2026-12-16T16:24:32.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Norfolk and Norwich University Hospital NHS Foundation Trust wants to remain on-prem",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "d93d63bc8477",
+      "title": "Sustainable procurement for resilient, low-carbon data centers",
+      "url": "https://www.datacenterdynamics.com/en/whitepapers/sustainable-procurement-for-resilient-low-carbon-data-centers",
+      "date": "2026-12-16T16:16:38.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "How lifecycle-driven purchasing strengthens resilience, lowers emissions, and reduces total cost of ownership",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "d011f28aa67f",
+      "title": "Nebius taps Neos Networks for multi-terabit connectivity to support UK AI expansion",
+      "url": "https://www.datacenterdynamics.com/en/news/nebius-taps-neos-networks-for-multi-terabit-connectivity-to-support-uk-ai-expansion",
+      "date": "2026-12-16T16:13:26.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Will support Nebius' deployment at Vantage Data Centers’ Newport campus in South Wales",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "4bef8fbef526",
+      "title": "From fragmented to federated: A new blueprint for scaling AI infrastructure",
+      "url": "https://www.datacenterdynamics.com/en/opinions/from-fragmented-to-federated-a-new-blueprint-for-scaling-ai-infrastructure",
+      "date": "2026-12-16T15:30:00.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Turning distributed capacity into a coordinated infrastructure platform",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "dcca513861d7",
+      "title": "Microsoft recruiting for carbon-free energy director",
+      "url": "https://www.datacenterdynamics.com/en/news/microsoft-recruiting-for-carbon-free-energy-director",
+      "date": "2026-12-16T12:19:18.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Will sit within the hyperscalers' cloud operations & innovation team",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "1469d0a7f2fc",
+      "title": "Who Is the AI Factory Really Being Built For?",
+      "url": "https://www.datacenterfrontier.com/frontier-computing/article/55425227/who-is-the-ai-factory-really-being-built-for",
+      "date": "2026-12-16T11:53:39.000Z",
+      "publisher": "Data Center Frontier",
+      "feed": "dcf",
+      "kind": "trade",
+      "summary": "The accelerating automation of AI research, unprecedented infrastructure commitments and emerging restrictions on frontier intelligence suggest the data center industry may be building for a fundamentally different source of demand than the one it has spent years describing.",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "d0c8550033cc",
+      "title": "Industry urges Gov to look ‘beyond hyperscale’ in UK’s AI infrastructure plans",
+      "url": "https://datacentrereview.com/2026/12/industry-urges-gov-to-look-beyond-hyperscale-in-uks-ai-infrastructure-plans-",
+      "date": "2026-12-16T11:20:37.000Z",
+      "publisher": "Data Centre Review",
+      "feed": "dcr",
+      "kind": "trade",
+      "summary": "As Andy Burnham prepares to unveil his ten-year plan for Britain, data centre operators are calling for greater recognition of smaller facilities.",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "9329a7e57c15",
+      "title": "atNorth explores carbon capture using surplus heat from Danish data center",
+      "url": "https://w.media/atnorth-explores-carbon-capture-using-surplus-heat-from-danish-data-center",
+      "date": "2026-12-16T10:30:15.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Data center operator atNorth is working with the University of Southern Denmark (SDU), Søren Jensen Engineering and Solar A/S to investigate whether surplus heat from its planned data center near Ølgod can be used to capture CO2 directly from the atmosphere. The project comes amid growing political attention in Denmark on the role of data […]",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "6a59cd870406",
+      "title": "The technology to cut AI’s freshwater use exists. Why isn’t it standard?",
+      "url": "https://datacentrereview.com/2026/12/the-technology-to-cut-ais-freshwater-use-exists-why-isnt-it-standard",
+      "date": "2026-12-16T08:00:00.000Z",
+      "publisher": "Data Centre Review",
+      "feed": "dcr",
+      "kind": "trade",
+      "summary": "Prakash Govindan examines the technologies available to reduce AI freshwater demand and the barriers to wider adoption in data centres.",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "babfa579153c",
+      "title": "Inwit's top shareholders launch $1.8bn buyout of Italian towerco",
+      "url": "https://www.datacenterdynamics.com/en/news/inwits-top-shareholders-launch-18bn-buyout-of-italian-towerco",
+      "date": "2026-12-16T16:51:31.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "As main shareholders look to take Italy's largest tower company private",
+      "figures": [
+        "$1.8bn"
+      ],
+      "score": 3
+    },
+    {
+      "id": "1c0b81b99234",
+      "title": "FCC approves Rocket Lab's $8bn deal to buy Iridium",
+      "url": "https://www.datacenterdynamics.com/en/news/fcc-approves-rocket-labs-8bn-deal-to-buy-iridium",
+      "date": "2026-12-16T16:35:04.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "The FCC's Space Bureau finds that the deal will serve the public",
+      "figures": [
+        "$8bn"
+      ],
+      "score": 3
+    },
+    {
+      "id": "1d0dc0b3cb14",
+      "title": "TSMC to invest $22.6bn in chip manufacturing hub in Brazos County, Texas",
+      "url": "https://www.datacenterdynamics.com/en/news/tsmc-to-invest-226bn-in-chip-manufacturing-hub-in-brazos-county-texas",
+      "date": "2026-12-16T16:23:44.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Company filed application last month",
+      "figures": [
+        "$22.6bn"
+      ],
+      "score": 3
+    }
+  ]
+}

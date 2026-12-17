@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T02:29:10.066Z",
+ "generated": "2026-12-17T02:29:29.476Z",
  "base": "https://coloprice.com",
  "mode": "remote",
  "license": "Coloprice data: CC BY 4.0 (own data). Read-only snapshot.",
@@ -54,7 +54,7 @@
      "retailRackUsdMo": null,
      "yoyPct": null,
      "source": {
-      "label": "CBRE, Global Data Center Trends 2026",
+      "label": "CBRE, Global Data Center Trends 2026 (17 June 2026)",
       "url": "https://www.cbre.com/insights/reports/global-data-center-trends-2026"
      }
     },
@@ -422,7 +422,7 @@
    "facts": [
     "North America (avg): wholesale $205/kW/month (underlying source: CBRE, North America Data Center Trends H1 2026 (27 Aug 2026), Fig. 3 — 250–500 kW average)",
     "Northern Virginia (Ashburn): wholesale $213/kW/month (underlying source: CBRE, North America Data Center Trends H1 2026 (27 Aug 2026), Fig. 1 — 250–500 kW asking rates)",
-    "Singapore: wholesale $403/kW/month (underlying source: CBRE, Global Data Center Trends 2026)",
+    "Singapore: wholesale $403/kW/month (underlying source: CBRE, Global Data Center Trends 2026 (17 June 2026))",
     "Chicago: wholesale $210/kW/month (underlying source: CBRE, North America Data Center Trends H1 2026 (27 Aug 2026), Fig. 1 — 250–500 kW asking rates)",
     "Frankfurt: wholesale $250/kW/month (underlying source: CBRE, Global Data Center Trends 2026 (17 June 2026))",
     "Tokyo: wholesale $280/kW/month, +0% YoY (underlying source: CBRE, Global Data Center Trends 2026 (17 June 2026))",
@@ -454,7 +454,7 @@
    "citeAs": "Coloprice GPU Rental Price Index",
    "url": "https://coloprice.com/data/gpu-price-index.json",
    "page": "https://coloprice.com/gpu/",
-   "asOf": "2026-12-11",
+   "asOf": "2026-12-16",
    "gpus": [
     {
      "model": "NVIDIA GB200 (per GPU, NVL72)",
@@ -483,7 +483,7 @@
     {
      "model": "NVIDIA H200 (141GB)",
      "vramGb": 141,
-     "median": 4.62,
+     "median": 4.75,
      "min": 2.09,
      "max": 13.78,
      "contract1y": 3.4
@@ -491,7 +491,7 @@
     {
      "model": "NVIDIA H100 (80GB)",
      "vramGb": 80,
-     "median": 3.92,
+     "median": 3.57,
      "min": 1.3,
      "max": 12.29,
      "contract1y": 3.26
@@ -541,8 +541,8 @@
     "NVIDIA GB200 (per GPU, NVL72): on-demand median $13.25/GPU-hr, low $8, high $27.04, 1-year contract $10.58",
     "NVIDIA B200 (180GB): on-demand median $8.34/GPU-hr, low $2.99, high $16.11, 1-year contract n/a",
     "AMD MI355X (288GB): on-demand median $7/GPU-hr, low $5.99, high $8.6, 1-year contract $4.25",
-    "NVIDIA H200 (141GB): on-demand median $4.62/GPU-hr, low $2.09, high $13.78, 1-year contract $3.4",
-    "NVIDIA H100 (80GB): on-demand median $3.92/GPU-hr, low $1.3, high $12.29, 1-year contract $3.26",
+    "NVIDIA H200 (141GB): on-demand median $4.75/GPU-hr, low $2.09, high $13.78, 1-year contract $3.4",
+    "NVIDIA H100 (80GB): on-demand median $3.57/GPU-hr, low $1.3, high $12.29, 1-year contract $3.26",
     "AMD MI300X (192GB): on-demand median $2.99/GPU-hr, low $1.71, high $12, 1-year contract $1.91",
     "NVIDIA A100 (80GB): on-demand median $1.75/GPU-hr, low $0.53, high $5.07, 1-year contract $1.59",
     "NVIDIA L40S (48GB): on-demand median $1.53/GPU-hr, low $0.38, high $3.77, 1-year contract $1.09",
@@ -552,7 +552,7 @@
   },
   "gpuHistory": {
    "title": "GPU rental price history",
-   "asOf": "2026-12-11",
+   "asOf": "2026-12-16",
    "url": "https://coloprice.com/api/history/gpu-prices.json",
    "format": [
     "date",
@@ -642,8 +642,8 @@
       3.26
      ],
      [
-      "2026-12-11",
-      3.92,
+      "2026-12-16",
+      3.57,
       1.3,
       12.29,
       3.26
@@ -700,8 +700,8 @@
       3.4
      ],
      [
-      "2026-12-11",
-      4.62,
+      "2026-12-16",
+      4.75,
       2.09,
       13.78,
       3.4
@@ -795,7 +795,7 @@
       10.58
      ],
      [
-      "2026-12-09",
+      "2026-12-16",
       13.25,
       8,
       27.04,
@@ -846,7 +846,7 @@
       1.59
      ],
      [
-      "2026-12-09",
+      "2026-12-16",
       1.75,
       0.53,
       5.07,
@@ -890,7 +890,7 @@
       1.09
      ],
      [
-      "2026-12-09",
+      "2026-12-16",
       1.53,
       0.38,
       3.77,
@@ -941,7 +941,7 @@
       1.91
      ],
      [
-      "2026-12-09",
+      "2026-12-16",
       2.99,
       1.71,
       12,
@@ -985,7 +985,7 @@
       4.25
      ],
      [
-      "2026-12-09",
+      "2026-12-16",
       7,
       5.99,
       8.6,
@@ -1029,7 +1029,7 @@
       null
      ],
      [
-      "2026-12-09",
+      "2026-12-16",
       0.72,
       0.25,
       1.09,
@@ -1073,7 +1073,7 @@
       0.27
      ],
      [
-      "2026-12-09",
+      "2026-12-16",
       0.42,
       0.13,
       0.74,
@@ -1084,7 +1084,7 @@
   },
   "coloHistory": {
    "title": "Wholesale colocation price history",
-   "asOf": "2026-12-15",
+   "asOf": "2026-12-16",
    "url": "https://coloprice.com/api/history/colo-index.json",
    "format": [
     "date",
@@ -1210,7 +1210,7 @@
       403
      ],
      [
-      "2026-12-09",
+      "2026-12-16",
       403
      ]
     ],
@@ -1246,7 +1246,7 @@
       250
      ],
      [
-      "2026-12-09",
+      "2026-12-16",
       250
      ]
     ],
@@ -1264,7 +1264,7 @@
       280
      ],
      [
-      "2026-12-09",
+      "2026-12-16",
       280
      ]
     ],
@@ -1282,7 +1282,7 @@
       295
      ],
      [
-      "2026-12-09",
+      "2026-12-16",
       295
      ]
     ],
@@ -1300,7 +1300,7 @@
       188
      ],
      [
-      "2026-12-09",
+      "2026-12-16",
       188
      ]
     ],
@@ -1318,7 +1318,7 @@
       260
      ],
      [
-      "2026-12-09",
+      "2026-12-16",
       260
      ]
     ],
@@ -1336,7 +1336,7 @@
       200
      ],
      [
-      "2026-12-09",
+      "2026-12-16",
       200
      ]
     ],
@@ -1354,7 +1354,7 @@
       190
      ],
      [
-      "2026-12-09",
+      "2026-12-16",
       190
      ]
     ],
@@ -1372,7 +1372,7 @@
       160
      ],
      [
-      "2026-12-09",
+      "2026-12-16",
       160
      ]
     ],
@@ -1386,7 +1386,7 @@
       213
      ],
      [
-      "2026-12-09",
+      "2026-12-16",
       213
      ]
     ],
@@ -1400,7 +1400,7 @@
       180
      ],
      [
-      "2026-12-09",
+      "2026-12-16",
       180
      ]
     ],
@@ -1414,7 +1414,7 @@
       190
      ],
      [
-      "2026-12-09",
+      "2026-12-16",
       190
      ]
     ],
@@ -1428,7 +1428,7 @@
       173
      ],
      [
-      "2026-12-09",
+      "2026-12-16",
       173
      ]
     ],
@@ -1442,7 +1442,7 @@
       180
      ],
      [
-      "2026-12-09",
+      "2026-12-16",
       180
      ]
     ],
@@ -1456,7 +1456,7 @@
       213
      ],
      [
-      "2026-12-09",
+      "2026-12-16",
       213
      ]
     ],
@@ -1470,7 +1470,7 @@
       195
      ],
      [
-      "2026-12-09",
+      "2026-12-16",
       195
      ]
     ],
@@ -1484,7 +1484,7 @@
       193
      ],
      [
-      "2026-12-09",
+      "2026-12-16",
       193
      ]
     ],
@@ -1498,7 +1498,7 @@
       238
      ],
      [
-      "2026-12-09",
+      "2026-12-16",
       238
      ]
     ],
@@ -1512,7 +1512,7 @@
       205
      ],
      [
-      "2026-12-09",
+      "2026-12-16",
       205
      ]
     ],
@@ -1526,7 +1526,7 @@
       213
      ],
      [
-      "2026-12-09",
+      "2026-12-16",
       213
      ]
     ],
@@ -1561,7 +1561,7 @@
    "citeAs": "Coloprice pipeline tracker",
    "url": "https://coloprice.com/data/data-center-pipeline.csv",
    "page": "https://coloprice.com/pipeline/",
-   "asOf": "2026-12-16",
+   "asOf": "2026-12-17",
    "note": "Coloprice — Data Center Construction Pipeline · published capacity only · CC BY 4.0 · cite coloprice.com/pipeline/",
    "rows": [
     {
@@ -2061,7 +2061,7 @@
    "citeAs": "Coloprice M&A tracker",
    "url": "https://coloprice.com/data/transactions.csv",
    "page": "https://coloprice.com/transactions/",
-   "asOf": "2026-12-16",
+   "asOf": "2026-12-17",
    "deals": [
     {
      "target": "Aligned Data Centers",
@@ -2706,11 +2706,11 @@
    "url": "https://coloprice.com/data/operator-rankings.json",
    "page": "https://coloprice.com/companies/",
    "license": "CC BY 4.0 — free to use with a visible link to https://coloprice.com",
-   "asOf": "2026-12-15",
+   "asOf": "2026-12-16",
    "method": "Counts of facilities tracked in the Coloprice catalogue per operator (one company = one canonical name; joint ventures counted separately). MW = sum of published capacity only; mwCount = how many of the operator’s sites publish MW.",
    "totals": {
-    "operators": 2337,
-    "facilities": 6211,
+    "operators": 2338,
+    "facilities": 6216,
     "countries": 184
    },
    "global": {
@@ -2807,6 +2807,16 @@
      },
      {
       "rank": 10,
+      "name": "CyrusOne",
+      "slug": "cyrusone",
+      "page": "https://coloprice.com/providers/cyrusone/",
+      "facilities": 47,
+      "countries": 9,
+      "mw": 1752,
+      "mwCount": 47
+     },
+     {
+      "rank": 11,
       "name": "QTS Data Centers",
       "slug": "qts-data-centers",
       "page": "https://coloprice.com/providers/qts-data-centers/",
@@ -2814,16 +2824,6 @@
       "countries": 2,
       "mw": 2513,
       "mwCount": 25
-     },
-     {
-      "rank": 11,
-      "name": "CyrusOne",
-      "slug": "cyrusone",
-      "page": "https://coloprice.com/providers/cyrusone/",
-      "facilities": 46,
-      "countries": 9,
-      "mw": 1731,
-      "mwCount": 46
      },
      {
       "rank": 12,
@@ -3212,17 +3212,17 @@
       "name": "CyrusOne",
       "slug": "cyrusone",
       "page": "https://coloprice.com/providers/cyrusone/",
-      "facilities": 46,
+      "facilities": 47,
       "countries": 9,
-      "mw": 1731,
-      "mwCount": 46
+      "mw": 1752,
+      "mwCount": 47
      }
     ]
    },
    "byCountry": {
     "usa": {
      "countryName": "United States",
-     "facilities": 1366,
+     "facilities": 1367,
      "operatorsTotal": 345,
      "page": "https://coloprice.com/companies/usa/",
      "operators": [
@@ -6526,6 +6526,64 @@
       }
      ]
     },
+    "iraq": {
+     "countryName": "Iraq",
+     "facilities": 17,
+     "operatorsTotal": 13,
+     "page": "https://coloprice.com/companies/iraq/",
+     "operators": [
+      {
+       "rank": 1,
+       "name": "Asiacell",
+       "slug": "asiacell",
+       "page": "https://coloprice.com/providers/asiacell/",
+       "facilities": 4,
+       "mw": 0,
+       "mwCount": 0,
+       "cities": 3
+      },
+      {
+       "rank": 2,
+       "name": "International Smart Card QiCard",
+       "slug": "international-smart-card-qicard",
+       "page": "https://coloprice.com/providers/international-smart-card-qicard/",
+       "facilities": 2,
+       "mw": 0,
+       "mwCount": 0,
+       "cities": 2
+      },
+      {
+       "rank": 3,
+       "name": "T964",
+       "slug": "t964",
+       "page": "https://coloprice.com/providers/t964/",
+       "facilities": 1,
+       "mw": 12,
+       "mwCount": 1,
+       "cities": 1
+      },
+      {
+       "rank": 4,
+       "name": "C Bank",
+       "slug": "c-bank",
+       "page": "https://coloprice.com/providers/c-bank/",
+       "facilities": 1,
+       "mw": 0,
+       "mwCount": 0,
+       "cities": 1
+      },
+      {
+       "rank": 5,
+       "name": "Earthlink Telecommunications",
+       "slug": "earthlink-telecommunications",
+       "page": "https://coloprice.com/providers/earthlink-telecommunications/",
+       "facilities": 1,
+       "mw": 0,
+       "mwCount": 0,
+       "cities": 1
+      }
+     ]
+    },
     "lithuania": {
      "countryName": "Lithuania",
      "facilities": 17,
@@ -6639,64 +6697,6 @@
        "mw": 0,
        "mwCount": 0,
        "cities": 2
-      }
-     ]
-    },
-    "iraq": {
-     "countryName": "Iraq",
-     "facilities": 16,
-     "operatorsTotal": 12,
-     "page": "https://coloprice.com/companies/iraq/",
-     "operators": [
-      {
-       "rank": 1,
-       "name": "Asiacell",
-       "slug": "asiacell",
-       "page": "https://coloprice.com/providers/asiacell/",
-       "facilities": 4,
-       "mw": 0,
-       "mwCount": 0,
-       "cities": 3
-      },
-      {
-       "rank": 2,
-       "name": "International Smart Card QiCard",
-       "slug": "international-smart-card-qicard",
-       "page": "https://coloprice.com/providers/international-smart-card-qicard/",
-       "facilities": 2,
-       "mw": 0,
-       "mwCount": 0,
-       "cities": 2
-      },
-      {
-       "rank": 3,
-       "name": "T964",
-       "slug": "t964",
-       "page": "https://coloprice.com/providers/t964/",
-       "facilities": 1,
-       "mw": 12,
-       "mwCount": 1,
-       "cities": 1
-      },
-      {
-       "rank": 4,
-       "name": "C Bank",
-       "slug": "c-bank",
-       "page": "https://coloprice.com/providers/c-bank/",
-       "facilities": 1,
-       "mw": 0,
-       "mwCount": 0,
-       "cities": 1
-      },
-      {
-       "rank": 5,
-       "name": "Earthlink Telecommunications",
-       "slug": "earthlink-telecommunications",
-       "page": "https://coloprice.com/providers/earthlink-telecommunications/",
-       "facilities": 1,
-       "mw": 0,
-       "mwCount": 0,
-       "cities": 1
       }
      ]
     },
@@ -6816,6 +6816,64 @@
       }
      ]
     },
+    "panama": {
+     "countryName": "Panama",
+     "facilities": 15,
+     "operatorsTotal": 8,
+     "page": "https://coloprice.com/companies/panama/",
+     "operators": [
+      {
+       "rank": 1,
+       "name": "Tigo Panamá (Millicom)",
+       "slug": "tigo-panam-millicom",
+       "page": "https://coloprice.com/providers/tigo-panam-millicom/",
+       "facilities": 3,
+       "mw": 0,
+       "mwCount": 0,
+       "cities": 3
+      },
+      {
+       "rank": 2,
+       "name": "UFINET",
+       "slug": "ufinet",
+       "page": "https://coloprice.com/providers/ufinet/",
+       "facilities": 3,
+       "mw": 0,
+       "mwCount": 0,
+       "cities": 2
+      },
+      {
+       "rank": 3,
+       "name": "KIO Networks",
+       "slug": "kio-networks",
+       "page": "https://coloprice.com/providers/kio-networks/",
+       "facilities": 2,
+       "mw": 10,
+       "mwCount": 1,
+       "cities": 2
+      },
+      {
+       "rank": 4,
+       "name": "Cable & Wireless Panamá, S.A. (C&W Business)",
+       "slug": "cable-wireless-panam-s-a-c-w-business",
+       "page": "https://coloprice.com/providers/cable-wireless-panam-s-a-c-w-business/",
+       "facilities": 2,
+       "mw": 0,
+       "mwCount": 0,
+       "cities": 2
+      },
+      {
+       "rank": 5,
+       "name": "Cable Onda, S.A. (Tigo Panamá / Millicom)",
+       "slug": "cable-onda-s-a-tigo-panam-millicom",
+       "page": "https://coloprice.com/providers/cable-onda-s-a-tigo-panam-millicom/",
+       "facilities": 2,
+       "mw": 0,
+       "mwCount": 0,
+       "cities": 2
+      }
+     ]
+    },
     "azerbaijan": {
      "countryName": "Azerbaijan",
      "facilities": 14,
@@ -6871,64 +6929,6 @@
        "mw": 0,
        "mwCount": 0,
        "cities": 1
-      }
-     ]
-    },
-    "panama": {
-     "countryName": "Panama",
-     "facilities": 14,
-     "operatorsTotal": 7,
-     "page": "https://coloprice.com/companies/panama/",
-     "operators": [
-      {
-       "rank": 1,
-       "name": "Tigo Panamá (Millicom)",
-       "slug": "tigo-panam-millicom",
-       "page": "https://coloprice.com/providers/tigo-panam-millicom/",
-       "facilities": 3,
-       "mw": 0,
-       "mwCount": 0,
-       "cities": 3
-      },
-      {
-       "rank": 2,
-       "name": "UFINET",
-       "slug": "ufinet",
-       "page": "https://coloprice.com/providers/ufinet/",
-       "facilities": 3,
-       "mw": 0,
-       "mwCount": 0,
-       "cities": 2
-      },
-      {
-       "rank": 3,
-       "name": "KIO Networks",
-       "slug": "kio-networks",
-       "page": "https://coloprice.com/providers/kio-networks/",
-       "facilities": 2,
-       "mw": 10,
-       "mwCount": 1,
-       "cities": 2
-      },
-      {
-       "rank": 4,
-       "name": "Cable & Wireless Panamá, S.A. (C&W Business)",
-       "slug": "cable-wireless-panam-s-a-c-w-business",
-       "page": "https://coloprice.com/providers/cable-wireless-panam-s-a-c-w-business/",
-       "facilities": 2,
-       "mw": 0,
-       "mwCount": 0,
-       "cities": 2
-      },
-      {
-       "rank": 5,
-       "name": "Cable Onda, S.A. (Tigo Panamá / Millicom)",
-       "slug": "cable-onda-s-a-tigo-panam-millicom",
-       "page": "https://coloprice.com/providers/cable-onda-s-a-tigo-panam-millicom/",
-       "facilities": 2,
-       "mw": 0,
-       "mwCount": 0,
-       "cities": 2
       }
      ]
     },
@@ -7031,6 +7031,64 @@
        "name": "National Internet Data Center (NIDC)",
        "slug": "national-internet-data-center-nidc",
        "page": "https://coloprice.com/providers/national-internet-data-center-nidc/",
+       "facilities": 1,
+       "mw": 0,
+       "mwCount": 0,
+       "cities": 1
+      }
+     ]
+    },
+    "guatemala": {
+     "countryName": "Guatemala",
+     "facilities": 11,
+     "operatorsTotal": 8,
+     "page": "https://coloprice.com/companies/guatemala/",
+     "operators": [
+      {
+       "rank": 1,
+       "name": "Back Office Smart Solution, S.A. (BOSS)",
+       "slug": "back-office-smart-solution-s-a-boss",
+       "page": "https://coloprice.com/providers/back-office-smart-solution-s-a-boss/",
+       "facilities": 2,
+       "mw": 0,
+       "mwCount": 0,
+       "cities": 2
+      },
+      {
+       "rank": 2,
+       "name": "GBM de Guatemala, S.A.",
+       "slug": "gbm-de-guatemala-s-a",
+       "page": "https://coloprice.com/providers/gbm-de-guatemala-s-a/",
+       "facilities": 2,
+       "mw": 0,
+       "mwCount": 0,
+       "cities": 2
+      },
+      {
+       "rank": 3,
+       "name": "KIO Networks",
+       "slug": "kio-networks",
+       "page": "https://coloprice.com/providers/kio-networks/",
+       "facilities": 2,
+       "mw": 0,
+       "mwCount": 0,
+       "cities": 2
+      },
+      {
+       "rank": 4,
+       "name": "Emerging Networks Guatemala",
+       "slug": "emerging-networks-guatemala",
+       "page": "https://coloprice.com/providers/emerging-networks-guatemala/",
+       "facilities": 1,
+       "mw": 0,
+       "mwCount": 0,
+       "cities": 1
+      },
+      {
+       "rank": 5,
+       "name": "IFX Networks",
+       "slug": "ifx-networks",
+       "page": "https://coloprice.com/providers/ifx-networks/",
        "facilities": 1,
        "mw": 0,
        "mwCount": 0,
@@ -7386,64 +7444,6 @@
       }
      ]
     },
-    "guatemala": {
-     "countryName": "Guatemala",
-     "facilities": 10,
-     "operatorsTotal": 7,
-     "page": "https://coloprice.com/companies/guatemala/",
-     "operators": [
-      {
-       "rank": 1,
-       "name": "Back Office Smart Solution, S.A. (BOSS)",
-       "slug": "back-office-smart-solution-s-a-boss",
-       "page": "https://coloprice.com/providers/back-office-smart-solution-s-a-boss/",
-       "facilities": 2,
-       "mw": 0,
-       "mwCount": 0,
-       "cities": 2
-      },
-      {
-       "rank": 2,
-       "name": "GBM de Guatemala, S.A.",
-       "slug": "gbm-de-guatemala-s-a",
-       "page": "https://coloprice.com/providers/gbm-de-guatemala-s-a/",
-       "facilities": 2,
-       "mw": 0,
-       "mwCount": 0,
-       "cities": 2
-      },
-      {
-       "rank": 3,
-       "name": "KIO Networks",
-       "slug": "kio-networks",
-       "page": "https://coloprice.com/providers/kio-networks/",
-       "facilities": 2,
-       "mw": 0,
-       "mwCount": 0,
-       "cities": 2
-      },
-      {
-       "rank": 4,
-       "name": "Emerging Networks Guatemala",
-       "slug": "emerging-networks-guatemala",
-       "page": "https://coloprice.com/providers/emerging-networks-guatemala/",
-       "facilities": 1,
-       "mw": 0,
-       "mwCount": 0,
-       "cities": 1
-      },
-      {
-       "rank": 5,
-       "name": "IFX Networks",
-       "slug": "ifx-networks",
-       "page": "https://coloprice.com/providers/ifx-networks/",
-       "facilities": 1,
-       "mw": 0,
-       "mwCount": 0,
-       "cities": 1
-      }
-     ]
-    },
     "luxembourg": {
      "countryName": "Luxembourg",
      "facilities": 10,
@@ -7504,7 +7504,7 @@
     }
    },
    "facts": [
-    "Catalogue: 2337 operators, 6211 facilities in 184 countries (as of 2026-12-15)",
+    "Catalogue: 2338 operators, 6216 facilities in 184 countries (as of 2026-12-16)",
     "Largest by tracked facilities — #1 Equinix: 269 tracked facilities in 37 countries, 125 MW published (5 of 269 sites publish MW)",
     "Largest by tracked facilities — #2 Digital Realty: 231 tracked facilities in 29 countries, 290 MW published (13 of 231 sites publish MW)",
     "Largest by tracked facilities — #3 NTT Global Data Centers: 82 tracked facilities in 17 countries, 1,756 MW published (64 of 82 sites publish MW)",
@@ -7514,7 +7514,7 @@
     "Largest by tracked facilities — #7 Cologix: 49 tracked facilities in 2 countries, 124 MW published (8 of 49 sites publish MW)",
     "Largest by tracked facilities — #8 Iron Mountain: 48 tracked facilities in 7 countries, 1,000 MW published (44 of 48 sites publish MW)",
     "Largest by tracked facilities — #9 Colt DCS: 48 tracked facilities in 13 countries, 969 MW published (26 of 48 sites publish MW)",
-    "Largest by tracked facilities — #10 QTS Data Centers: 46 tracked facilities in 2 countries, 2,513 MW published (25 of 46 sites publish MW)",
+    "Largest by tracked facilities — #10 CyrusOne: 47 tracked facilities in 9 countries, 1,752 MW published (47 of 47 sites publish MW)",
     "Largest by published MW — #1 SB Energy (SoftBank): 2 tracked facilities in 1 country, 8,000 MW published (1 of 2 sites publish MW)",
     "Largest by published MW — #2 Meta Platforms: 4 tracked facilities in 2 countries, 7,000 MW published (3 of 4 sites publish MW)",
     "Largest by published MW — #3 Humain: 1 tracked facilities in 1 country, 6,000 MW published (1 of 1 sites publish MW)",
@@ -7525,11 +7525,11 @@
     "Largest by published MW — #8 AirTrunk: 22 tracked facilities in 6 countries, 4,615 MW published (20 of 22 sites publish MW)",
     "Largest by published MW — #9 CDC Data Centres: 19 tracked facilities in 2 countries, 3,308 MW published (13 of 19 sites publish MW)",
     "Largest by published MW — #10 OpenAI (developer Octans GA LLC): 1 tracked facilities in 1 country, 3,210 MW published (1 of 1 sites publish MW)",
-    "United States (1366 facilities, top 5) — #1 Digital Realty: 78 tracked facilities in undefined countries, 91 MW published (7 of 78 sites publish MW)",
-    "United States (1366 facilities, top 5) — #2 Equinix: 76 tracked facilities in undefined countries",
-    "United States (1366 facilities, top 5) — #3 DataBank: 75 tracked facilities in undefined countries, 1,020 MW published (75 of 75 sites publish MW)",
-    "United States (1366 facilities, top 5) — #4 Flexential: 45 tracked facilities in undefined countries, 408 MW published (42 of 45 sites publish MW)",
-    "United States (1366 facilities, top 5) — #5 QTS Data Centers: 44 tracked facilities in undefined countries, 2,473 MW published (23 of 44 sites publish MW)",
+    "United States (1367 facilities, top 5) — #1 Digital Realty: 78 tracked facilities in undefined countries, 91 MW published (7 of 78 sites publish MW)",
+    "United States (1367 facilities, top 5) — #2 Equinix: 76 tracked facilities in undefined countries",
+    "United States (1367 facilities, top 5) — #3 DataBank: 75 tracked facilities in undefined countries, 1,020 MW published (75 of 75 sites publish MW)",
+    "United States (1367 facilities, top 5) — #4 Flexential: 45 tracked facilities in undefined countries, 408 MW published (42 of 45 sites publish MW)",
+    "United States (1367 facilities, top 5) — #5 QTS Data Centers: 44 tracked facilities in undefined countries, 2,473 MW published (23 of 44 sites publish MW)",
     "India (319 facilities, top 5) — #1 ST Telemedia Global Data Centres: 34 tracked facilities in undefined countries, 685 MW published (32 of 34 sites publish MW)",
     "India (319 facilities, top 5) — #2 Nxtra Data: 26 tracked facilities in undefined countries, 234 MW published (19 of 26 sites publish MW)",
     "India (319 facilities, top 5) — #3 NTT Global Data Centers: 20 tracked facilities in undefined countries, 301 MW published (14 of 20 sites publish MW)",
@@ -7810,6 +7810,11 @@
     "Portugal (18 facilities, top 5) — #3 Start Campus (tenant: Nscale): 2 tracked facilities in undefined countries",
     "Portugal (18 facilities, top 5) — #4 MEO (Altice Portugal), formerly Portugal Telecom Data Center S.A.: 1 tracked facilities in undefined countries, 7 MW published (1 of 1 sites publish MW)",
     "Portugal (18 facilities, top 5) — #5 Templus: 1 tracked facilities in undefined countries, 2 MW published (1 of 1 sites publish MW)",
+    "Iraq (17 facilities, top 5) — #1 Asiacell: 4 tracked facilities in undefined countries",
+    "Iraq (17 facilities, top 5) — #2 International Smart Card QiCard: 2 tracked facilities in undefined countries",
+    "Iraq (17 facilities, top 5) — #3 T964: 1 tracked facilities in undefined countries, 12 MW published (1 of 1 sites publish MW)",
+    "Iraq (17 facilities, top 5) — #4 C Bank: 1 tracked facilities in undefined countries",
+    "Iraq (17 facilities, top 5) — #5 Earthlink Telecommunications: 1 tracked facilities in undefined countries",
     "Lithuania (17 facilities, top 5) — #1 Delska: 3 tracked facilities in undefined countries, 6 MW published (3 of 3 sites publish MW)",
     "Lithuania (17 facilities, top 5) — #2 Baltneta: 3 tracked facilities in undefined countries",
     "Lithuania (17 facilities, top 5) — #3 AB Lietuvos Radijo Ir Televizijos Centras (LRTC): 2 tracked facilities in undefined countries",
@@ -7820,11 +7825,6 @@
     "Ecuador (16 facilities, top 5) — #3 Corporación Nacional de Telecomunicaciones (CNT EP): 2 tracked facilities in undefined countries",
     "Ecuador (16 facilities, top 5) — #4 Grupo Bravco S.A. (TEUNO): 2 tracked facilities in undefined countries",
     "Ecuador (16 facilities, top 5) — #5 Telconet S.A.: 2 tracked facilities in undefined countries",
-    "Iraq (16 facilities, top 5) — #1 Asiacell: 4 tracked facilities in undefined countries",
-    "Iraq (16 facilities, top 5) — #2 International Smart Card QiCard: 2 tracked facilities in undefined countries",
-    "Iraq (16 facilities, top 5) — #3 T964: 1 tracked facilities in undefined countries, 12 MW published (1 of 1 sites publish MW)",
-    "Iraq (16 facilities, top 5) — #4 C Bank: 1 tracked facilities in undefined countries",
-    "Iraq (16 facilities, top 5) — #5 Earthlink Telecommunications: 1 tracked facilities in undefined countries",
     "Jordan (16 facilities, top 5) — #1 35D (Aqaba Digital Hub): 2 tracked facilities in undefined countries, 6 MW published (1 of 2 sites publish MW)",
     "Jordan (16 facilities, top 5) — #2 Al Mirnaah for Investment and Business Development: 2 tracked facilities in undefined countries",
     "Jordan (16 facilities, top 5) — #3 Orange Jordan: 2 tracked facilities in undefined countries",
@@ -7835,16 +7835,16 @@
     "Uzbekistan (16 facilities, top 5) — #3 DataVolt: 1 tracked facilities in undefined countries, 12 MW published (1 of 1 sites publish MW)",
     "Uzbekistan (16 facilities, top 5) — #4 East Telecom: 1 tracked facilities in undefined countries, 2 MW published (1 of 1 sites publish MW)",
     "Uzbekistan (16 facilities, top 5) — #5 COMNET: 1 tracked facilities in undefined countries",
+    "Panama (15 facilities, top 5) — #1 Tigo Panamá (Millicom): 3 tracked facilities in undefined countries",
+    "Panama (15 facilities, top 5) — #2 UFINET: 3 tracked facilities in undefined countries",
+    "Panama (15 facilities, top 5) — #3 KIO Networks: 2 tracked facilities in undefined countries, 10 MW published (1 of 2 sites publish MW)",
+    "Panama (15 facilities, top 5) — #4 Cable & Wireless Panamá, S.A. (C&W Business): 2 tracked facilities in undefined countries",
+    "Panama (15 facilities, top 5) — #5 Cable Onda, S.A. (Tigo Panamá / Millicom): 2 tracked facilities in undefined countries",
     "Azerbaijan (14 facilities, top 5) — #1 AzInTelecom: 5 tracked facilities in undefined countries",
     "Azerbaijan (14 facilities, top 5) — #2 Azerconnect LLC (NEQSOL Holding): 2 tracked facilities in undefined countries",
     "Azerbaijan (14 facilities, top 5) — #3 PASHA Technology LLC (PASHA Holding): 2 tracked facilities in undefined countries",
     "Azerbaijan (14 facilities, top 5) — #4 Azerfon: 1 tracked facilities in undefined countries",
     "Azerbaijan (14 facilities, top 5) — #5 Aztelekom: 1 tracked facilities in undefined countries",
-    "Panama (14 facilities, top 5) — #1 Tigo Panamá (Millicom): 3 tracked facilities in undefined countries",
-    "Panama (14 facilities, top 5) — #2 UFINET: 3 tracked facilities in undefined countries",
-    "Panama (14 facilities, top 5) — #3 KIO Networks: 2 tracked facilities in undefined countries, 10 MW published (1 of 2 sites publish MW)",
-    "Panama (14 facilities, top 5) — #4 Cable & Wireless Panamá, S.A. (C&W Business): 2 tracked facilities in undefined countries",
-    "Panama (14 facilities, top 5) — #5 Cable Onda, S.A. (Tigo Panamá / Millicom): 2 tracked facilities in undefined countries",
     "Qatar (13 facilities, leaders) — #1 MEEZA: 7 tracked facilities in undefined countries, 44 MW published (1 of 7 sites publish MW)",
     "Qatar (13 facilities, leaders) — #2 Syntys (Ooredoo Group): 2 tracked facilities in undefined countries, 25 MW published (2 of 2 sites publish MW)",
     "Qatar (13 facilities, leaders) — #3 Quantum Switch: 2 tracked facilities in undefined countries, 10 MW published (2 of 2 sites publish MW)",
@@ -7854,6 +7854,11 @@
     "Tanzania (13 facilities, top 5) — #3 Wingu Africa: 1 tracked facilities in undefined countries, 3 MW published (1 of 1 sites publish MW)",
     "Tanzania (13 facilities, top 5) — #4 DataLabs (T): 1 tracked facilities in undefined countries",
     "Tanzania (13 facilities, top 5) — #5 National Internet Data Center (NIDC): 1 tracked facilities in undefined countries",
+    "Guatemala (11 facilities, top 5) — #1 Back Office Smart Solution, S.A. (BOSS): 2 tracked facilities in undefined countries",
+    "Guatemala (11 facilities, top 5) — #2 GBM de Guatemala, S.A.: 2 tracked facilities in undefined countries",
+    "Guatemala (11 facilities, top 5) — #3 KIO Networks: 2 tracked facilities in undefined countries",
+    "Guatemala (11 facilities, top 5) — #4 Emerging Networks Guatemala: 1 tracked facilities in undefined countries",
+    "Guatemala (11 facilities, top 5) — #5 IFX Networks: 1 tracked facilities in undefined countries",
     "Iceland (11 facilities, top 5) — #1 atNorth: 3 tracked facilities in undefined countries, 136 MW published (3 of 3 sites publish MW)",
     "Iceland (11 facilities, top 5) — #2 Internet á Íslandi hf: 3 tracked facilities in undefined countries",
     "Iceland (11 facilities, top 5) — #3 Advania Ísland ehf.: 2 tracked facilities in undefined countries",
@@ -7884,11 +7889,6 @@
     "Dominican Republic (10 facilities, top 5) — #3 Banco Múltiple BHD, S. A.: 1 tracked facilities in undefined countries",
     "Dominican Republic (10 facilities, top 5) — #4 Banco Popular Dominicano: 1 tracked facilities in undefined countries",
     "Dominican Republic (10 facilities, top 5) — #5 CENTRIC MOBILITY (CEMO), S.R.L: 1 tracked facilities in undefined countries",
-    "Guatemala (10 facilities, top 5) — #1 Back Office Smart Solution, S.A. (BOSS): 2 tracked facilities in undefined countries",
-    "Guatemala (10 facilities, top 5) — #2 GBM de Guatemala, S.A.: 2 tracked facilities in undefined countries",
-    "Guatemala (10 facilities, top 5) — #3 KIO Networks: 2 tracked facilities in undefined countries",
-    "Guatemala (10 facilities, top 5) — #4 Emerging Networks Guatemala: 1 tracked facilities in undefined countries",
-    "Guatemala (10 facilities, top 5) — #5 IFX Networks: 1 tracked facilities in undefined countries",
     "Luxembourg (10 facilities, top 5) — #1 DEEP (POST Luxembourg Group): 3 tracked facilities in undefined countries",
     "Luxembourg (10 facilities, top 5) — #2 LuxConnect: 3 tracked facilities in undefined countries",
     "Luxembourg (10 facilities, top 5) — #3 POST Telecom: 2 tracked facilities in undefined countries",
