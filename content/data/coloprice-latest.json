@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T02:29:29.476Z",
+ "generated": "2026-12-18T02:29:05.538Z",
  "base": "https://coloprice.com",
  "mode": "remote",
  "license": "Coloprice data: CC BY 4.0 (own data). Read-only snapshot.",
@@ -1561,14 +1561,14 @@
    "citeAs": "Coloprice pipeline tracker",
    "url": "https://coloprice.com/data/data-center-pipeline.csv",
    "page": "https://coloprice.com/pipeline/",
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "note": "Coloprice — Data Center Construction Pipeline · published capacity only · CC BY 4.0 · cite coloprice.com/pipeline/",
    "rows": [
     {
      "level": "total",
      "name": "World",
-     "projects": 647,
-     "underConstructionMw": 56850,
+     "projects": 648,
+     "underConstructionMw": 56864,
      "announcedMw": 66725
     },
     {
@@ -1609,8 +1609,8 @@
     {
      "level": "country",
      "name": "Malaysia",
-     "projects": 32,
-     "underConstructionMw": 1492,
+     "projects": 33,
+     "underConstructionMw": 1506,
      "announcedMw": 1642
     },
     {
@@ -2061,7 +2061,7 @@
    "citeAs": "Coloprice M&A tracker",
    "url": "https://coloprice.com/data/transactions.csv",
    "page": "https://coloprice.com/transactions/",
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "deals": [
     {
      "target": "Aligned Data Centers",
@@ -2308,8 +2308,20 @@
    "citeAs": "Coloprice incident database",
    "url": "https://coloprice.com/data/data-center-incidents.csv",
    "page": "https://coloprice.com/incidents/",
-   "asOf": "2026-12-12",
+   "asOf": "2026-12-17",
    "recent": [
+    {
+     "date": "2026-12-13",
+     "title": "Azure Storage incident disrupts VMs and databases across dozens of regions",
+     "operator": "Microsoft Azure",
+     "location": "Global (multi-region)",
+     "cause": "",
+     "durationHours": null,
+     "source": {
+      "label": "",
+      "url": ""
+     }
+    },
     {
      "date": "2026-12-08",
      "title": "Bell wireless outage in Ontario and Manitoba traced to power issue at Toronto data centre",
@@ -2477,21 +2489,9 @@
       "label": "Help Net Security — AWS Middle East outage: permanent data loss in Bahrain, UAE",
       "url": "https://www.helpnetsecurity.com/2026/09/17/aws-middle-east-outage-permanent-data-loss-bahrain-uae/"
      }
-    },
-    {
-     "date": "2026-09-03",
-     "title": "xAI Memphis compute center outage cascades into simultaneous ChatGPT, Claude and Grok disruptions",
-     "operator": "xAI / OpenAI / Anthropic",
-     "location": "Memphis, Tennessee, USA (xAI compute center), plus OpenAI and Anthropic serving infrastructure",
-     "cause": "",
-     "durationHours": null,
-     "source": {
-      "label": "The Register — ChatGPT, Claude, and Grok all had outages at the same time",
-      "url": "https://www.theregister.com/ai-and-ml/2026/09/03/chatgpt-claude-and-grok-all-had-outages-at-the-same-time/5294322"
-     }
     }
    ],
-   "total": 144
+   "total": 145
   },
   "capacityWatch": {
    "title": "Coloprice Capacity Watch (public MW statements)",
@@ -2706,11 +2706,11 @@
    "url": "https://coloprice.com/data/operator-rankings.json",
    "page": "https://coloprice.com/companies/",
    "license": "CC BY 4.0 — free to use with a visible link to https://coloprice.com",
-   "asOf": "2026-12-16",
+   "asOf": "2026-12-17",
    "method": "Counts of facilities tracked in the Coloprice catalogue per operator (one company = one canonical name; joint ventures counted separately). MW = sum of published capacity only; mwCount = how many of the operator’s sites publish MW.",
    "totals": {
     "operators": 2338,
-    "facilities": 6216,
+    "facilities": 6217,
     "countries": 184
    },
    "global": {
@@ -2730,10 +2730,10 @@
       "name": "Digital Realty",
       "slug": "digital-realty",
       "page": "https://coloprice.com/providers/digital-realty/",
-      "facilities": 231,
+      "facilities": 232,
       "countries": 29,
-      "mw": 290,
-      "mwCount": 13
+      "mw": 304,
+      "mwCount": 14
      },
      {
       "rank": 3,
@@ -4034,7 +4034,7 @@
     },
     "malaysia": {
      "countryName": "Malaysia",
-     "facilities": 93,
+     "facilities": 94,
      "operatorsTotal": 45,
      "page": "https://coloprice.com/companies/malaysia/",
      "operators": [
@@ -6476,6 +6476,16 @@
      "operators": [
       {
        "rank": 1,
+       "name": "Start Campus (tenant: Nscale)",
+       "slug": "start-campus-tenant-nscale",
+       "page": "https://coloprice.com/providers/start-campus-tenant-nscale/",
+       "facilities": 2,
+       "mw": 38,
+       "mwCount": 1,
+       "cities": 2
+      },
+      {
+       "rank": 2,
        "name": "AtlasEdge",
        "slug": "atlasedge",
        "page": "https://coloprice.com/providers/atlasedge/",
@@ -6485,7 +6495,7 @@
        "cities": 1
       },
       {
-       "rank": 2,
+       "rank": 3,
        "name": "Equinix",
        "slug": "equinix",
        "page": "https://coloprice.com/providers/equinix/",
@@ -6493,16 +6503,6 @@
        "mw": 0,
        "mwCount": 0,
        "cities": 1
-      },
-      {
-       "rank": 3,
-       "name": "Start Campus (tenant: Nscale)",
-       "slug": "start-campus-tenant-nscale",
-       "page": "https://coloprice.com/providers/start-campus-tenant-nscale/",
-       "facilities": 2,
-       "mw": 0,
-       "mwCount": 0,
-       "cities": 2
       },
       {
        "rank": 4,
@@ -7504,9 +7504,9 @@
     }
    },
    "facts": [
-    "Catalogue: 2338 operators, 6216 facilities in 184 countries (as of 2026-12-16)",
+    "Catalogue: 2338 operators, 6217 facilities in 184 countries (as of 2026-12-17)",
     "Largest by tracked facilities — #1 Equinix: 269 tracked facilities in 37 countries, 125 MW published (5 of 269 sites publish MW)",
-    "Largest by tracked facilities — #2 Digital Realty: 231 tracked facilities in 29 countries, 290 MW published (13 of 231 sites publish MW)",
+    "Largest by tracked facilities — #2 Digital Realty: 232 tracked facilities in 29 countries, 304 MW published (14 of 232 sites publish MW)",
     "Largest by tracked facilities — #3 NTT Global Data Centers: 82 tracked facilities in 17 countries, 1,756 MW published (64 of 82 sites publish MW)",
     "Largest by tracked facilities — #4 DataBank: 76 tracked facilities in 2 countries, 1,023 MW published (76 of 76 sites publish MW)",
     "Largest by tracked facilities — #5 EdgeConneX: 56 tracked facilities in 16 countries, 575 MW published (26 of 56 sites publish MW)",
@@ -7595,11 +7595,11 @@
     "Spain (95 facilities, top 5) — #3 Equinix: 6 tracked facilities in undefined countries",
     "Spain (95 facilities, top 5) — #4 Digital Realty: 5 tracked facilities in undefined countries",
     "Spain (95 facilities, top 5) — #5 NextStream: 4 tracked facilities in undefined countries, 134 MW published (4 of 4 sites publish MW)",
-    "Malaysia (93 facilities, top 5) — #1 AIMS Data Centre: 7 tracked facilities in undefined countries, 228 MW published (4 of 7 sites publish MW)",
-    "Malaysia (93 facilities, top 5) — #2 Open DC: 5 tracked facilities in undefined countries, 5 MW published (2 of 5 sites publish MW)",
-    "Malaysia (93 facilities, top 5) — #3 Bridge Data Centres: 5 tracked facilities in undefined countries",
-    "Malaysia (93 facilities, top 5) — #4 Google: 5 tracked facilities in undefined countries",
-    "Malaysia (93 facilities, top 5) — #5 Vantage Data Centers: 4 tracked facilities in undefined countries, 587 MW published (3 of 4 sites publish MW)",
+    "Malaysia (94 facilities, top 5) — #1 AIMS Data Centre: 7 tracked facilities in undefined countries, 228 MW published (4 of 7 sites publish MW)",
+    "Malaysia (94 facilities, top 5) — #2 Open DC: 5 tracked facilities in undefined countries, 5 MW published (2 of 5 sites publish MW)",
+    "Malaysia (94 facilities, top 5) — #3 Bridge Data Centres: 5 tracked facilities in undefined countries",
+    "Malaysia (94 facilities, top 5) — #4 Google: 5 tracked facilities in undefined countries",
+    "Malaysia (94 facilities, top 5) — #5 Vantage Data Centers: 4 tracked facilities in undefined countries, 587 MW published (3 of 4 sites publish MW)",
     "Poland (83 facilities, top 5) — #1 Orange Polska: 15 tracked facilities in undefined countries, 8 MW published (1 of 15 sites publish MW)",
     "Poland (83 facilities, top 5) — #2 Netia: 8 tracked facilities in undefined countries",
     "Poland (83 facilities, top 5) — #3 Atman: 5 tracked facilities in undefined countries, 32 MW published (3 of 5 sites publish MW)",
@@ -7805,9 +7805,9 @@
     "Costa Rica (18 facilities, top 5) — #3 ADN Datacenters (IFX Networks): 1 tracked facilities in undefined countries",
     "Costa Rica (18 facilities, top 5) — #4 Banco Nacional de Costa Rica: 1 tracked facilities in undefined countries",
     "Costa Rica (18 facilities, top 5) — #5 Banco Popular y de Desarrollo Comunal: 1 tracked facilities in undefined countries",
-    "Portugal (18 facilities, top 5) — #1 AtlasEdge: 2 tracked facilities in undefined countries, 21 MW published (2 of 2 sites publish MW)",
-    "Portugal (18 facilities, top 5) — #2 Equinix: 2 tracked facilities in undefined countries",
-    "Portugal (18 facilities, top 5) — #3 Start Campus (tenant: Nscale): 2 tracked facilities in undefined countries",
+    "Portugal (18 facilities, top 5) — #1 Start Campus (tenant: Nscale): 2 tracked facilities in undefined countries, 38 MW published (1 of 2 sites publish MW)",
+    "Portugal (18 facilities, top 5) — #2 AtlasEdge: 2 tracked facilities in undefined countries, 21 MW published (2 of 2 sites publish MW)",
+    "Portugal (18 facilities, top 5) — #3 Equinix: 2 tracked facilities in undefined countries",
     "Portugal (18 facilities, top 5) — #4 MEO (Altice Portugal), formerly Portugal Telecom Data Center S.A.: 1 tracked facilities in undefined countries, 7 MW published (1 of 1 sites publish MW)",
     "Portugal (18 facilities, top 5) — #5 Templus: 1 tracked facilities in undefined countries, 2 MW published (1 of 1 sites publish MW)",
     "Iraq (17 facilities, top 5) — #1 Asiacell: 4 tracked facilities in undefined countries",
