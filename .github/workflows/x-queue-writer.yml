@@ -3,8 +3,9 @@ name: X queue writer
 # Keeps content/x-queue.json (@coloprice native X posts, published by x-queue.yml) at least a
 # week ahead: when fewer than 7 fully filled days remain, Claude writes the next ~7 days
 # (07:30 core, 10:30 story, 20:30 Musk/Colossus, 23:30 core). Set up 12.12.2026 at Artem's
-# request ("все напоминания по контенту — в автоматические процессы"). Pause publishing with
-# "approved": false in content/x-queue.json; pause writing by disabling this workflow.
+# request ("все напоминания по контенту — в автоматические процессы"). Pause publishing AND
+# writing with "approved": false in content/x-queue.json. Do not disable this workflow for that:
+# it also tops up the Threads queue and sends the reels runway alert.
 on:
   schedule:
     - cron: '40 2 * * *' # 09:40 Asia/Bangkok daily
@@ -51,7 +52,8 @@ jobs:
           node scripts/data-hooks.mjs
 
       - name: Write posts with Claude
-        if: steps.runway.outputs.runway_days < 7 || inputs.force
+        # a paused queue (approved=false) is never topped up, not even with force
+        if: steps.runway.outputs.approved == 'true' && (steps.runway.outputs.runway_days < 7 || inputs.force)
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
         run: |

@@ -1,7 +1,7 @@
 // Runway of content/x-queue.json for the auto-writer (x-queue-writer.yml) and humans.
 //   node scripts/xqueue-status.mjs            # prints runway, last dates per slot, last 12 texts
 //   node scripts/xqueue-status.mjs --check    # + queueErrors → exit 1 on any error
-// GitHub output (when $GITHUB_OUTPUT is set): runway_days, last_date, next_date, errors
+// GitHub output (when $GITHUB_OUTPUT is set): runway_days, last_date, next_date, errors, approved
 import { readFileSync, appendFileSync } from 'node:fs';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -40,6 +40,6 @@ items.slice(-12).forEach((i) => console.log(`- ${i.id} [${i.series}/${i.format}]
 const errs = process.argv.includes('--check') ? queueErrors(q) : [];
 errs.forEach((e) => console.error('✗ ' + e));
 if (process.env.GITHUB_OUTPUT) {
-  appendFileSync(process.env.GITHUB_OUTPUT, `runway_days=${days}\nlast_date=${lastDate}\nnext_date=${next}\nerrors=${errs.length}\n`);
+  appendFileSync(process.env.GITHUB_OUTPUT, `runway_days=${days}\nlast_date=${lastDate}\nnext_date=${next}\nerrors=${errs.length}\napproved=${q.approved === true}\n`);
 }
 if (errs.length) process.exit(1);

@@ -1,6 +1,6 @@
 {
-  "_comment": "Native X posts for @coloprice, posted by scripts/publish-x.mjs --queue (workflow x-queue.yml). Source: research/social-viral-2026-12 (12.12.2026). Approved by Artem in chat on 12.12.2026 («Отлично давай»); set approved=false to pause everything, or approved:false on a single item to hold it. Slots are Asia/Bangkok. src = where each number comes from, note = how an estimate was computed.",
-  "approved": true,
+  "_comment": "Native X posts for @coloprice, posted by scripts/publish-x.mjs --queue (workflow x-queue.yml). Source: research/social-viral-2026-12 (12.12.2026). Approved by Artem in chat on 12.12.2026 («Отлично давай»); set approved=false to pause everything, or approved:false on a single item to hold it. PAUSED 20.12.2026 by Artem until 19.01.2027 (he posts by hand); approved=false also stops the X part of x-queue-writer.yml. Before switching back on, drop or rewrite the remaining items: their prices are from mid-December. Slots are Asia/Bangkok. src = where each number comes from, note = how an estimate was computed.",
+  "approved": false,
   "items": [
     {
       "id": "cp-d01-0730",
