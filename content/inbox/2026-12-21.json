@@ -1,0 +1,444 @@
+{
+  "generated": "2026-12-21T02:31:07.944Z",
+  "windowHours": 72,
+  "feeds": [
+    {
+      "id": "aws",
+      "ok": true,
+      "items": 100,
+      "kept": 3
+    },
+    {
+      "id": "capacity",
+      "ok": true,
+      "items": 10,
+      "kept": 0
+    },
+    {
+      "id": "dcd",
+      "ok": true,
+      "items": 20,
+      "kept": 15
+    },
+    {
+      "id": "dcf",
+      "ok": true,
+      "items": 25,
+      "kept": 1
+    },
+    {
+      "id": "dck",
+      "ok": true,
+      "items": 50,
+      "kept": 1
+    },
+    {
+      "id": "dcpost",
+      "ok": true,
+      "items": 100,
+      "kept": 1
+    },
+    {
+      "id": "dcr",
+      "ok": true,
+      "items": 20,
+      "kept": 2
+    },
+    {
+      "id": "equinix",
+      "ok": true,
+      "items": 6,
+      "kept": 0
+    },
+    {
+      "id": "nextplatform",
+      "ok": true,
+      "items": 85,
+      "kept": 0
+    },
+    {
+      "id": "nvidia",
+      "ok": true,
+      "items": 20,
+      "kept": 0
+    },
+    {
+      "id": "register",
+      "ok": true,
+      "items": 50,
+      "kept": 0
+    },
+    {
+      "id": "sth",
+      "ok": true,
+      "items": 6,
+      "kept": 0
+    },
+    {
+      "id": "uptime",
+      "ok": true,
+      "items": 10,
+      "kept": 0
+    },
+    {
+      "id": "wmedia",
+      "ok": true,
+      "items": 10,
+      "kept": 5
+    }
+  ],
+  "items": [
+    {
+      "id": "45b5deef9e1d",
+      "title": "Tract and X-energy partner to explore nuclear power for data centers",
+      "url": "https://w.media/tract-and-x-energy-partner-to-explore-nuclear-power-for-data-centers",
+      "date": "2026-12-18T08:35:53.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Tract, a data center land acquisition and development company, has signed a strategic partnership with X-energy, a nuclear reactor and fuel engineering company, to explore developing two small modular reactor (SMR) plants at Tract’s data center campuses in the western United States with a combined generating capacity of 1.92 GW. According to a press release, […]",
+      "figures": [
+        "1.92 GW"
+      ],
+      "score": 10
+    },
+    {
+      "id": "49e469920969",
+      "title": "AirTrunk commits AU$8m to Western Sydney electrical training centre",
+      "url": "https://w.media/airtrunk-commits-au8m-to-western-sydney-electrical-training-centre",
+      "date": "2026-12-20T23:48:08.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Australia’s AirTrunk is investing more than AU$8 million to establish an electrical training centre in Western Sydney, in partnership with NECA Training, as the data centre sector seeks to expand the pool of skilled workers needed to build and operate digital infrastructure. The AirTrunk Centre of Excellence is expected to provide more than 500 apprenticeship […]",
+      "figures": [
+        "$8m",
+        "$8 million"
+      ],
+      "score": 9
+    },
+    {
+      "id": "6e19858f2adf",
+      "title": "Power requirements for AI data center in Maritsa, Bulgaria, rise to 1.05GW",
+      "url": "https://www.datacenterdynamics.com/en/news/power-requirements-for-ai-data-center-in-maritsa-bulgaria-rise-to-105gw",
+      "date": "2026-12-18T14:38:59.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Named ‘Titan,’ the project is expected to be constructed in two phases",
+      "figures": [
+        "1.05GW"
+      ],
+      "score": 9
+    },
+    {
+      "id": "c3f5b229e092",
+      "title": "Carrier Connect leases data center in Toronto, Canada",
+      "url": "https://www.datacenterdynamics.com/en/news/carrier-connect-leases-data-center-in-toronto-canada",
+      "date": "2026-12-18T15:58:38.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Edge firm takes over 2.75MW facility in North York",
+      "figures": [
+        "2.75MW"
+      ],
+      "score": 8
+    },
+    {
+      "id": "17d9a78ddaf1",
+      "title": "Core Scientific Starts Work on Texas AI Data Center Campus for AMD",
+      "url": "https://www.datacenterfrontier.com/machine-learning/article/55421340/core-scientific-starts-work-on-texas-ai-data-center-campus-for-amd",
+      "date": "2026-12-18T13:40:53.000Z",
+      "publisher": "Data Center Frontier",
+      "feed": "dcf",
+      "kind": "trade",
+      "summary": "Core Scientific says ERCOT has approved 431 MW of planned load at its new Texas campus, where AMD has leased 110 MW of IT capacity. As it winds down bitcoin mining, the company is taking on more of the cost of building for AI.",
+      "figures": [
+        "431 MW",
+        "110 MW"
+      ],
+      "score": 8
+    },
+    {
+      "id": "50d61d0f82fb",
+      "title": "Google launches $850m data center in Uruguay",
+      "url": "https://www.datacenterdynamics.com/en/news/google-launches-850m-data-center-in-uruguay",
+      "date": "2026-12-18T14:51:14.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Construction began in 2024",
+      "figures": [
+        "$850m"
+      ],
+      "score": 7
+    },
+    {
+      "id": "fae90073f0e6",
+      "title": "Building a More Connected Pacific: Inside 1547’s Hawaiʻi Data Center Ecosystem",
+      "url": "https://datacenterpost.com/building-a-more-connected-pacific-inside-1547s-hawai%ca%bbi-data-center-ecosystem",
+      "date": "2026-12-18T08:45:05.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR 1547 runs two carrier-neutral colocation facilities on Oʻahu: DRFortress in Honolulu (acquired in 2025) and AlohaNAP in Kapolei. DRFortress is Hawaiʻi’s largest carrier-neutral data center and hosts DRFxchange, the state’s only commercial Internet Exchange. AlohaNAP sits minutes from submarine cable landing stations and became Hawaiʻi’s first AWS Direct Connect location in 2024. The two […] The post Building a More Connected Pacific: Inside 1547’s Hawaiʻi Data Center Ecosystem appeared first on Data Center POST .",
+      "figures": [],
+      "score": 7
+    },
+    {
+      "id": "d6c165c93dd1",
+      "title": "Indonesia's MettaDC partners with local real estate firm for two data center projects",
+      "url": "https://www.datacenterdynamics.com/en/news/indonesias-mettadc-partners-with-local-real-estate-firm-for-two-data-center-projects",
+      "date": "2026-12-18T16:29:24.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Operates partners with Trinland for projects in Karawang and Tangerang",
+      "figures": [],
+      "score": 6
+    },
+    {
+      "id": "c84be4318be6",
+      "title": "Gov't data centers launch in India and South Korea",
+      "url": "https://www.datacenterdynamics.com/en/news/govt-data-centers-launch-in-india-and-south-korea",
+      "date": "2026-12-18T16:27:36.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Haryana and Jeju get government-owned facilities",
+      "figures": [],
+      "score": 6
+    },
+    {
+      "id": "969b2338baee",
+      "title": "Nvidia begins to lay out terms for 'regional cloud providers'",
+      "url": "https://www.datacenterdynamics.com/en/news/nvidia-begins-to-lay-out-terms-for-regional-cloud-providers",
+      "date": "2026-12-18T16:11:37.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Chip company is planning to lease systems rather than sell Vera Rubin GPUs to providers",
+      "figures": [],
+      "score": 6
+    },
+    {
+      "id": "0c986080e5e4",
+      "title": "Converge lays out plan to turn its infrastructure into an AI platform",
+      "url": "https://w.media/converge-lays-out-plan-to-turn-its-infrastructure-into-an-ai-platform",
+      "date": "2026-12-18T07:39:42.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Converge ICT Solutions Inc., a telecommunications company in the Philippines, has said it is upgrading its national fiber network and expanding its domestic data center footprint to accelerate adoption of artificial intelligence in the country in order to make the Philippines more competitive in the global economy. This is the vision Dennis Anthony Uy, Converge […]",
+      "figures": [],
+      "score": 6
+    },
+    {
+      "id": "3705c2b7db8b",
+      "title": "Serial Achieva to develop AI data center in Japan",
+      "url": "https://w.media/serial-achieva-to-develop-ai-data-center-in-japan",
+      "date": "2026-12-18T06:05:57.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Serial Achieva Limited (Serial Achieva), a Malaysian based IT hardware distributor and technology infrastructure company and a subsidiary of Serial System Ltd, plans to develop an AI-focused data center on the former site of Okayama Prefectural Emi Commercial High School in Mimasaka, Okayama Prefecture, Chugoku region, Japan. The location agreement was signed between Serial Achieva […]",
+      "figures": [],
+      "score": 6
+    },
+    {
+      "id": "8bd86bc1f171",
+      "title": "Amazon EC2 G7 instances now available in AWS GovCloud (US-West) Region",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-govcloud-west",
+      "date": "2026-12-18T18:00:00.000Z",
+      "publisher": "AWS What's New",
+      "feed": "aws",
+      "kind": "general",
+      "summary": "Amazon Elastic Compute Cloud (Amazon EC2) G7 instances powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs are now available in AWS GovCloud (US-West) Region. G7 instances deliver up to 4.6x AI inference performance and up to 2.1 graphics performance compared to G6 instances. G7 instances also deliver faster performance for GPU-accelerated data analytics workloads. Customers can use G7 instances for deploying AI models for language translation, video and image analysis, speech recognition and recommender systems. They also accelerate graphics workloads such as creating and rendering r",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "9fb3b85721c5",
+      "title": "Amazon EC2 G7 instances now available in additional Regions",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-additional-regions",
+      "date": "2026-12-18T18:00:00.000Z",
+      "publisher": "AWS What's New",
+      "feed": "aws",
+      "kind": "general",
+      "summary": "Amazon Elastic Compute Cloud (Amazon EC2) G7 instances powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs are now available in AWS Israel (Tel Aviv), Asia Pacific (Seoul, Tokyo) and Canada (Central) Regions. G7 instances deliver up to 4.6x AI inference performance and up to 2.1 graphics performance compared to G6 instances. Customers can use G7 instances for deploying AI models for language translation, video and image analysis, speech recognition and recommender systems. They also accelerate graphics workloads such as creating and rendering real-time, cinematic-quality graphics and ",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "f3a9449aafdf",
+      "title": "ERCOT pushes Texas data center grid connection study results back to October 2027",
+      "url": "https://www.datacenterdynamics.com/en/news/ercot-pushes-texas-data-center-grid-connection-study-results-back-to-october-2027",
+      "date": "2026-12-18T15:06:38.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Expects to undertake the studies from April to October next year",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "52ef0c05afc1",
+      "title": "Data Center Power Planning: 5 Trends for 2027",
+      "url": "https://www.datacenterknowledge.com/energy-power-supply/data-center-power-planning-5-trends-for-2027",
+      "date": "2026-12-18T10:00:00.000Z",
+      "publisher": "Data Center Knowledge",
+      "feed": "dck",
+      "kind": "trade",
+      "summary": "Power constraints, AI growth, and utility delays are pushing data centers toward phased energization, on-site generation, and tighter utility coordination.",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "6bea39cfba54",
+      "title": "SageMaker AI Inference Recommendations adds numeric performance targets",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets",
+      "date": "2026-12-18T08:00:00.000Z",
+      "publisher": "AWS What's New",
+      "feed": "aws",
+      "kind": "general",
+      "summary": "Amazon SageMaker AI Generative AI Inference Recommendations now lets customers set numeric performance targets. Customers enter targets such as p90 end-to-end latency of 8,500 milliseconds or less, at least 20 requests per second, or at most $1.00 per million output tokens. SageMaker AI shows which benchmarked configurations meet the target and their costs. Teams deploying models to production have performance requirements, such as 90% of responses within 8.5 seconds. Previously, jobs optimized for cost, latency, or throughput without specific targets, so customers checked results manually Wit",
+      "figures": [
+        "$1.00 "
+      ],
+      "score": 5
+    },
+    {
+      "id": "04fb3dc4e33d",
+      "title": "Back to the future: Are we designing data centers for tomorrow or yesterday?",
+      "url": "https://www.datacenterdynamics.com/en/opinions/back-to-the-future-are-we-designing-data-centers-for-tomorrow-or-yesterday",
+      "date": "2026-12-20T12:00:49.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "A constant surprise",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "39973c833e15",
+      "title": "Iren launches cloud service in Canada",
+      "url": "https://www.datacenterdynamics.com/en/news/iren-launches-cloud-service-in-canada",
+      "date": "2026-12-18T16:19:39.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Iren's cloud platform is now live at its Mackenzie data center",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "aabef56557a6",
+      "title": "Unified telemetry strategy for data centers",
+      "url": "https://www.datacenterdynamics.com/en/whitepapers/unified-telemetry-strategy-for-data-centers",
+      "date": "2026-12-18T16:04:09.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Bringing BMS, EPMS, and DCIM data into one real-time layer",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "fe4ceee9cf87",
+      "title": "Locals warn about lack of impact assessment on planned Lombardy data center",
+      "url": "https://www.datacenterdynamics.com/en/news/locals-warn-about-lack-of-impact-assessment-on-planned-lombardy-data-center",
+      "date": "2026-12-18T15:51:30.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Mayor said talks are ongoing with the local health authority and other municipalities",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "4020750abe42",
+      "title": "Flatpack data centers can be built quickly, but running them well is harder",
+      "url": "https://www.datacenterdynamics.com/en/opinions/flatpack-data-centers-can-be-built-quickly-but-running-them-well-is-harder",
+      "date": "2026-12-18T14:59:42.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Constructing these data centers is only half the job",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "9480e5a951a6",
+      "title": "Town council in Memmingen, Germany, advances planning process for three new data centers",
+      "url": "https://www.datacenterdynamics.com/en/news/town-council-in-memmingen-germany-advances-planning-process-for-three-new-data-centers",
+      "date": "2026-12-18T14:35:25.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "The Bavarian town has approved a new development plan to accommodate the proposed facilities",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "8f6ab708607e",
+      "title": "What can data centre developers in the UK learn from the US midterm elections?",
+      "url": "https://datacentrereview.com/2026/12/what-can-data-centre-developers-in-the-uk-learn-from-the-us-midterm-elections",
+      "date": "2026-12-18T14:15:11.000Z",
+      "publisher": "Data Centre Review",
+      "feed": "dcr",
+      "kind": "trade",
+      "summary": "Could opposition to data centres in the US be a sign of things to come in the UK? Grayling’s Harry Gilham examines the lessons for developers.",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "2356be719ca8",
+      "title": "Burnham's 10-year plan backs UK data centres for sovereign AI",
+      "url": "https://datacentrereview.com/2026/12/burnhams-10-year-plan-backs-uk-data-centres-for-sovereign-ai",
+      "date": "2026-12-18T12:00:36.000Z",
+      "publisher": "Data Centre Review",
+      "feed": "dcr",
+      "kind": "trade",
+      "summary": "The Government's ten-year plan commits to securing domestic data centre capacity for sensitive AI workloads.",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "bbded5724194",
+      "title": "Malaysian think tank calls for moratorium on new data center approvals",
+      "url": "https://w.media/malaysian-think-tank-calls-for-moratorium-on-new-data-center-approvals",
+      "date": "2026-12-18T10:49:16.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Monitoring Sustainability of Globalisation (MSN), a policy based advocacy think tank, led by former MP Charles Santiago, has urged the Malaysian government to suspend approvals for new data centers until it establishes whether the country has sufficient resources and infrastructure to support the industry. The think tank also called for a regulatory framework to be […]",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "5c4be9fb540f",
+      "title": "GPUs in Greenhouses",
+      "url": "https://www.datacenterdynamics.com/en/analysis/gpus-in-greenhouses",
+      "date": "2026-12-18T17:00:53.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "The Netherlands has found a new home for compute",
+      "figures": [],
+      "score": 3
+    },
+    {
+      "id": "d3a4406c5e7b",
+      "title": "Digital boiler startup Superheat launches GPU-powered water heating system",
+      "url": "https://www.datacenterdynamics.com/en/news/digital-boiler-startup-superheat-launches-gpu-powered-water-heating-system",
+      "date": "2026-12-18T16:24:50.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Follows from Bitcoin mining heater announced last year",
+      "figures": [],
+      "score": 3
+    }
+  ]
+}
