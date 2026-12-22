@@ -1,0 +1,394 @@
+{
+  "generated": "2026-12-22T02:30:33.730Z",
+  "windowHours": 72,
+  "feeds": [
+    {
+      "id": "aws",
+      "ok": true,
+      "items": 100,
+      "kept": 0
+    },
+    {
+      "id": "capacity",
+      "ok": true,
+      "items": 10,
+      "kept": 0
+    },
+    {
+      "id": "dcd",
+      "ok": true,
+      "items": 20,
+      "kept": 10
+    },
+    {
+      "id": "dcf",
+      "ok": true,
+      "items": 25,
+      "kept": 1
+    },
+    {
+      "id": "dck",
+      "ok": true,
+      "items": 50,
+      "kept": 3
+    },
+    {
+      "id": "dcpost",
+      "ok": true,
+      "items": 100,
+      "kept": 5
+    },
+    {
+      "id": "dcr",
+      "ok": true,
+      "items": 20,
+      "kept": 1
+    },
+    {
+      "id": "equinix",
+      "ok": true,
+      "items": 6,
+      "kept": 0
+    },
+    {
+      "id": "nextplatform",
+      "ok": true,
+      "items": 85,
+      "kept": 0
+    },
+    {
+      "id": "nvidia",
+      "ok": true,
+      "items": 20,
+      "kept": 0
+    },
+    {
+      "id": "register",
+      "ok": true,
+      "items": 50,
+      "kept": 0
+    },
+    {
+      "id": "sth",
+      "ok": true,
+      "items": 6,
+      "kept": 0
+    },
+    {
+      "id": "uptime",
+      "ok": true,
+      "items": 10,
+      "kept": 0
+    },
+    {
+      "id": "wmedia",
+      "ok": true,
+      "items": 10,
+      "kept": 5
+    }
+  ],
+  "items": [
+    {
+      "id": "66c754b9c448",
+      "title": "POWERGRID opens US$ 47.6 million public-sector data center in Haryana",
+      "url": "https://w.media/powergrid-opens-us-47-6-million-public-sector-data-center-in-haryana",
+      "date": "2026-12-21T10:47:46.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "The largest single-site, government-owned commercial data center in India, located at Manesar, near Gurgaon in Haryana, opened last week with a capacity of 14 MW following an investment of around Rs 440 crore (US$ 47.6 million) into the facility. The facility was built by Power Grid Corporation of India Limited (POWERGRID) through its PowerTel subsidiary. […]",
+      "figures": [
+        "$ 47.6 million",
+        "14 MW"
+      ],
+      "score": 14
+    },
+    {
+      "id": "00a683788b9d",
+      "title": "Phase 1 of PDG’s US$ 1 billion JC3 campus in Greater Jakarta ready for service",
+      "url": "https://w.media/phase-1-of-pdgs-us-1-billion-jc3-campus-in-greater-jakarta-ready-for-service",
+      "date": "2026-12-21T12:16:13.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Princeton Digital Group (PDG), a Singapore-based hyperscale and artificial intelligence-ready data center developer, has announced that Phase 1 of its JC3 data center campus in Greater Jakarta, Indonesia, is ready for service. The commissioning of Phase 1 comes a little over a year after PDG broke ground on the 120 MW AI-ready hyperscale data center […]",
+      "figures": [
+        "$ 1 billion",
+        "120 MW"
+      ],
+      "score": 13
+    },
+    {
+      "id": "92b403250079",
+      "title": "How Treated Wastewater Can Shape a Data Center’s Power Demand and CO₂ Emissions",
+      "url": "https://datacenterpost.com/how-treated-wastewater-can-shape-a-data-centers-power-demand-and-co%e2%82%82-emissions",
+      "date": "2026-12-21T21:00:30.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR In hot cities such as Phoenix, Dallas and Dubai, water-cooled chillers with cooling towers are the most efficient way to reject data center heat, but they use a lot of water. Treated sewage effluent (TSE), or reclaimed water, can supply tower make-up without drawing on drinking water. A screening model of a 100 MW […] The post How Treated Wastewater Can Shape a Data Center’s Power Demand and CO₂ Emissions appeared first on Data Center POST .",
+      "figures": [
+        "100 MW"
+      ],
+      "score": 9
+    },
+    {
+      "id": "c36169b06780",
+      "title": "Power Upp acquires site in Andrews County, Texas, for 200MW off-grid data center campus",
+      "url": "https://www.datacenterdynamics.com/en/news/power-upp-acquires-site-in-andrews-county-texas-for-200mw-off-grid-data-center-campus",
+      "date": "2026-12-21T15:43:09.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Acquired in an all-cash transaction",
+      "figures": [
+        "200MW"
+      ],
+      "score": 9
+    },
+    {
+      "id": "93abee23a27e",
+      "title": "FERC approves natural gas pipeline set to power Oracle's 2.5GW Project Jupiter data center in New Mexico",
+      "url": "https://www.datacenterdynamics.com/en/news/ferc-approves-natural-gas-pipeline-set-to-power-oracles-25gw-project-jupiter-data-center-in-new-mexico",
+      "date": "2026-12-21T15:16:35.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Still faces several regulatory hurdles",
+      "figures": [
+        "2.5GW"
+      ],
+      "score": 9
+    },
+    {
+      "id": "87305f693c48",
+      "title": "Hyundai Motor Group advances plans for major AI and renewable energy hub in South Korea",
+      "url": "https://w.media/hyundai-motor-group-advances-plans-for-major-ai-and-renewable-energy-hub-in-south-korea",
+      "date": "2026-12-21T07:38:30.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Hyundai Motor Group (HMG), a South Korean multinational conglomerate and automotive manufacturer has raised its planned investment for a data center in Saemangeum, South Korea, to KRW 10 trillion (US$ 7.39 billion) from KRW 5.8 trillion (US$ 4.35 billion), as it moves ahead with plans to develop the site into an AI and energy hub. […]",
+      "figures": [
+        "$ 7.39 billion",
+        "$ 4.35 billion"
+      ],
+      "score": 9
+    },
+    {
+      "id": "6f75b5409478",
+      "title": "Khazna closes US$ 1 billion financing to develop AI infrastructure across UAE",
+      "url": "https://w.media/khazna-closes-us-1-billion-financing-to-develop-ai-infrastructure-across-uae",
+      "date": "2026-12-21T11:30:59.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Khazna Data Centers, a G42 company providing AI infrastructure, has closed two financing facilities totalling up to AED 4.9 billion (~ US$ 1.3 billion), to develop hyperscale and AI infrastructure across the UAE. While one site is in Abu Dhabi, the other is in Ajman. In a press release, Khazna shared that it has secured […]",
+      "figures": [
+        "$ 1 billion",
+        "4.9 billion",
+        "$ 1.3 billion"
+      ],
+      "score": 8
+    },
+    {
+      "id": "f78ebf6a221f",
+      "title": "Inside Lambda’s $33 Billion Plan for a Gigawatt-Scale Alabama Data Center Campus",
+      "url": "https://www.datacenterfrontier.com/colocation/article/55421653/inside-lambdas-33-billion-plan-for-a-gigawatt-scale-alabama-data-center-campus",
+      "date": "2026-12-21T18:29:25.000Z",
+      "publisher": "Data Center Frontier",
+      "feed": "dcf",
+      "kind": "trade",
+      "summary": "Nearly 70% of the estimated investment at Red Clay would go toward computers and other equipment. As Lambda prepares for a 2027 construction start, two lawsuits challenge how Lowndes County approved the deal.",
+      "figures": [
+        "$33 Billion"
+      ],
+      "score": 7
+    },
+    {
+      "id": "1290cf814fe9",
+      "title": "Aggreko launches UPS rental fleet for North American data center customers",
+      "url": "https://www.datacenterdynamics.com/en/news/aggreko-launches-ups-rental-fleet-for-north-american-data-center-customers",
+      "date": "2026-12-21T12:35:27.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Offering units in six different capacities",
+      "figures": [],
+      "score": 7
+    },
+    {
+      "id": "7b61dd496ec9",
+      "title": "Check the Clay Before You Shortlist the Site",
+      "url": "https://datacenterpost.com/check-the-clay-before-you-shortlist-the-site",
+      "date": "2026-12-21T18:00:38.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR Expansive clay swells when wet and shrinks when dry, and it rarely moves evenly. That uneven movement can crack data hall floors and strain connections, so soil should be on the site comparison sheet alongside power and fiber. The SlabCalc Soil Risk Index, built from USDA data, scores 180 US cities. Eighteen land in […] The post Check the Clay Before You Shortlist the Site appeared first on Data Center POST .",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "dd2f1af32338",
+      "title": "Beyond the Thermal Bottleneck: Aegis Brings Two-Phase Direct-to-Chip Cooling to AI Infrastructure",
+      "url": "https://datacenterpost.com/beyond-the-thermal-bottleneck-aegis-brings-two-phase-direct-to-chip-cooling-to-ai-infrastructure",
+      "date": "2026-12-21T16:35:25.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR Aegis, an Airsys company, develops two-phase direct-to-chip liquid cooling for AI and high-density data centers. Its products are the TurboPlate™ 3D-printed microchannel cold plate and the VaporCool-X™ coolant distribution unit (CDU). Jeff Moore, Aegis’s VP of Strategic Partnerships, says cooling is no longer just supporting infrastructure. It now limits how much compute can be […] The post Beyond the Thermal Bottleneck: Aegis Brings Two-Phase Direct-to-Chip Cooling to AI Infrastructure appeared first on Data Center POST .",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "d56a7a9a0751",
+      "title": "Why Data Center Reliability Depends on the Quality of Every Power Termination",
+      "url": "https://datacenterpost.com/why-data-center-reliability-depends-on-the-quality-of-every-power-termination",
+      "date": "2026-12-21T16:16:47.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR Field-installed cable terminations get far less attention than transformers, switchgear and UPS systems, yet each one is a potential point of failure in a data center’s electrical system. Compliance depends on the whole termination system: the conductor, connector, die, tool and procedure. Changing any one variable can change the finished connection. Projects should define […] The post Why Data Center Reliability Depends on the Quality of Every Power Termination appeared first on Data Center POST .",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "484908829e08",
+      "title": "Telecom Italia secures €500m financing from EIB to boost 5G, cloud, and data center infrastructure in Italy",
+      "url": "https://www.datacenterdynamics.com/en/news/telecom-italia-secures-500m-financing-from-eib-to-boost-5g-cloud-and-data-center-infrastructure-in-italy",
+      "date": "2026-12-21T13:11:25.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "TIM will use the financing to reach its 95 percent 5G population coverage target",
+      "figures": [
+        "95 percent"
+      ],
+      "score": 5
+    },
+    {
+      "id": "6dbb56ea6469",
+      "title": "Amazon partners with Vistra and X-energy on 960MW SMR project at Beaver Valley nuclear plant in Pennsylvania",
+      "url": "https://www.datacenterdynamics.com/en/news/amazon-partners-with-vistra-and-x-energy-on-960mw-smr-project-at-beaver-valley-nuclear-plant-in-pennsylvania",
+      "date": "2026-12-21T10:00:00.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Signs 1.872GW PPA with Vistra for entire capacity of existing Beaver Valley nuclear plant",
+      "figures": [
+        "960MW",
+        "1.872GW"
+      ],
+      "score": 5
+    },
+    {
+      "id": "4252d379bc19",
+      "title": "Small Acts, Big Impact: 3C Datalec Partners with OnHand",
+      "url": "https://datacenterpost.com/small-acts-big-impact-3c-datalec-partners-with-onhand",
+      "date": "2026-12-21T21:30:16.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR 3C Datalec has partnered with OnHand, a global volunteering platform, so colleagues across its business can volunteer wherever they live and work. To launch the partnership, about 15 colleagues made 62 bravery cards for children facing hospital stays and medical treatment. 3C Datalec plans more volunteering activities in the months ahead, from mini missions […] The post Small Acts, Big Impact: 3C Datalec Partners with OnHand appeared first on Data Center POST .",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "fb606d3bf39a",
+      "title": "5 Data Center Networking Trends to Watch in 2027",
+      "url": "https://www.datacenterknowledge.com/networking/5-data-center-networking-trends-to-watch-in-2027",
+      "date": "2026-12-21T18:53:30.000Z",
+      "publisher": "Data Center Knowledge",
+      "feed": "dck",
+      "kind": "trade",
+      "summary": "AI is pushing data center networks to evolve fast, driving demand for SmartNICs, 1.6T Ethernet, greater efficiency, and tighter control.",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "2dbb43dc63c1",
+      "title": "US Chip Controls Reshape Southeast Asia’s Data Centers",
+      "url": "https://www.datacenterknowledge.com/data-center-site-selection/us-chip-controls-reshape-southeast-asia-s-data-centers",
+      "date": "2026-12-21T17:34:25.000Z",
+      "publisher": "Data Center Knowledge",
+      "feed": "dck",
+      "kind": "trade",
+      "summary": "Advanced chip access and exposure to US controls are increasingly determining which Southeast Asian data center projects get financed and built.",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "d09cff7d35d1",
+      "title": "DCD Magazine issue 63 out now: The Virginia demand dilemma",
+      "url": "https://www.datacenterdynamics.com/en/news/dcd-magazine-issue-63-out-now-the-virginia-demand-dilemma",
+      "date": "2026-12-21T17:07:41.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "How the world's busiest data center market is evolving as we head into 2027",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "4239856d9496",
+      "title": "If the Government Orders an AI Stop, Who Executes It?",
+      "url": "https://www.datacenterknowledge.com/regulations/if-the-government-orders-an-ai-stop-who-executes-it-",
+      "date": "2026-12-21T16:58:00.000Z",
+      "publisher": "Data Center Knowledge",
+      "feed": "dck",
+      "kind": "trade",
+      "summary": "New state and federal AI shutdown proposals assume dangerous models can be stopped, but neither clearly says who at the data center must carry out the order.",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "4c73f62e731a",
+      "title": "Getting started with InfluxDB 3 and Telegraf for data center monitoring",
+      "url": "https://www.datacenterdynamics.com/en/whitepapers/getting-started-with-influxdb-3-and-telegraf-for-data-center-monitoring",
+      "date": "2026-12-21T15:41:38.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Turn fragmented facility telemetry into a single source of truth",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "a672ec82230d",
+      "title": "DCD Magazine #63: The Virginia demand dilemma",
+      "url": "https://www.datacenterdynamics.com/en/magazines/dcd-magazine-63-the-virginia-demand-dilemma",
+      "date": "2026-12-21T14:01:00.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "What next for the world's busiest data center market?",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "c5cf8230fea6",
+      "title": "Granite deploys containerized data center in Copenhagen, Denmark",
+      "url": "https://www.datacenterdynamics.com/en/news/granite-deploys-containerized-data-center-in-copenhagen-denmark",
+      "date": "2026-12-21T09:37:25.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Company's first container deployment",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "eb4a0a9f3455",
+      "title": "Are today’s data centres ready for tomorrow’s cooling demands?",
+      "url": "https://datacentrereview.com/2026/12/are-todays-data-centres-ready-for-tomorrows-cooling-demands",
+      "date": "2026-12-21T08:00:36.000Z",
+      "publisher": "Data Centre Review",
+      "feed": "dcr",
+      "kind": "trade",
+      "summary": "As densities continue to climb, developers must rethink how they design cooling infrastructure without locking themselves into a single technology.",
+      "figures": [],
+      "score": 4
+    }
+  ]
+}
