@@ -199,7 +199,8 @@ try {
     process.exit(0);
   }
   const params = { media_type: 'REELS', video_url: url, caption, share_to_feed: 'true' };
-  if (def.thumbOffsetMs != null) params.thumb_offset = String(def.thumbOffsetMs);
+  if (def.cover && existsSync(resolve(ROOT, def.cover)) && url.endsWith(def.video)) params.cover_url = url.slice(0, -def.video.length) + def.cover; // same commit as the video
+  else if (def.thumbOffsetMs != null) params.thumb_offset = String(def.thumbOffsetMs);
   const c = await api(`${igUser}/media`, { method: 'POST', params });
   console.log(`  container ${c.id} — waiting for Instagram to process the video`);
   let ok = false;

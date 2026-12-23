@@ -1,0 +1,19 @@
+{
+  "slug": "coloprice-intro",
+  "order": 0.1,
+  "date": "2026-12-23",
+  "status": "ready",
+  "type": "reel",
+  "topic": "What data center space should cost: Coloprice in 45 seconds",
+  "video": "reels/coloprice-intro.mp4",
+  "cover": "reels/coloprice-intro-cover.jpg",
+  "caption": "Same kilowatt. $160 a month in São Paulo, $403 in Singapore.\n\nColoprice shows what data center space should cost: market prices in 26 cities, each with a source and a date. See who runs 6,326 data centers and what is being built next. Need space? Send one request and get offers on the same lines, side by side.\n\nYou pay us nothing. A provider may pay us a fee if you sign.\n\nLink in bio: coloprice.com\n\nMarket rate for 250–500 kW, Q1–Q2 2026. Source: CBRE. Music: made with ElevenLabs",
+  "hashtags": [
+    "#datacenter",
+    "#colocation",
+    "#cloud",
+    "#infrastructure",
+    "#GPU"
+  ],
+  "note": "channel intro, to be pinned; approved by Artem 23.12.2026, music ElevenLabs"
+}
