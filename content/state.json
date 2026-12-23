@@ -1601,6 +1601,18 @@
     "dc-stories-24-lightning-google": {
       "skipped": "not in content/queue",
       "at": "2026-12-22T15:32:17.888Z"
+    },
+    "dc-stories-25-squirrels-vs-internet": {
+      "skipped": "not in content/queue",
+      "at": "2026-12-23T15:32:45.761Z"
+    },
+    "dc101-1-what-is-a-data-center": {
+      "skipped": "not in content/queue",
+      "at": "2026-12-23T15:32:45.762Z"
+    },
+    "coloprice-intro": {
+      "skipped": "not in content/queue",
+      "at": "2026-12-23T15:32:45.762Z"
     }
   },
   "xq": {
