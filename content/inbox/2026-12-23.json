@@ -1,0 +1,379 @@
+{
+  "generated": "2026-12-23T02:29:49.120Z",
+  "windowHours": 72,
+  "feeds": [
+    {
+      "id": "aws",
+      "ok": true,
+      "items": 100,
+      "kept": 0
+    },
+    {
+      "id": "capacity",
+      "ok": true,
+      "items": 10,
+      "kept": 0
+    },
+    {
+      "id": "dcd",
+      "ok": true,
+      "items": 20,
+      "kept": 10
+    },
+    {
+      "id": "dcf",
+      "ok": true,
+      "items": 25,
+      "kept": 2
+    },
+    {
+      "id": "dck",
+      "ok": true,
+      "items": 50,
+      "kept": 4
+    },
+    {
+      "id": "dcpost",
+      "ok": true,
+      "items": 100,
+      "kept": 9
+    },
+    {
+      "id": "dcr",
+      "ok": true,
+      "items": 20,
+      "kept": 2
+    },
+    {
+      "id": "equinix",
+      "ok": true,
+      "items": 6,
+      "kept": 0
+    },
+    {
+      "id": "nextplatform",
+      "ok": true,
+      "items": 86,
+      "kept": 1
+    },
+    {
+      "id": "nvidia",
+      "ok": true,
+      "items": 20,
+      "kept": 0
+    },
+    {
+      "id": "register",
+      "ok": true,
+      "items": 50,
+      "kept": 0
+    },
+    {
+      "id": "sth",
+      "ok": true,
+      "items": 6,
+      "kept": 0
+    },
+    {
+      "id": "uptime",
+      "ok": true,
+      "items": 10,
+      "kept": 0
+    },
+    {
+      "id": "wmedia",
+      "ok": true,
+      "items": 10,
+      "kept": 6
+    }
+  ],
+  "items": [
+    {
+      "id": "a76a16db9a33",
+      "title": "Sovereign Green Compute plans up to 1.2GW AI campus in Western Australia",
+      "url": "https://w.media/sovereign-green-compute-plans-up-to-1-2gw-ai-campus-in-western-australia",
+      "date": "2026-12-23T00:11:36.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Australian developer Sovereign Green Compute (SGC) has unveiled plans for an AI data centre campus in Western Australia’s Mid West, with potential IT capacity of up to 1.2GW and an initial 135MW stage targeted for 2029. The Perth-based company says it has secured a land agreement for the site and is undertaking engineering and infrastructure […]",
+      "figures": [
+        "1.2GW",
+        "135MW"
+      ],
+      "score": 10
+    },
+    {
+      "id": "e9ac8be7e47f",
+      "title": "EIA: Data center demand drives planned 1GW expansion of US nuclear capacity through uprates",
+      "url": "https://www.datacenterdynamics.com/en/news/eia-data-center-demand-drives-planned-1gw-expansion-of-us-nuclear-capacity-through-uprates",
+      "date": "2026-12-22T14:44:01.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Number could in fact be much bigger",
+      "figures": [
+        "1GW"
+      ],
+      "score": 9
+    },
+    {
+      "id": "1456622247ef",
+      "title": "IREN Has the Power at Childress. What Does It Take to Bring Microsoft’s AI Clusters Online?",
+      "url": "https://www.datacenterfrontier.com/machine-learning/article/55422244/iren-has-the-power-at-childress-what-does-it-take-to-bring-microsofts-ai-clusters-online",
+      "date": "2026-12-22T15:40:30.000Z",
+      "publisher": "Data Center Frontier",
+      "feed": "dcf",
+      "kind": "trade",
+      "summary": "As IREN confirms 3.2 GW of Texas projects in ERCOT’s Batch Zero process, a late change to the network at its Childress campus illustrates how a relatively small expense can alter the timetable for a $9.7 billion AI deployment.",
+      "figures": [
+        "3.2 GW",
+        "$9.7 billion"
+      ],
+      "score": 8
+    },
+    {
+      "id": "c3cff4ac4dc0",
+      "title": "TIM Group receives €500 million from EIB for 5G and data center investments in Italy",
+      "url": "https://w.media/tim-group-receives-e500-million-from-eib-for-5g-and-data-center-investments-in-italy",
+      "date": "2026-12-22T10:17:51.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "The European Investment Bank (EIB), the financing arm of the European Union, will provide €500 million (US$ 535 million) in financing to TIM Group (TIM), an Italian multinational telecommunications company, to support investments in its 5G mobile network and cloud and data center infrastructure in Italy. TIM will also focus on small and medium-sized urban […]",
+      "figures": [
+        "500 million",
+        "$ 535 million"
+      ],
+      "score": 8
+    },
+    {
+      "id": "f48f6e4f72f8",
+      "title": "DataOne hit with $2m fine for operating gas generators at Vineland, New Jersey, data center without a permit",
+      "url": "https://www.datacenterdynamics.com/en/news/dataone-hit-with-2m-fine-for-operating-gas-generators-at-vineland-new-jersey-data-center-without-a-permit",
+      "date": "2026-12-22T16:28:24.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Firm is building data center for neocloud Nebius",
+      "figures": [
+        "$2m"
+      ],
+      "score": 7
+    },
+    {
+      "id": "6b8db236d1b3",
+      "title": "Pasqal and FPT to deploy Vietnam’s first 100+ qubit Quantum Computer",
+      "url": "https://w.media/pasqal-and-fpt-to-deploy-vietnams-first-100-qubit-quantum-computer",
+      "date": "2026-12-22T06:06:59.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Pasqal, a neutral-atom quantum computing company, and FPT Corporation, a global technology and IT services provider headquartered in Vietnam, have announced a seven-year strategic agreement covering the deployment and acquisition of a Pasqal quantum processing unit (QPU) at FPT AI Factory in Vietnam, and the distribution of quantum computing as a service (QCaaS) solutions across […]",
+      "figures": [],
+      "score": 7
+    },
+    {
+      "id": "26a8819d70ee",
+      "title": "Nebius signs $778m GPU deal with State of Israel",
+      "url": "https://www.datacenterdynamics.com/en/news/nebius-signs-778m-gpu-deal-with-state-of-israel",
+      "date": "2026-12-22T17:38:45.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Part of broader move to boost Israeli AI capabilities",
+      "figures": [
+        "$778m"
+      ],
+      "score": 6
+    },
+    {
+      "id": "1b1c49706c25",
+      "title": "Goodman, Digital Realty seek NextDC board influence as class action looms",
+      "url": "https://w.media/goodman-digital-realty-seek-nextdc-board-influence-as-class-action-looms",
+      "date": "2026-12-23T00:33:27.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Australian-based, pan-Asian data centre operator NextDC is facing a class action over its handling of power infrastructure delays at its M3 Melbourne campus, as rivals Goodman Group and Digital Realty seek greater influence over the company through an interest that has reached 19.9 percent. NextDC confirmed it had been served with representative proceedings filed in […]",
+      "figures": [
+        "19.9 percent"
+      ],
+      "score": 5
+    },
+    {
+      "id": "6b03c0cf634c",
+      "title": "Why Data Center Curtailment Must Be Built into SLAs",
+      "url": "https://www.datacenterknowledge.com/energy-power-supply/why-data-center-curtailment-must-be-built-into-slas",
+      "date": "2026-12-22T23:26:45.000Z",
+      "publisher": "Data Center Knowledge",
+      "feed": "dck",
+      "kind": "trade",
+      "summary": "Data centers on conditional grid service must build curtailment into SLAs and prove performance with metered results, not promises.",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "d591f08f5582",
+      "title": "Liquid Cooling’s Next Frontier Is the Whole System",
+      "url": "https://datacenterpost.com/liquid-coolings-next-frontier-is-the-whole-system",
+      "date": "2026-12-22T18:00:26.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR Direct liquid cooling is the default for high-density AI. The question now is how fast it can be deployed and how well it performs over the system’s life. In direct-to-chip systems, coolant flows through cold-plate channels about as wide as a human hair. Small chemistry shifts can cause corrosion, scale and fouling that restrict […] The post Liquid Cooling’s Next Frontier Is the Whole System appeared first on Data Center POST .",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "f6a911702637",
+      "title": "XGS starts test drilling for Meta-linked enhanced geothermal project in New Mexico",
+      "url": "https://www.datacenterdynamics.com/en/news/xgs-starts-test-drilling-for-meta-linked-enhanced-geothermal-project-in-new-mexico",
+      "date": "2026-12-22T17:13:58.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "The power plant is expected to total 150MW at full capacity",
+      "figures": [
+        "150MW"
+      ],
+      "score": 5
+    },
+    {
+      "id": "2f62eb8aac65",
+      "title": "UK government could pause post-2030 grid connection offers, threatening data center development - report",
+      "url": "https://www.datacenterdynamics.com/en/news/uk-government-could-pause-post-2030-grid-connection-offers-threatening-data-center-development-report",
+      "date": "2026-12-22T17:10:32.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Could be announced as early as Thursday",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "cf8d42b0240e",
+      "title": "Uruguay data center becomes Google’s second in Latin America",
+      "url": "https://w.media/uruguay-data-center-becomes-googles-second-in-latin-america",
+      "date": "2026-12-22T11:00:59.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Google has announced that its data center on its Canelones campus in Uruguay is now operational, roughly two years after construction on the facility began. The data center is Google’s second in Latin America, joining a facility in Quilicura, Chile. According to a blog post, the Canelones data center will power essential digital services and […]",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "aa80424852d0",
+      "title": "Energy storage strategies for the data center power chain",
+      "url": "https://www.datacenterdynamics.com/en/whitepapers/energy-storage-strategies-for-the-data-center-power-chain",
+      "date": "2026-12-22T09:30:00.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Tailoring for scale, speed and flexibility",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "2ce9c3fd7e97",
+      "title": "Reducing Backup Generator Emissions Without Compromising Reliability",
+      "url": "https://datacenterpost.com/reducing-backup-generator-emissions-without-compromising-reliability",
+      "date": "2026-12-22T17:45:21.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR A short test, a cold start during an outage and a long outage are different operating conditions. Aftertreatment such as selective catalytic reduction (SCR) depends on exhaust temperature, so a warmed-up reduction figure shouldn’t be assumed for cold starts or low-load tests. Testing involves a trade-off. A load bank can verify that the engine […] The post Reducing Backup Generator Emissions Without Compromising Reliability appeared first on Data Center POST .",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "05f1cfc180cd",
+      "title": "Why Cooling-Fan and Pump Bearings in Data Halls Still Fail While the Dashboard Stays Green",
+      "url": "https://datacenterpost.com/why-cooling-fan-and-pump-bearings-in-data-halls-still-fail-while-the-dashboard-stays-green",
+      "date": "2026-12-22T17:30:12.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR Standby units in N+1 or 2N cooling trains can suffer false brinelling. Vibration from running neighbors rocks the idle bearings, squeezes out lubricant and pre-damages the raceways before failover. VFD-driven fans and pumps can develop shaft voltage that sparks across the bearing film. This pits the raceway and creates washboard “fluting,” which temperature and […] The post Why Cooling-Fan and Pump Bearings in Data Halls Still Fail While the Dashboard Stays Green appeared first on Data Center POST .",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "65efdc082b4e",
+      "title": "Verifying the Actual Efficiency of Data Center Waste Heat Reuse",
+      "url": "https://datacenterpost.com/verifying-the-actual-efficiency-of-data-center-waste-heat-reuse",
+      "date": "2026-12-22T17:15:50.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR Heat recovered is not energy saved. What matters is the useful service delivered, the conventional energy replaced and the added energy needed (pumps, heat pumps, backup equipment). The Energy Reuse Factor (ERF) and EU reporting rules are important foundations, but an ERF value alone doesn’t show the net energy savings or avoided emissions of […] The post Verifying the Actual Efficiency of Data Center Waste Heat Reuse appeared first on Data Center POST .",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "b479d076bda1",
+      "title": "Memory-Centric Design Helps AI Datacenters Work Smarter, Not Harder",
+      "url": "https://www.nextplatform.com/store/2026/12/22/partner-content-memory-centric-design-helps-ai-data-centers-work-smarter-not-harder/5317257",
+      "date": "2026-12-22T16:00:00.000Z",
+      "publisher": "The Next Platform",
+      "feed": "nextplatform",
+      "kind": "general",
+      "summary": "PARTNER CONTENT: A new center of gravity",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "a643043d2f19",
+      "title": "Rocket firm Blue Origin closes $10bn+ funding round",
+      "url": "https://www.datacenterdynamics.com/en/news/rocket-firm-blue-origin-closes-10bn-funding-round",
+      "date": "2026-12-22T11:06:39.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Nvidia and OpenAI among backers of Bezos's SpaceX competitor",
+      "figures": [
+        "$10bn"
+      ],
+      "score": 4
+    },
+    {
+      "id": "94896cdbca97",
+      "title": "Faster planning doesn’t mean fewer problems for data centre developers",
+      "url": "https://datacentrereview.com/2026/12/faster-planning-doesnt-mean-fewer-problems-for-data-centre-developers",
+      "date": "2026-12-22T08:00:36.000Z",
+      "publisher": "Data Centre Review",
+      "feed": "dcr",
+      "kind": "trade",
+      "summary": "The Government wants data centres built faster, but could accelerating development inadvertently create more opportunities for legal disputes?",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "1f8bb877ecff",
+      "title": "AI’s next hardware race is in the mechanical room",
+      "url": "https://www.datacenterdynamics.com/en/opinions/ais-next-hardware-race-is-in-the-mechanical-room",
+      "date": "2026-12-21T17:00:00.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Cooling equipment could be the next big bottleneck facing the data center sector",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "facc5c06efb4",
+      "title": "Trane Technologies to pay $6.75bn for cooling vendor BAC",
+      "url": "https://www.datacenterdynamics.com/en/news/trane-technologies-to-pay-675bn-for-cooling-vendor-bac",
+      "date": "2026-12-22T12:21:00.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Cooling business that started in founder's garage is now worth billions",
+      "figures": [
+        "$6.75bn"
+      ],
+      "score": 3
+    }
+  ]
+}
