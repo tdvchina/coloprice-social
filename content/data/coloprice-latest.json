@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T02:46:00.867Z",
+ "generated": "2026-12-24T02:30:38.252Z",
  "base": "https://coloprice.com",
  "mode": "remote",
  "license": "Coloprice data: CC BY 4.0 (own data). Read-only snapshot.",
@@ -454,12 +454,12 @@
    "citeAs": "Coloprice GPU Rental Price Index",
    "url": "https://coloprice.com/data/gpu-price-index.json",
    "page": "https://coloprice.com/gpu/",
-   "asOf": "2026-12-21",
+   "asOf": "2026-12-23",
    "gpus": [
     {
      "model": "NVIDIA GB200 (per GPU, NVL72)",
      "vramGb": 186,
-     "median": 13.25,
+     "median": 13.77,
      "min": 8,
      "max": 27.04,
      "contract1y": 10.58
@@ -467,9 +467,9 @@
     {
      "model": "NVIDIA B200 (180GB)",
      "vramGb": 180,
-     "median": 8.34,
-     "min": 2.99,
-     "max": 16.11,
+     "median": 8.5,
+     "min": 3.69,
+     "max": 15.61,
      "contract1y": null
     },
     {
@@ -483,16 +483,16 @@
     {
      "model": "NVIDIA H200 (141GB)",
      "vramGb": 141,
-     "median": 4.75,
-     "min": 2.09,
+     "median": 4.59,
+     "min": 2.75,
      "max": 13.78,
      "contract1y": 3.4
     },
     {
      "model": "NVIDIA H100 (80GB)",
      "vramGb": 80,
-     "median": 3.79,
-     "min": 1.69,
+     "median": 3.72,
+     "min": 1.9,
      "max": 12.29,
      "contract1y": 3.26
     },
@@ -500,59 +500,59 @@
      "model": "AMD MI300X (192GB)",
      "vramGb": 192,
      "median": 2.99,
-     "min": 1.71,
+     "min": 2.59,
      "max": 12,
      "contract1y": 1.91
     },
     {
      "model": "NVIDIA A100 (80GB)",
      "vramGb": 80,
-     "median": 1.75,
-     "min": 0.53,
+     "median": 1.96,
+     "min": 0.5,
      "max": 5.07,
      "contract1y": 1.59
     },
     {
      "model": "NVIDIA L40S (48GB)",
      "vramGb": 48,
-     "median": 1.53,
-     "min": 0.38,
+     "median": 1.65,
+     "min": 0.48,
      "max": 3.77,
      "contract1y": 1.09
     },
     {
      "model": "NVIDIA RTX 5090 (32GB)",
      "vramGb": 32,
-     "median": 0.72,
+     "median": 0.67,
      "min": 0.25,
-     "max": 1.09,
+     "max": 1.39,
      "contract1y": null
     },
     {
      "model": "NVIDIA RTX 4090 (24GB)",
      "vramGb": 24,
-     "median": 0.42,
-     "min": 0.13,
-     "max": 0.74,
+     "median": 0.45,
+     "min": 0.16,
+     "max": 0.99,
      "contract1y": 0.27
     }
    ],
    "facts": [
-    "NVIDIA GB200 (per GPU, NVL72): on-demand median $13.25/GPU-hr, low $8, high $27.04, 1-year contract $10.58",
-    "NVIDIA B200 (180GB): on-demand median $8.34/GPU-hr, low $2.99, high $16.11, 1-year contract n/a",
+    "NVIDIA GB200 (per GPU, NVL72): on-demand median $13.77/GPU-hr, low $8, high $27.04, 1-year contract $10.58",
+    "NVIDIA B200 (180GB): on-demand median $8.5/GPU-hr, low $3.69, high $15.61, 1-year contract n/a",
     "AMD MI355X (288GB): on-demand median $7/GPU-hr, low $6.2, high $8.6, 1-year contract $4.25",
-    "NVIDIA H200 (141GB): on-demand median $4.75/GPU-hr, low $2.09, high $13.78, 1-year contract $3.4",
-    "NVIDIA H100 (80GB): on-demand median $3.79/GPU-hr, low $1.69, high $12.29, 1-year contract $3.26",
-    "AMD MI300X (192GB): on-demand median $2.99/GPU-hr, low $1.71, high $12, 1-year contract $1.91",
-    "NVIDIA A100 (80GB): on-demand median $1.75/GPU-hr, low $0.53, high $5.07, 1-year contract $1.59",
-    "NVIDIA L40S (48GB): on-demand median $1.53/GPU-hr, low $0.38, high $3.77, 1-year contract $1.09",
-    "NVIDIA RTX 5090 (32GB): on-demand median $0.72/GPU-hr, low $0.25, high $1.09, 1-year contract n/a",
-    "NVIDIA RTX 4090 (24GB): on-demand median $0.42/GPU-hr, low $0.13, high $0.74, 1-year contract $0.27"
+    "NVIDIA H200 (141GB): on-demand median $4.59/GPU-hr, low $2.75, high $13.78, 1-year contract $3.4",
+    "NVIDIA H100 (80GB): on-demand median $3.72/GPU-hr, low $1.9, high $12.29, 1-year contract $3.26",
+    "AMD MI300X (192GB): on-demand median $2.99/GPU-hr, low $2.59, high $12, 1-year contract $1.91",
+    "NVIDIA A100 (80GB): on-demand median $1.96/GPU-hr, low $0.5, high $5.07, 1-year contract $1.59",
+    "NVIDIA L40S (48GB): on-demand median $1.65/GPU-hr, low $0.48, high $3.77, 1-year contract $1.09",
+    "NVIDIA RTX 5090 (32GB): on-demand median $0.67/GPU-hr, low $0.25, high $1.39, 1-year contract n/a",
+    "NVIDIA RTX 4090 (24GB): on-demand median $0.45/GPU-hr, low $0.16, high $0.99, 1-year contract $0.27"
    ]
   },
   "gpuHistory": {
    "title": "GPU rental price history",
-   "asOf": "2026-12-21",
+   "asOf": "2026-12-23",
    "url": "https://coloprice.com/api/history/gpu-prices.json",
    "format": [
     "date",
@@ -642,9 +642,9 @@
       3.26
      ],
      [
-      "2026-12-21",
-      3.79,
-      1.69,
+      "2026-12-23",
+      3.72,
+      1.9,
       12.29,
       3.26
      ]
@@ -700,9 +700,9 @@
       3.4
      ],
      [
-      "2026-12-16",
-      4.75,
-      2.09,
+      "2026-12-23",
+      4.59,
+      2.75,
       13.78,
       3.4
      ]
@@ -751,10 +751,10 @@
       null
      ],
      [
-      "2026-12-18",
-      8.34,
-      2.99,
-      16.11,
+      "2026-12-23",
+      8.5,
+      3.69,
+      15.61,
       null
      ]
     ],
@@ -795,8 +795,8 @@
       10.58
      ],
      [
-      "2026-12-16",
-      13.25,
+      "2026-12-23",
+      13.77,
       8,
       27.04,
       10.58
@@ -846,9 +846,9 @@
       1.59
      ],
      [
-      "2026-12-16",
-      1.75,
-      0.53,
+      "2026-12-23",
+      1.96,
+      0.5,
       5.07,
       1.59
      ]
@@ -890,9 +890,9 @@
       1.09
      ],
      [
-      "2026-12-16",
-      1.53,
-      0.38,
+      "2026-12-23",
+      1.65,
+      0.48,
       3.77,
       1.09
      ]
@@ -941,9 +941,9 @@
       1.91
      ],
      [
-      "2026-12-16",
+      "2026-12-23",
       2.99,
-      1.71,
+      2.59,
       12,
       1.91
      ]
@@ -1029,10 +1029,10 @@
       null
      ],
      [
-      "2026-12-16",
-      0.72,
+      "2026-12-23",
+      0.67,
       0.25,
-      1.09,
+      1.39,
       null
      ]
     ],
@@ -1073,10 +1073,10 @@
       0.27
      ],
      [
-      "2026-12-16",
-      0.42,
-      0.13,
-      0.74,
+      "2026-12-23",
+      0.45,
+      0.16,
+      0.99,
       0.27
      ]
     ]
@@ -1084,7 +1084,7 @@
   },
   "coloHistory": {
    "title": "Wholesale colocation price history",
-   "asOf": "2026-12-16",
+   "asOf": "2026-12-23",
    "url": "https://coloprice.com/api/history/colo-index.json",
    "format": [
     "date",
@@ -1130,7 +1130,7 @@
       196
      ],
      [
-      "2026-12-15",
+      "2026-12-23",
       205
      ]
     ],
@@ -1172,7 +1172,7 @@
       173
      ],
      [
-      "2026-12-15",
+      "2026-12-23",
       213
      ]
     ],
@@ -1210,7 +1210,7 @@
       403
      ],
      [
-      "2026-12-16",
+      "2026-12-23",
       403
      ]
     ],
@@ -1228,7 +1228,7 @@
       215
      ],
      [
-      "2026-12-15",
+      "2026-12-23",
       210
      ]
     ],
@@ -1246,7 +1246,7 @@
       250
      ],
      [
-      "2026-12-16",
+      "2026-12-23",
       250
      ]
     ],
@@ -1264,7 +1264,7 @@
       280
      ],
      [
-      "2026-12-16",
+      "2026-12-23",
       280
      ]
     ],
@@ -1282,7 +1282,7 @@
       295
      ],
      [
-      "2026-12-16",
+      "2026-12-23",
       295
      ]
     ],
@@ -1300,7 +1300,7 @@
       188
      ],
      [
-      "2026-12-16",
+      "2026-12-23",
       188
      ]
     ],
@@ -1318,7 +1318,7 @@
       260
      ],
      [
-      "2026-12-16",
+      "2026-12-23",
       260
      ]
     ],
@@ -1336,7 +1336,7 @@
       200
      ],
      [
-      "2026-12-16",
+      "2026-12-23",
       200
      ]
     ],
@@ -1354,7 +1354,7 @@
       190
      ],
      [
-      "2026-12-16",
+      "2026-12-23",
       190
      ]
     ],
@@ -1372,7 +1372,7 @@
       160
      ],
      [
-      "2026-12-16",
+      "2026-12-23",
       160
      ]
     ],
@@ -1386,7 +1386,7 @@
       213
      ],
      [
-      "2026-12-16",
+      "2026-12-23",
       213
      ]
     ],
@@ -1400,7 +1400,7 @@
       180
      ],
      [
-      "2026-12-16",
+      "2026-12-23",
       180
      ]
     ],
@@ -1414,7 +1414,7 @@
       190
      ],
      [
-      "2026-12-16",
+      "2026-12-23",
       190
      ]
     ],
@@ -1428,7 +1428,7 @@
       173
      ],
      [
-      "2026-12-16",
+      "2026-12-23",
       173
      ]
     ],
@@ -1442,7 +1442,7 @@
       180
      ],
      [
-      "2026-12-16",
+      "2026-12-23",
       180
      ]
     ],
@@ -1456,7 +1456,7 @@
       213
      ],
      [
-      "2026-12-16",
+      "2026-12-23",
       213
      ]
     ],
@@ -1470,7 +1470,7 @@
       195
      ],
      [
-      "2026-12-16",
+      "2026-12-23",
       195
      ]
     ],
@@ -1484,7 +1484,7 @@
       193
      ],
      [
-      "2026-12-16",
+      "2026-12-23",
       193
      ]
     ],
@@ -1498,7 +1498,7 @@
       238
      ],
      [
-      "2026-12-16",
+      "2026-12-23",
       238
      ]
     ],
@@ -1512,7 +1512,7 @@
       205
      ],
      [
-      "2026-12-16",
+      "2026-12-23",
       205
      ]
     ],
@@ -1526,31 +1526,31 @@
       213
      ],
      [
-      "2026-12-16",
+      "2026-12-23",
       213
      ]
     ],
     "austin-san-antonio": [
      [
-      "2026-12-15",
+      "2026-12-23",
       173
      ]
     ],
     "minneapolis": [
      [
-      "2026-12-15",
+      "2026-12-23",
       170
      ]
     ],
     "seattle": [
      [
-      "2026-12-15",
+      "2026-12-23",
       165
      ]
     ],
     "central-washington": [
      [
-      "2026-12-15",
+      "2026-12-23",
       165
      ]
     ]
@@ -1561,7 +1561,7 @@
    "citeAs": "Coloprice pipeline tracker",
    "url": "https://coloprice.com/data/data-center-pipeline.csv",
    "page": "https://coloprice.com/pipeline/",
-   "asOf": "2026-12-23",
+   "asOf": "2026-12-24",
    "note": "Coloprice — Data Center Construction Pipeline · published capacity only · CC BY 4.0 · cite coloprice.com/pipeline/",
    "rows": [
     {
@@ -2061,7 +2061,7 @@
    "citeAs": "Coloprice M&A tracker",
    "url": "https://coloprice.com/data/transactions.csv",
    "page": "https://coloprice.com/transactions/",
-   "asOf": "2026-12-23",
+   "asOf": "2026-12-24",
    "deals": [
     {
      "target": "Aligned Data Centers",
@@ -2706,11 +2706,11 @@
    "url": "https://coloprice.com/data/operator-rankings.json",
    "page": "https://coloprice.com/companies/",
    "license": "CC BY 4.0 — free to use with a visible link to https://coloprice.com",
-   "asOf": "2026-12-22",
+   "asOf": "2026-12-23",
    "method": "Counts of facilities tracked in the Coloprice catalogue per operator (one company = one canonical name; joint ventures counted separately). MW = sum of published capacity only; mwCount = how many of the operator’s sites publish MW.",
    "totals": {
-    "operators": 2342,
-    "facilities": 6326,
+    "operators": 2343,
+    "facilities": 6371,
     "countries": 184
    },
    "global": {
@@ -2740,7 +2740,7 @@
       "name": "Cogent Communications",
       "slug": "cogent-communications",
       "page": "https://coloprice.com/providers/cogent-communications/",
-      "facilities": 127,
+      "facilities": 171,
       "countries": 7,
       "mw": 0,
       "mwCount": 0
@@ -3222,7 +3222,7 @@
    "byCountry": {
     "usa": {
      "countryName": "United States",
-     "facilities": 1466,
+     "facilities": 1510,
      "operatorsTotal": 345,
      "page": "https://coloprice.com/companies/usa/",
      "operators": [
@@ -3231,10 +3231,10 @@
        "name": "Cogent Communications",
        "slug": "cogent-communications",
        "page": "https://coloprice.com/providers/cogent-communications/",
-       "facilities": 104,
+       "facilities": 148,
        "mw": 0,
        "mwCount": 0,
-       "cities": 97
+       "cities": 139
       },
       {
        "rank": 2,
@@ -3860,8 +3860,8 @@
     },
     "netherlands": {
      "countryName": "Netherlands",
-     "facilities": 133,
-     "operatorsTotal": 60,
+     "facilities": 134,
+     "operatorsTotal": 61,
      "page": "https://coloprice.com/companies/netherlands/",
      "operators": [
       {
@@ -7504,10 +7504,10 @@
     }
    },
    "facts": [
-    "Catalogue: 2342 operators, 6326 facilities in 184 countries (as of 2026-12-22)",
+    "Catalogue: 2343 operators, 6371 facilities in 184 countries (as of 2026-12-23)",
     "Largest by tracked facilities — #1 Equinix: 269 tracked facilities in 37 countries, 125 MW published (5 of 269 sites publish MW)",
     "Largest by tracked facilities — #2 Digital Realty: 232 tracked facilities in 29 countries, 304 MW published (14 of 232 sites publish MW)",
-    "Largest by tracked facilities — #3 Cogent Communications: 127 tracked facilities in 7 countries",
+    "Largest by tracked facilities — #3 Cogent Communications: 171 tracked facilities in 7 countries",
     "Largest by tracked facilities — #4 NTT Global Data Centers: 82 tracked facilities in 17 countries, 1,756 MW published (64 of 82 sites publish MW)",
     "Largest by tracked facilities — #5 DataBank: 76 tracked facilities in 2 countries, 1,023 MW published (76 of 76 sites publish MW)",
     "Largest by tracked facilities — #6 EdgeConneX: 57 tracked facilities in 17 countries, 575 MW published (26 of 57 sites publish MW)",
@@ -7525,11 +7525,11 @@
     "Largest by published MW — #8 AirTrunk: 23 tracked facilities in 6 countries, 4,725 MW published (21 of 23 sites publish MW)",
     "Largest by published MW — #9 CDC Data Centres: 19 tracked facilities in 2 countries, 3,308 MW published (13 of 19 sites publish MW)",
     "Largest by published MW — #10 OpenAI (developer Octans GA LLC): 1 tracked facilities in 1 country, 3,210 MW published (1 of 1 sites publish MW)",
-    "United States (1466 facilities, top 5) — #1 Cogent Communications: 104 tracked facilities in undefined countries",
-    "United States (1466 facilities, top 5) — #2 Digital Realty: 78 tracked facilities in undefined countries, 91 MW published (7 of 78 sites publish MW)",
-    "United States (1466 facilities, top 5) — #3 Equinix: 76 tracked facilities in undefined countries",
-    "United States (1466 facilities, top 5) — #4 DataBank: 75 tracked facilities in undefined countries, 1,020 MW published (75 of 75 sites publish MW)",
-    "United States (1466 facilities, top 5) — #5 Flexential: 45 tracked facilities in undefined countries, 408 MW published (42 of 45 sites publish MW)",
+    "United States (1510 facilities, top 5) — #1 Cogent Communications: 148 tracked facilities in undefined countries",
+    "United States (1510 facilities, top 5) — #2 Digital Realty: 78 tracked facilities in undefined countries, 91 MW published (7 of 78 sites publish MW)",
+    "United States (1510 facilities, top 5) — #3 Equinix: 76 tracked facilities in undefined countries",
+    "United States (1510 facilities, top 5) — #4 DataBank: 75 tracked facilities in undefined countries, 1,020 MW published (75 of 75 sites publish MW)",
+    "United States (1510 facilities, top 5) — #5 Flexential: 45 tracked facilities in undefined countries, 408 MW published (42 of 45 sites publish MW)",
     "India (320 facilities, top 5) — #1 ST Telemedia Global Data Centres: 34 tracked facilities in undefined countries, 685 MW published (32 of 34 sites publish MW)",
     "India (320 facilities, top 5) — #2 Nxtra Data: 26 tracked facilities in undefined countries, 234 MW published (19 of 26 sites publish MW)",
     "India (320 facilities, top 5) — #3 NTT Global Data Centers: 20 tracked facilities in undefined countries, 301 MW published (14 of 20 sites publish MW)",
@@ -7580,11 +7580,11 @@
     "Japan (153 facilities, top 5) — #3 MC Digital Realty: 10 tracked facilities in undefined countries, 217 MW published (10 of 10 sites publish MW)",
     "Japan (153 facilities, top 5) — #4 NTT Communications (NTT DOCOMO BUSINESS) — Nexcenter: 10 tracked facilities in undefined countries",
     "Japan (153 facilities, top 5) — #5 Colt DCS: 8 tracked facilities in undefined countries, 233 MW published (8 of 8 sites publish MW)",
-    "Netherlands (133 facilities, top 5) — #1 NorthC: 14 tracked facilities in undefined countries, 67 MW published (14 of 14 sites publish MW)",
-    "Netherlands (133 facilities, top 5) — #2 Digital Realty: 12 tracked facilities in undefined countries",
-    "Netherlands (133 facilities, top 5) — #3 Equinix: 11 tracked facilities in undefined countries",
-    "Netherlands (133 facilities, top 5) — #4 Eurofiber: 8 tracked facilities in undefined countries",
-    "Netherlands (133 facilities, top 5) — #5 Cellnex Netherlands: 4 tracked facilities in undefined countries",
+    "Netherlands (134 facilities, top 5) — #1 NorthC: 14 tracked facilities in undefined countries, 67 MW published (14 of 14 sites publish MW)",
+    "Netherlands (134 facilities, top 5) — #2 Digital Realty: 12 tracked facilities in undefined countries",
+    "Netherlands (134 facilities, top 5) — #3 Equinix: 11 tracked facilities in undefined countries",
+    "Netherlands (134 facilities, top 5) — #4 Eurofiber: 8 tracked facilities in undefined countries",
+    "Netherlands (134 facilities, top 5) — #5 Cellnex Netherlands: 4 tracked facilities in undefined countries",
     "Italy (128 facilities, top 5) — #1 STACK Infrastructure: 11 tracked facilities in undefined countries, 399 MW published (11 of 11 sites publish MW)",
     "Italy (128 facilities, top 5) — #2 Retelit: 7 tracked facilities in undefined countries, 18 MW published (2 of 7 sites publish MW)",
     "Italy (128 facilities, top 5) — #3 Colt DCS: 5 tracked facilities in undefined countries",

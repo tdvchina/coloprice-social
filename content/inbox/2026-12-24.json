@@ -1,0 +1,297 @@
+{
+  "generated": "2026-12-24T02:30:37.446Z",
+  "windowHours": 72,
+  "feeds": [
+    {
+      "id": "aws",
+      "ok": true,
+      "items": 100,
+      "kept": 0
+    },
+    {
+      "id": "capacity",
+      "ok": true,
+      "items": 10,
+      "kept": 0
+    },
+    {
+      "id": "dcd",
+      "ok": true,
+      "items": 20,
+      "kept": 12
+    },
+    {
+      "id": "dcf",
+      "ok": true,
+      "items": 25,
+      "kept": 2
+    },
+    {
+      "id": "dck",
+      "ok": true,
+      "items": 50,
+      "kept": 4
+    },
+    {
+      "id": "dcpost",
+      "ok": true,
+      "items": 100,
+      "kept": 9
+    },
+    {
+      "id": "dcr",
+      "ok": true,
+      "items": 20,
+      "kept": 3
+    },
+    {
+      "id": "equinix",
+      "ok": true,
+      "items": 6,
+      "kept": 0
+    },
+    {
+      "id": "nextplatform",
+      "ok": true,
+      "items": 87,
+      "kept": 1
+    },
+    {
+      "id": "nvidia",
+      "ok": true,
+      "items": 20,
+      "kept": 0
+    },
+    {
+      "id": "register",
+      "ok": true,
+      "items": 50,
+      "kept": 0
+    },
+    {
+      "id": "sth",
+      "ok": true,
+      "items": 6,
+      "kept": 0
+    },
+    {
+      "id": "uptime",
+      "ok": true,
+      "items": 10,
+      "kept": 0
+    },
+    {
+      "id": "wmedia",
+      "ok": true,
+      "items": 10,
+      "kept": 9
+    }
+  ],
+  "items": [
+    {
+      "id": "a6fcb2c54815",
+      "title": "CoreWeave plans 140MW data center in Ellisville, Mississippi",
+      "url": "https://www.datacenterdynamics.com/en/news/coreweave-plans-140mw-data-center-in-ellisville-mississippi",
+      "date": "2026-12-23T13:14:29.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Will spend up to $6.1bn on the project",
+      "figures": [
+        "140MW",
+        "$6.1bn"
+      ],
+      "score": 11
+    },
+    {
+      "id": "598379145dac",
+      "title": "Japan targets 30GW of power infrastructure by 2035 as data center demand surges",
+      "url": "https://www.datacenterdynamics.com/en/news/japan-targets-30gw-of-power-infrastructure-by-2035-as-data-center-demand-surges",
+      "date": "2026-12-23T12:14:55.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Unveils new strategy to meet surging demand",
+      "figures": [
+        "30GW"
+      ],
+      "score": 11
+    },
+    {
+      "id": "723344dadad1",
+      "title": "CoreWeave plans US$ 6.1 billion, 140 MW AI data center in Mississippi",
+      "url": "https://w.media/coreweave-plans-us-6-1-billion-140-mw-ai-data-center-in-mississippi",
+      "date": "2026-12-23T08:37:28.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "US artificial intelligence (AI) cloud computing company CoreWeave plans to invest more than US$ 6.1 billion in a 140 MW AI data center in Ellisville, Mississippi, under a multiyear agreement with the state. The investment will come in phases tied to key project milestones. According to a press release issued by Mississippi Governor Tate Reeves, […]",
+      "figures": [
+        "$ 6.1 billion",
+        "140 MW"
+      ],
+      "score": 11
+    },
+    {
+      "id": "2c560c518f11",
+      "title": "Sovereign Green plots potential 1.2GW data center in Western Australia",
+      "url": "https://www.datacenterdynamics.com/en/news/sovereign-green-plots-potential-12gw-data-center-in-western-australia",
+      "date": "2026-12-23T12:22:49.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "First phase of the project will have a capacity of 135MW",
+      "figures": [
+        "1.2GW",
+        "135MW"
+      ],
+      "score": 10
+    },
+    {
+      "id": "84e79c3b14fa",
+      "title": "Q&A | What Europe needs is the right Al infrastructure mix: Andreas Herden, nLighten",
+      "url": "https://w.media/qa-what-europe-needs-is-the-right-ail-infrastructure-mix-andreas-herden-nlighten",
+      "date": "2026-12-23T05:44:05.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "As demand for AI, high-density computing and secure digital infrastructure grows across Europe, nLighten is taking its next step in international expansion with its entry into the Nordic market through the acquisition of a data center in Stockholm with a capacity set to reach 10 MW within the next two years. In this Q&A interview […]",
+      "figures": [
+        "10 MW"
+      ],
+      "score": 9
+    },
+    {
+      "id": "30ad9e2313ba",
+      "title": "Sharon AI’s spin-off targets 80MW AI data centre at former Albury paper mill",
+      "url": "https://w.media/sharon-ais-spin-off-targets-80mw-ai-data-centre-at-former-albury-paper-mill",
+      "date": "2026-12-23T23:39:24.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Australian AI infrastructure company Sharon AI is planning an 80MW AI data centre at the former Visy paper mill site near Albury in southern New South Wales, with the first stage of its proposed Albury Technology Park targeted to be ready for service in the second half of 2027. The project is being developed through […]",
+      "figures": [
+        "80MW"
+      ],
+      "score": 8
+    },
+    {
+      "id": "482244a0440f",
+      "title": "eBay plans 24.9MW data center in Carson City, Nevada",
+      "url": "https://www.datacenterdynamics.com/en/news/ebay-plans-249mw-data-center-in-carson-city-nevada",
+      "date": "2026-12-23T12:17:29.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "First data center outside of Utah",
+      "figures": [
+        "24.9MW"
+      ],
+      "score": 8
+    },
+    {
+      "id": "290b538309a6",
+      "title": "Lithuania allocates €65 million for national AI facility project",
+      "url": "https://w.media/lithuania-allocates-e65-million-for-national-ai-facility-project",
+      "date": "2026-12-23T08:57:43.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Vilnius University (VU), the Ministry of the Economy and Innovation and Innovation Agency Lithuania have signed a funding agreement for the LitAI Artificial Intelligence (AI) Factory, a €130 million (US$ 138 million) project to establish national AI infrastructure. The government will contribute €65 million (US$ 69 million) from the state budget, with the remaining funding […]",
+      "figures": [
+        "65 million",
+        "130 million",
+        "$ 138 million",
+        "$ 69 million"
+      ],
+      "score": 8
+    },
+    {
+      "id": "0d58479c5b35",
+      "title": "Humain signs deals for AI data center power infrastructure",
+      "url": "https://www.datacenterdynamics.com/en/news/humain-signs-deals-for-ai-data-center-power-infrastructure",
+      "date": "2026-12-23T15:06:54.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "CEO says AI complex as big as a third of Manhattan may open in Q1 2027",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "409e7f828e95",
+      "title": "The 100-hour threshold",
+      "url": "https://www.datacenterdynamics.com/en/analysis/the-100-hour-threshold",
+      "date": "2026-12-23T16:42:25.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "With data centers pushing grids to their limits, a 100-hour battery could hold the solution",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "a99eab4b30fb",
+      "title": "Data center contractors aren’t short on work, they’re short on visibility",
+      "url": "https://www.datacenterdynamics.com/en/opinions/data-center-contractors-arent-short-on-work-theyre-short-on-visibility",
+      "date": "2026-12-23T15:30:47.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Remote sites, compressed schedules, and ever-larger prefab assemblies are testing how contractors plan, coordinate, and track the work",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "8cc0805d8d97",
+      "title": "SPECIAL FEATURE | Borrow, build, backlash: America’s data center reality check",
+      "url": "https://w.media/special-feature-borrow-build-backlash-americas-data-center-reality-check",
+      "date": "2026-12-23T13:19:29.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Throughout 2026 American digital infrastructure buildouts embodied the oft-misquoted Field of Dreams line, “If you build it, he will come.” In hopes of attracting the “he” in this scenario, investors and their bank balances, developers built data centers at a rapid pace. Almost every week a new project was announced, open lots were hosting glamorous […]",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "30220fd93f44",
+      "title": "Nvidia mulls development of data center in Albania, country’s prime minister says",
+      "url": "https://www.datacenterdynamics.com/en/news/nvidia-mulls-development-of-data-center-in-albania-countrys-prime-minister-says",
+      "date": "2026-12-23T12:07:43.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Comments follow a visit by an Nvidia-led delegation earlier this month to the cities of Elbasan and Durrës",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "786e0dad6ae8",
+      "title": "Data centres can’t afford to put speed ahead of safety",
+      "url": "https://datacentrereview.com/2026/12/data-centres-cant-afford-to-put-speed-ahead-of-safety",
+      "date": "2026-12-23T08:00:36.000Z",
+      "publisher": "Data Centre Review",
+      "feed": "dcr",
+      "kind": "trade",
+      "summary": "David Ellis, CEO of H2scan, examines why battery safety must become a priority as data centre development accelerates.",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "eb74807dd3b0",
+      "title": "Bouygues Telecom, Free-iliad Group and Orange sign binding agreement to acquire SFR",
+      "url": "https://w.media/bouygues-telecom-free-iliad-group-and-orange-sign-binding-agreement-to-acquire-sfr",
+      "date": "2026-12-23T06:49:07.000Z",
+      "publisher": "W.Media",
+      "feed": "wmedia",
+      "kind": "trade",
+      "summary": "Bouygues Telecom, a French telecommunications and digital services operator and a Bouygues Group subsidiary, Free–iliad Group, a European telecommunications operator and Orange, a Telecommunications operator and multinational carrier, have signed a binding agreement with Altice France to acquire most of its SFR assets in a deal valuing the assets at €20.35 billion (US$ 21.76 billion). […]",
+      "figures": [
+        "20.35 billion",
+        "$ 21.76 billion"
+      ],
+      "score": 4
+    }
+  ]
+}
