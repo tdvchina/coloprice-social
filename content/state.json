@@ -1679,6 +1679,18 @@
     "dc101-2-how-to-build": {
       "skipped": "not in content/queue",
       "at": "2026-12-24T15:32:13.814Z"
+    },
+    "dc-stories-28-aws-us-east-1": {
+      "skipped": "not in content/queue",
+      "at": "2026-12-25T15:32:09.433Z"
+    },
+    "strange-places-02-nuclear-bunker": {
+      "skipped": "not in content/queue",
+      "at": "2026-12-25T15:32:09.433Z"
+    },
+    "dc101-3-land": {
+      "skipped": "not in content/queue",
+      "at": "2026-12-25T15:32:09.433Z"
     }
   },
   "xq": {
