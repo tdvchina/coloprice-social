@@ -1,0 +1,172 @@
+{
+  "generated": "2026-12-25T02:30:14.377Z",
+  "windowHours": 72,
+  "feeds": [
+    {
+      "id": "aws",
+      "ok": true,
+      "items": 100,
+      "kept": 0
+    },
+    {
+      "id": "capacity",
+      "ok": true,
+      "items": 10,
+      "kept": 0
+    },
+    {
+      "id": "dcd",
+      "ok": true,
+      "items": 20,
+      "kept": 12
+    },
+    {
+      "id": "dcf",
+      "ok": true,
+      "items": 25,
+      "kept": 1
+    },
+    {
+      "id": "dck",
+      "ok": true,
+      "items": 50,
+      "kept": 2
+    },
+    {
+      "id": "dcpost",
+      "ok": true,
+      "items": 100,
+      "kept": 4
+    },
+    {
+      "id": "dcr",
+      "ok": true,
+      "items": 20,
+      "kept": 3
+    },
+    {
+      "id": "equinix",
+      "ok": true,
+      "items": 6,
+      "kept": 0
+    },
+    {
+      "id": "nextplatform",
+      "ok": true,
+      "items": 87,
+      "kept": 1
+    },
+    {
+      "id": "nvidia",
+      "ok": true,
+      "items": 20,
+      "kept": 0
+    },
+    {
+      "id": "register",
+      "ok": true,
+      "items": 50,
+      "kept": 0
+    },
+    {
+      "id": "sth",
+      "ok": true,
+      "items": 6,
+      "kept": 0
+    },
+    {
+      "id": "uptime",
+      "ok": true,
+      "items": 10,
+      "kept": 0
+    },
+    {
+      "id": "wmedia",
+      "ok": true,
+      "items": 10,
+      "kept": 9
+    }
+  ],
+  "items": [
+    {
+      "id": "f2d400981a4a",
+      "title": "PJM Auction Falls 16.3 GW Short of Needed Power as Data Center Demand Grows",
+      "url": "https://www.datacenterknowledge.com/ai-data-centers/pjm-auction-falls-16-3-gw-short-of-needed-power-as-data-center-demand-grows",
+      "date": "2026-12-24T15:13:22.000Z",
+      "publisher": "Data Center Knowledge",
+      "feed": "dck",
+      "kind": "trade",
+      "summary": "PJM’s latest capacity auction highlights the challenge data center developers face in securing electricity across the region, as demand grows faster than available generation and state leaders call for emergency action.",
+      "figures": [
+        "16.3 GW"
+      ],
+      "score": 9
+    },
+    {
+      "id": "51c78c67fd33",
+      "title": "Megaport in talks to supply $140m worth of AI infrastructure through Latitude.sh",
+      "url": "https://www.datacenterdynamics.com/en/news/megaport-in-talks-to-supply-140m-worth-of-ai-infrastructure-through-latitudesh",
+      "date": "2026-12-24T10:57:00.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Company continues string of compute deals since Latitude acquisition",
+      "figures": [
+        "$140m"
+      ],
+      "score": 8
+    },
+    {
+      "id": "bcf46605a27d",
+      "title": "PJM's capacity shortfall more than doubles to 16.3GW amid surging data center demand",
+      "url": "https://www.datacenterdynamics.com/en/news/pjms-capacity-shortfall-more-than-doubles-to-163gw-amid-surging-data-center-demand",
+      "date": "2026-12-24T09:23:00.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "139 percent higher than the 6.8GW deficit that it recorded in its previous auction in July",
+      "figures": [
+        "16.3GW",
+        "139 percent",
+        "6.8GW"
+      ],
+      "score": 8
+    },
+    {
+      "id": "4666f7a242f3",
+      "title": "Megaspeed to face criminal charges in Singapore - report",
+      "url": "https://www.datacenterdynamics.com/en/news/megaspeed-to-face-criminal-charges-in-singapore-report",
+      "date": "2026-12-24T10:51:00.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Firm has been linked to illegal supply of Nvidia GPUs to China",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "ea8678fa2453",
+      "title": "Out now: The End of Year Supplement 2026",
+      "url": "https://www.datacenterdynamics.com/en/news/out-now-the-end-of-year-supplement-2026",
+      "date": "2026-12-24T10:41:00.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Reflecting on a tumultuous 12 months for the data center sector",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "1374087a6b85",
+      "title": "The hidden IP risks in data centre development",
+      "url": "https://datacentrereview.com/2026/12/the-hidden-ip-risks-in-data-centre-development",
+      "date": "2026-12-24T08:00:36.000Z",
+      "publisher": "Data Centre Review",
+      "feed": "dcr",
+      "kind": "trade",
+      "summary": "Could the next major threat to data centre development come from the courtroom? Tim Harris, partner at Osborne Clarke, explores the growing risk.",
+      "figures": [],
+      "score": 4
+    }
+  ]
+}
