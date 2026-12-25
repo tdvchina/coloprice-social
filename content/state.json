@@ -953,6 +953,15 @@
       "publishedAt": "2026-12-24T09:16:29.686Z",
       "bangkokDate": "2026-12-24",
       "mentionsDomain": false
+    },
+    "dc-stories-28-aws-us-east-1": {
+      "id": "18002224490868014",
+      "permalink": "https://www.instagram.com/reel/DhWk09Igqs6/",
+      "format": "reel",
+      "topic": "One empty DNS record broke half the internet",
+      "publishedAt": "2026-12-25T01:16:24.665Z",
+      "bangkokDate": "2026-12-25",
+      "mentionsDomain": false
     }
   },
   "skipped": {},
