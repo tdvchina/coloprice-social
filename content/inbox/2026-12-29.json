@@ -1,0 +1,200 @@
+{
+  "generated": "2026-12-29T02:41:53.399Z",
+  "windowHours": 72,
+  "feeds": [
+    {
+      "id": "aws",
+      "ok": true,
+      "items": 100,
+      "kept": 0
+    },
+    {
+      "id": "capacity",
+      "ok": true,
+      "items": 10,
+      "kept": 0
+    },
+    {
+      "id": "dcd",
+      "ok": true,
+      "items": 20,
+      "kept": 1
+    },
+    {
+      "id": "dcf",
+      "ok": true,
+      "items": 25,
+      "kept": 1
+    },
+    {
+      "id": "dck",
+      "ok": true,
+      "items": 50,
+      "kept": 1
+    },
+    {
+      "id": "dcpost",
+      "ok": true,
+      "items": 100,
+      "kept": 5
+    },
+    {
+      "id": "dcr",
+      "ok": true,
+      "items": 20,
+      "kept": 1
+    },
+    {
+      "id": "equinix",
+      "ok": true,
+      "items": 6,
+      "kept": 0
+    },
+    {
+      "id": "nextplatform",
+      "ok": true,
+      "items": 87,
+      "kept": 0
+    },
+    {
+      "id": "nvidia",
+      "ok": true,
+      "items": 20,
+      "kept": 0
+    },
+    {
+      "id": "register",
+      "ok": true,
+      "items": 50,
+      "kept": 0
+    },
+    {
+      "id": "sth",
+      "ok": true,
+      "items": 6,
+      "kept": 0
+    },
+    {
+      "id": "uptime",
+      "ok": true,
+      "items": 10,
+      "kept": 0
+    },
+    {
+      "id": "wmedia",
+      "ok": true,
+      "items": 10,
+      "kept": 0
+    }
+  ],
+  "items": [
+    {
+      "id": "ed9ead6b3c88",
+      "title": "Tokens per Watt: Rethinking Efficiency Metrics for Data Centres in the AI Age",
+      "url": "https://datacenterpost.com/tokens-per-watt-rethinking-efficiency-metrics-for-data-centres-in-the-ai-age",
+      "date": "2026-12-28T19:00:17.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR PUE measures the building, not the work. A facility can post a good PUE while running inefficient models or under-used GPUs. PUE is also easy to flatter, since some operators report a single data point a week or month, chosen at favourable times. Tokens per watt is hourly tokens generated divided by total hourly […] The post Tokens per Watt: Rethinking Efficiency Metrics for Data Centres in the AI Age appeared first on Data Center POST .",
+      "figures": [],
+      "score": 7
+    },
+    {
+      "id": "c2f0c56c57f7",
+      "title": "Global Data Center Battle Spills into Courts",
+      "url": "https://www.datacenterknowledge.com/business/global-data-center-battle-spills-into-courts",
+      "date": "2026-12-28T16:54:06.000Z",
+      "publisher": "Data Center Knowledge",
+      "feed": "dck",
+      "kind": "trade",
+      "summary": "Residents in Japan and Virginia are taking data center developers to court, adding a legal front to a broader fight over the infrastructure, costs and community impacts tied to the AI buildout.",
+      "figures": [],
+      "score": 6
+    },
+    {
+      "id": "77f399b54900",
+      "title": "Salute CEO Erich Sanchack on Workforce, AI-Ready Operations and the T5 Operations Acquisition",
+      "url": "https://datacenterpost.com/salute-ceo-erich-sanchack-on-workforce-ai-ready-operations-and-the-t5-operations-acquisition",
+      "date": "2026-12-28T17:15:06.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR Salute is a data center-only services provider covering the full lifecycle: advise, design, build, commission, integrate, operate and refresh. It serves Neoclouds, hyperscalers, operators, governments and others across 102+ markets, and layers a centralized data intelligence view on top of operations. CEO Erich Sanchack says the industry’s main constraints are talent, complexity and community. […] The post Salute CEO Erich Sanchack on Workforce, AI-Ready Operations and the T5 Operations Acquisition appeared first on Data Center POST .",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "16b6098ba169",
+      "title": "Specifying the Mounting Face of a Direct-to-Chip Cold Plate",
+      "url": "https://datacenterpost.com/specifying-the-mounting-face-of-a-direct-to-chip-cold-plate",
+      "date": "2026-12-28T17:00:39.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR Outline and dimension the contact footprint on the drawing, and apply the flatness requirement to the finished footprint. Specify surface roughness separately, since flatness controls shape and roughness controls texture at the interface. Work from the installed gap. Calculate the smallest and largest gaps from the tolerances on the seating features, processor height and […] The post Specifying the Mounting Face of a Direct-to-Chip Cold Plate appeared first on Data Center POST .",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "f8a250e4d0fc",
+      "title": "Scorecard: Looking Back at Data Center Frontier’s 2026 Industry Predictions",
+      "url": "https://www.datacenterfrontier.com/machine-learning/article/55427153/scorecard-looking-back-at-data-center-frontiers-2026-industry-predictions",
+      "date": "2026-12-28T15:00:42.000Z",
+      "publisher": "Data Center Frontier",
+      "feed": "dcf",
+      "kind": "trade",
+      "summary": "AI factories, power procurement, public opposition, capital exposure and the industrialization of construction reshaped the data center business in 2026. Our annual Scorecard examines where DCF's predictions held up, where they proved premature, and what the industry struggled to anticipate.",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "e8f5a3eb4aef",
+      "title": "Gas turbines as prime power: what changes when the on-site plant is the utility",
+      "url": "https://www.datacenterdynamics.com/en/opinions/gas-turbines-as-prime-power-what-changes-when-the-on-site-plant-is-the-utility",
+      "date": "2026-12-28T11:40:31.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Many hyperscale campuses plan to run on on-site gas turbines for years, presenting a new engineering problem",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "f6a7f90fe0ca",
+      "title": "Creating Future-Ready Data Center Access Control Without Disruption",
+      "url": "https://datacenterpost.com/creating-future-ready-data-center-access-control-without-disruption",
+      "date": "2026-12-28T18:00:47.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR Data centers can’t tolerate downtime, so access control modernization means balancing security, operations, environmental considerations and cost. Replacing everything isn’t always necessary, but keeping equipment without evaluating it can leave vulnerabilities in place. Requirements are changing. Amenities such as meeting rooms, smart vending and EV charging, along with mobile access, must coexist with tight […] The post Creating Future-Ready Data Center Access Control Without Disruption appeared first on Data Center POST .",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "3155ada8ad08",
+      "title": "The Future of External Attack Surface Management Starts with Better Internet Intelligence",
+      "url": "https://datacenterpost.com/the-future-of-external-attack-surface-management-starts-with-better-internet-intelligence",
+      "date": "2026-12-28T15:16:41.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR Traditional external attack surface management (EASM) platforms depend on the quality of their underlying data, while fragmented internet data can leave critical infrastructure dependencies undiscovered. TAG anticipates that as AI makes some conventional EASM functions easier to replicate, proprietary internet data will become a more significant competitive differentiator. Oscar combines continuous data collection from […] The post The Future of External Attack Surface Management Starts with Better Internet Intelligence appeared first on Data Center POST .",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "a0aedc819dd6",
+      "title": "Are data centre cleaning specifications missing half the picture?",
+      "url": "https://datacentrereview.com/2026/12/are-data-centre-cleaning-specifications-missing-half-the-picture",
+      "date": "2026-12-28T08:00:36.000Z",
+      "publisher": "Data Centre Review",
+      "feed": "dcr",
+      "kind": "trade",
+      "summary": "A surface that looks clean isn't necessarily free from contamination. Is it time to rethink how data centre cleaning performance is measured?",
+      "figures": [],
+      "score": 4
+    }
+  ]
+}
