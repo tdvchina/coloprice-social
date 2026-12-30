@@ -1,0 +1,180 @@
+{
+  "generated": "2026-12-30T02:30:38.323Z",
+  "windowHours": 72,
+  "feeds": [
+    {
+      "id": "aws",
+      "ok": true,
+      "items": 100,
+      "kept": 0
+    },
+    {
+      "id": "capacity",
+      "ok": true,
+      "items": 10,
+      "kept": 0
+    },
+    {
+      "id": "dcd",
+      "ok": true,
+      "items": 20,
+      "kept": 2
+    },
+    {
+      "id": "dcf",
+      "ok": true,
+      "items": 25,
+      "kept": 1
+    },
+    {
+      "id": "dck",
+      "ok": true,
+      "items": 50,
+      "kept": 3
+    },
+    {
+      "id": "dcpost",
+      "ok": true,
+      "items": 100,
+      "kept": 9
+    },
+    {
+      "id": "dcr",
+      "ok": true,
+      "items": 20,
+      "kept": 1
+    },
+    {
+      "id": "equinix",
+      "ok": true,
+      "items": 6,
+      "kept": 0
+    },
+    {
+      "id": "nextplatform",
+      "ok": true,
+      "items": 87,
+      "kept": 0
+    },
+    {
+      "id": "nvidia",
+      "ok": true,
+      "items": 20,
+      "kept": 0
+    },
+    {
+      "id": "register",
+      "ok": true,
+      "items": 50,
+      "kept": 0
+    },
+    {
+      "id": "sth",
+      "ok": true,
+      "items": 6,
+      "kept": 0
+    },
+    {
+      "id": "uptime",
+      "ok": true,
+      "items": 10,
+      "kept": 0
+    },
+    {
+      "id": "wmedia",
+      "ok": true,
+      "items": 10,
+      "kept": 0
+    }
+  ],
+  "items": [
+    {
+      "id": "b4192f03f43a",
+      "title": "What Does a Power Purchase Agreement Actually Guarantee About Data Center Uptime?",
+      "url": "https://datacenterpost.com/what-does-a-power-purchase-agreement-actually-guarantee-about-data-center-uptime",
+      "date": "2026-12-29T18:00:15.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR A power purchase agreement (PPA) mostly secures price and allocates commercial risk. It doesn’t guarantee continuous power at a specific facility. Uptime is a physical and operational outcome, while a PPA is a contractual and financial tool. Buying electricity differs from being able to consume it. A 100 MW facility uses about 876,000 MWh […] The post What Does a Power Purchase Agreement Actually Guarantee About Data Center Uptime? appeared first on Data Center POST .",
+      "figures": [
+        "100 MW"
+      ],
+      "score": 12
+    },
+    {
+      "id": "9c9112aab812",
+      "title": "Securing the Outer Line: Perimeter Detection for Greenfield Data Center Campuses",
+      "url": "https://datacenterpost.com/securing-the-outer-line-perimeter-detection-for-greenfield-data-center-campuses",
+      "date": "2026-12-29T16:30:09.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR New greenfield and rural data center campuses span hundreds of acres, with substations, generator yards, fuel storage, water treatment and fiber entry points near the property edge. The urban colocation approach of a fence, cameras and a guarded gate either misses real threats or floods the SOC with alarms nobody trusts. The outer perimeter’s […] The post Securing the Outer Line: Perimeter Detection for Greenfield Data Center Campuses appeared first on Data Center POST .",
+      "figures": [],
+      "score": 7
+    },
+    {
+      "id": "2f48b54d81ff",
+      "title": "Singapore Charges Megaspeed in $162M Nvidia Server Transfer Case",
+      "url": "https://www.datacenterknowledge.com/infrastructure/singapore-charges-megaspeed-in-162m-nvidia-server-transfer-case",
+      "date": "2026-12-29T13:33:54.000Z",
+      "publisher": "Data Center Knowledge",
+      "feed": "dck",
+      "kind": "trade",
+      "summary": "Prosecutors allege the cloud computing company conspired to transfer 576 servers containing Nvidia chips. The case exposes weaknesses in tracking AI hardware through international supply chains.",
+      "figures": [
+        "$162M"
+      ],
+      "score": 5
+    },
+    {
+      "id": "bd6b09bd923b",
+      "title": "Old Power Plants Could Solve the Data Center Grid Problem",
+      "url": "https://datacenterpost.com/old-power-plants-could-solve-the-data-center-grid-problem",
+      "date": "2026-12-29T13:00:07.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR Former power-plant sites often keep a high-voltage substation, land zoned for energy use and a workforce used to running critical equipment around the clock. In parts of Europe they also have a link to district heating. Developers should check this before choosing land. The connection may have been reassigned, available capacity may be below […] The post Old Power Plants Could Solve the Data Center Grid Problem appeared first on Data Center POST .",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "93c79ce2e868",
+      "title": "Cybastion inks MoU with Endeavor Energy on power and data center projects in Africa",
+      "url": "https://www.datacenterdynamics.com/en/news/cybastion-inks-mou-with-endeavor-energy-on-power-and-data-center-projects-in-africa",
+      "date": "2026-12-29T08:01:00.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Seeks to support the development of dedicated power solutions for Cybastion's planned data center projects",
+      "figures": [],
+      "score": 5
+    },
+    {
+      "id": "07374b8b8d39",
+      "title": "Why Data Centers Kill Cell Signal, And What Operators Can Do About It",
+      "url": "https://datacenterpost.com/why-data-centers-kill-cell-signal-and-what-operators-can-do-about-it",
+      "date": "2026-12-29T15:38:46.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR Data centers are built to keep things out, and that includes cell signals. Reinforced concrete, steel framing, EMI-shielded equipment rooms, low-E glass, metal racks and cable trays each absorb or reflect signal, and the losses stack. This leaves dead zones in server halls, the NOC, mechanical and electrical rooms, and secure corridors, which is […] The post Why Data Centers Kill Cell Signal, And What Operators Can Do About It appeared first on Data Center POST .",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "1539e5bda330",
+      "title": "CoreWeave Adds Wireless Security to Protect AI Data Centers",
+      "url": "https://www.datacenterknowledge.com/security-and-risk-management/coreweave-adds-wireless-security-to-protect-ai-data-centers",
+      "date": "2026-12-29T14:30:52.000Z",
+      "publisher": "Data Center Knowledge",
+      "feed": "dck",
+      "kind": "trade",
+      "summary": "Matt Bellingeri, CoreWeave's head of data center security, discusses the growing threat from unauthorized wireless devices, why traditional security controls can miss them and how the company plans to expand monitoring across its facilities.",
+      "figures": [],
+      "score": 4
+    }
+  ]
+}
