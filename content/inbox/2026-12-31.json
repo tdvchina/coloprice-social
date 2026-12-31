@@ -1,0 +1,128 @@
+{
+  "generated": "2026-12-31T02:30:39.938Z",
+  "windowHours": 72,
+  "feeds": [
+    {
+      "id": "aws",
+      "ok": true,
+      "items": 100,
+      "kept": 0
+    },
+    {
+      "id": "capacity",
+      "ok": true,
+      "items": 10,
+      "kept": 0
+    },
+    {
+      "id": "dcd",
+      "ok": true,
+      "items": 20,
+      "kept": 2
+    },
+    {
+      "id": "dcf",
+      "ok": true,
+      "items": 25,
+      "kept": 2
+    },
+    {
+      "id": "dck",
+      "ok": true,
+      "items": 50,
+      "kept": 3
+    },
+    {
+      "id": "dcpost",
+      "ok": true,
+      "items": 100,
+      "kept": 10
+    },
+    {
+      "id": "dcr",
+      "ok": true,
+      "items": 20,
+      "kept": 2
+    },
+    {
+      "id": "equinix",
+      "ok": true,
+      "items": 6,
+      "kept": 0
+    },
+    {
+      "id": "nextplatform",
+      "ok": true,
+      "items": 87,
+      "kept": 0
+    },
+    {
+      "id": "nvidia",
+      "ok": true,
+      "items": 20,
+      "kept": 0
+    },
+    {
+      "id": "register",
+      "ok": true,
+      "items": 50,
+      "kept": 0
+    },
+    {
+      "id": "sth",
+      "ok": true,
+      "items": 6,
+      "kept": 0
+    },
+    {
+      "id": "uptime",
+      "ok": true,
+      "items": 10,
+      "kept": 0
+    },
+    {
+      "id": "wmedia",
+      "ok": true,
+      "items": 10,
+      "kept": 0
+    }
+  ],
+  "items": [
+    {
+      "id": "d917ef071bc3",
+      "title": "From Microgrids to Megawatt Racks, Delta Tackles AI's Infrastructure Integration Challenge",
+      "url": "https://www.datacenterfrontier.com/machine-learning/video/55427673/from-microgrids-to-megawatt-racks-delta-tackles-ais-infrastructure-integration-challenge",
+      "date": "2026-12-30T20:36:47.000Z",
+      "publisher": "Data Center Frontier",
+      "feed": "dcf",
+      "kind": "trade",
+      "summary": "At the 2026 OCP Global Summit, Delta Electronics executives and engineers discussed the accelerating adoption of 800 VDC, the engineering demands of increasingly powerful AI racks, and a potentially formidable obstacle to data center development in 2027.",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "fead88f24581",
+      "title": "Asia’s Digital Infrastructure Growth Enters a New Phase of Competition",
+      "url": "https://datacenterpost.com/asias-digital-infrastructure-growth-enters-a-new-phase-of-competition",
+      "date": "2026-12-30T20:30:09.000Z",
+      "publisher": "Data Center POST",
+      "feed": "dcpost",
+      "kind": "trade",
+      "summary": "TL;DR Southeast Asia’s digital infrastructure landscape is expanding. Emerging markets and sovereign AI initiatives are creating new investment opportunities. Infrastructure investment requires greater financial discipline. Investors are placing greater emphasis on customer commitments and development risks. Data center design and delivery strategies are evolving. Modular construction and alternative energy solutions are helping address capacity requirements. […] The post Asia’s Digital Infrastructure Growth Enters a New Phase of Competition appeared first on Data Center POST .",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "e91a152f3406",
+      "title": "Putting data resilience to the test",
+      "url": "https://datacentrereview.com/2026/12/putting-data-resilience-to-the-test",
+      "date": "2026-12-30T08:00:36.000Z",
+      "publisher": "Data Centre Review",
+      "feed": "dcr",
+      "kind": "trade",
+      "summary": "How resilient is your data centre when things go wrong? OryxAlign’s Nathan Charles explores the importance of putting recovery plans to the test.",
+      "figures": [],
+      "score": 4
+    }
+  ]
+}
