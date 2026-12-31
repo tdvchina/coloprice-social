@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T02:30:39.938Z",
+  "generated": "2026-12-31T02:45:45.011Z",
   "windowHours": 72,
   "feeds": [
     {
@@ -52,9 +52,8 @@
     },
     {
       "id": "nextplatform",
-      "ok": true,
-      "items": 87,
-      "kept": 0
+      "ok": false,
+      "error": "HTTP 403"
     },
     {
       "id": "nvidia",
@@ -64,9 +63,8 @@
     },
     {
       "id": "register",
-      "ok": true,
-      "items": 50,
-      "kept": 0
+      "ok": false,
+      "error": "HTTP 403"
     },
     {
       "id": "sth",
