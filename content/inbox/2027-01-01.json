@@ -1,0 +1,145 @@
+{
+  "generated": "2027-01-01T02:30:59.032Z",
+  "windowHours": 72,
+  "feeds": [
+    {
+      "id": "aws",
+      "ok": true,
+      "items": 100,
+      "kept": 0
+    },
+    {
+      "id": "capacity",
+      "ok": true,
+      "items": 10,
+      "kept": 0
+    },
+    {
+      "id": "dcd",
+      "ok": true,
+      "items": 20,
+      "kept": 4
+    },
+    {
+      "id": "dcf",
+      "ok": true,
+      "items": 25,
+      "kept": 2
+    },
+    {
+      "id": "dck",
+      "ok": true,
+      "items": 50,
+      "kept": 2
+    },
+    {
+      "id": "dcpost",
+      "ok": true,
+      "items": 100,
+      "kept": 5
+    },
+    {
+      "id": "dcr",
+      "ok": true,
+      "items": 20,
+      "kept": 1
+    },
+    {
+      "id": "equinix",
+      "ok": true,
+      "items": 6,
+      "kept": 0
+    },
+    {
+      "id": "nextplatform",
+      "ok": true,
+      "items": 87,
+      "kept": 0
+    },
+    {
+      "id": "nvidia",
+      "ok": true,
+      "items": 20,
+      "kept": 0
+    },
+    {
+      "id": "register",
+      "ok": true,
+      "items": 50,
+      "kept": 0
+    },
+    {
+      "id": "sth",
+      "ok": true,
+      "items": 6,
+      "kept": 0
+    },
+    {
+      "id": "uptime",
+      "ok": true,
+      "items": 10,
+      "kept": 0
+    },
+    {
+      "id": "wmedia",
+      "ok": true,
+      "items": 10,
+      "kept": 0
+    }
+  ],
+  "items": [
+    {
+      "id": "21d6904befd5",
+      "title": "Xcel Energy enters into 20-year, 4.4GW hyperscale data center energy deal",
+      "url": "https://www.datacenterdynamics.com/en/news/xcel-energy-enters-into-20-year-44gw-hyperscale-data-center-energy-deal",
+      "date": "2026-12-31T17:03:00.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "Requires $8bn in additional capital spending",
+      "figures": [
+        "4.4GW",
+        "$8bn"
+      ],
+      "score": 11
+    },
+    {
+      "id": "c7eafba7e18a",
+      "title": "The Great Data Center Divergence: 8 Trends That Will Determine Which AI Infrastructure Projects Succeed in 2027",
+      "url": "https://www.datacenterfrontier.com/machine-learning/article/55427678/the-great-data-center-divergence-8-trends-that-will-determine-which-ai-infrastructure-projects-succeed-in-2027",
+      "date": "2026-12-31T05:07:36.000Z",
+      "publisher": "Data Center Frontier",
+      "feed": "dcf",
+      "kind": "trade",
+      "summary": "The extraordinary demand for AI computing capacity has given the data center industry a development pipeline unlike anything in its history. In her annual outlook, Data Center Frontier Editor at Large Melissa Farney examines which projects are likely to get built, where capital is becoming more selective, and why some of the most consequential decisions facing operators in 2027 will be made well outside the data center.",
+      "figures": [],
+      "score": 4
+    },
+    {
+      "id": "d66007331a3f",
+      "title": "US to set 15% tariff on refined copper imports",
+      "url": "https://www.datacenterdynamics.com/en/news/us-to-set-15-tariff-on-refined-copper-imports",
+      "date": "2026-12-31T22:30:31.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "New year, new costs",
+      "figures": [],
+      "score": 3
+    },
+    {
+      "id": "51cbe98a938b",
+      "title": "NeuralSat contracts EnduroSat on Neuron-0 orbital compute relay network",
+      "url": "https://www.datacenterdynamics.com/en/news/neuralsat-contracts-endurosat-on-neuron-0-orbital-compute-relay-network",
+      "date": "2026-12-31T08:00:48.000Z",
+      "publisher": "DCD",
+      "feed": "dcd",
+      "kind": "trade",
+      "summary": "$3.2m pre-seed ODC startup taps flight-proven manufacturer for tricky engineering challenges",
+      "figures": [
+        "$3.2m"
+      ],
+      "score": 3
+    }
+  ]
+}
