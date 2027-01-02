@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T02:44:59.354Z",
+ "generated": "2027-01-02T02:45:41.702Z",
  "base": "https://coloprice.com",
  "mode": "remote",
  "license": "Coloprice data: CC BY 4.0 (own data). Read-only snapshot.",
@@ -454,7 +454,7 @@
    "citeAs": "Coloprice GPU Rental Price Index",
    "url": "https://coloprice.com/data/gpu-price-index.json",
    "page": "https://coloprice.com/gpu/",
-   "asOf": "2026-12-30",
+   "asOf": "2027-01-01",
    "gpus": [
     {
      "model": "NVIDIA GB200 (per GPU, NVL72)",
@@ -467,7 +467,7 @@
     {
      "model": "NVIDIA B200 (180GB)",
      "vramGb": 180,
-     "median": 8.5,
+     "median": 8.3,
      "min": 3.69,
      "max": 14.38,
      "contract1y": null
@@ -483,7 +483,7 @@
     {
      "model": "NVIDIA H200 (141GB)",
      "vramGb": 141,
-     "median": 4.75,
+     "median": 4.92,
      "min": 2.75,
      "max": 13.78,
      "contract1y": 3.4
@@ -491,7 +491,7 @@
     {
      "model": "NVIDIA H100 (80GB)",
      "vramGb": 80,
-     "median": 3.81,
+     "median": 3.69,
      "min": 1.99,
      "max": 12.29,
      "contract1y": 3.26
@@ -507,16 +507,16 @@
     {
      "model": "NVIDIA A100 (80GB)",
      "vramGb": 80,
-     "median": 1.9,
-     "min": 0.74,
+     "median": 1.91,
+     "min": 0.79,
      "max": 5.07,
      "contract1y": 1.59
     },
     {
      "model": "NVIDIA L40S (48GB)",
      "vramGb": 48,
-     "median": 1.67,
-     "min": 0.64,
+     "median": 1.6,
+     "min": 0.46,
      "max": 3.77,
      "contract1y": 1.09
     },
@@ -531,7 +531,7 @@
     {
      "model": "NVIDIA RTX 4090 (24GB)",
      "vramGb": 24,
-     "median": 0.48,
+     "median": 0.45,
      "min": 0.16,
      "max": 0.99,
      "contract1y": null
@@ -539,20 +539,20 @@
    ],
    "facts": [
     "NVIDIA GB200 (per GPU, NVL72): on-demand median $13.77/GPU-hr, low $8, high $27.04, 1-year contract $10.58",
-    "NVIDIA B200 (180GB): on-demand median $8.5/GPU-hr, low $3.69, high $14.38, 1-year contract n/a",
+    "NVIDIA B200 (180GB): on-demand median $8.3/GPU-hr, low $3.69, high $14.38, 1-year contract n/a",
     "AMD MI355X (288GB): on-demand median $7/GPU-hr, low $6.2, high $8.6, 1-year contract $4.29",
-    "NVIDIA H200 (141GB): on-demand median $4.75/GPU-hr, low $2.75, high $13.78, 1-year contract $3.4",
-    "NVIDIA H100 (80GB): on-demand median $3.81/GPU-hr, low $1.99, high $12.29, 1-year contract $3.26",
+    "NVIDIA H200 (141GB): on-demand median $4.92/GPU-hr, low $2.75, high $13.78, 1-year contract $3.4",
+    "NVIDIA H100 (80GB): on-demand median $3.69/GPU-hr, low $1.99, high $12.29, 1-year contract $3.26",
     "AMD MI300X (192GB): on-demand median $2.99/GPU-hr, low $2.51, high $12, 1-year contract $1.91",
-    "NVIDIA A100 (80GB): on-demand median $1.9/GPU-hr, low $0.74, high $5.07, 1-year contract $1.59",
-    "NVIDIA L40S (48GB): on-demand median $1.67/GPU-hr, low $0.64, high $3.77, 1-year contract $1.09",
+    "NVIDIA A100 (80GB): on-demand median $1.91/GPU-hr, low $0.79, high $5.07, 1-year contract $1.59",
+    "NVIDIA L40S (48GB): on-demand median $1.6/GPU-hr, low $0.46, high $3.77, 1-year contract $1.09",
     "NVIDIA RTX 5090 (32GB): on-demand median $0.72/GPU-hr, low $0.25, high $1.39, 1-year contract n/a",
-    "NVIDIA RTX 4090 (24GB): on-demand median $0.48/GPU-hr, low $0.16, high $0.99, 1-year contract n/a"
+    "NVIDIA RTX 4090 (24GB): on-demand median $0.45/GPU-hr, low $0.16, high $0.99, 1-year contract n/a"
    ]
   },
   "gpuHistory": {
    "title": "GPU rental price history",
-   "asOf": "2026-12-30",
+   "asOf": "2027-01-01",
    "url": "https://coloprice.com/api/history/gpu-prices.json",
    "format": [
     "date",
@@ -647,6 +647,13 @@
       1.99,
       12.29,
       3.26
+     ],
+     [
+      "2027-01-01",
+      3.69,
+      1.99,
+      12.29,
+      3.26
      ]
     ],
     "NVIDIA H200 (141GB)": [
@@ -705,6 +712,13 @@
       2.75,
       13.78,
       3.4
+     ],
+     [
+      "2027-01-01",
+      4.92,
+      2.75,
+      13.78,
+      3.4
      ]
     ],
     "NVIDIA B200 (180GB)": [
@@ -753,6 +767,13 @@
      [
       "2026-12-30",
       8.5,
+      3.69,
+      14.38,
+      null
+     ],
+     [
+      "2027-01-01",
+      8.3,
       3.69,
       14.38,
       null
@@ -851,6 +872,13 @@
       0.74,
       5.07,
       1.59
+     ],
+     [
+      "2027-01-01",
+      1.91,
+      0.79,
+      5.07,
+      1.59
      ]
     ],
     "NVIDIA L40S (48GB)": [
@@ -893,6 +921,13 @@
       "2026-12-30",
       1.67,
       0.64,
+      3.77,
+      1.09
+     ],
+     [
+      "2027-01-01",
+      1.6,
+      0.46,
       3.77,
       1.09
      ]
@@ -1075,6 +1110,13 @@
      [
       "2026-12-30",
       0.48,
+      0.16,
+      0.99,
+      null
+     ],
+     [
+      "2027-01-01",
+      0.45,
       0.16,
       0.99,
       null
@@ -1561,21 +1603,21 @@
    "citeAs": "Coloprice pipeline tracker",
    "url": "https://coloprice.com/data/data-center-pipeline.csv",
    "page": "https://coloprice.com/pipeline/",
-   "asOf": "2027-01-01",
+   "asOf": "2027-01-02",
    "note": "Coloprice — Data Center Construction Pipeline · published capacity only · CC BY 4.0 · cite coloprice.com/pipeline/",
    "rows": [
     {
      "level": "total",
      "name": "World",
      "projects": 718,
-     "underConstructionMw": 58480,
+     "underConstructionMw": 58520,
      "announcedMw": 76111
     },
     {
      "level": "country",
      "name": "United States",
      "projects": 224,
-     "underConstructionMw": 37038,
+     "underConstructionMw": 37078,
      "announcedMw": 40586
     },
     {
@@ -2075,7 +2117,7 @@
    "citeAs": "Coloprice M&A tracker",
    "url": "https://coloprice.com/data/transactions.csv",
    "page": "https://coloprice.com/transactions/",
-   "asOf": "2027-01-01",
+   "asOf": "2027-01-02",
    "deals": [
     {
      "target": "Aligned Data Centers",
@@ -2720,11 +2762,11 @@
    "url": "https://coloprice.com/data/operator-rankings.json",
    "page": "https://coloprice.com/companies/",
    "license": "CC BY 4.0 — free to use with a visible link to https://coloprice.com",
-   "asOf": "2026-12-31",
+   "asOf": "2027-01-01",
    "method": "Counts of facilities tracked in the Coloprice catalogue per operator (one company = one canonical name; joint ventures counted separately). MW = sum of published capacity only; mwCount = how many of the operator’s sites publish MW.",
    "totals": {
-    "operators": 2316,
-    "facilities": 6383,
+    "operators": 2321,
+    "facilities": 6390,
     "countries": 184
    },
    "global": {
@@ -2796,7 +2838,7 @@
       "page": "https://coloprice.com/providers/stack-infrastructure/",
       "facilities": 49,
       "countries": 11,
-      "mw": 5673,
+      "mw": 5713,
       "mwCount": 48
      },
      {
@@ -3038,7 +3080,7 @@
       "page": "https://coloprice.com/providers/stack-infrastructure/",
       "facilities": 49,
       "countries": 11,
-      "mw": 5673,
+      "mw": 5713,
       "mwCount": 48
      },
      {
@@ -3236,8 +3278,8 @@
    "byCountry": {
     "usa": {
      "countryName": "United States",
-     "facilities": 1551,
-     "operatorsTotal": 342,
+     "facilities": 1552,
+     "operatorsTotal": 343,
      "page": "https://coloprice.com/companies/usa/",
      "operators": [
       {
@@ -3352,8 +3394,8 @@
     },
     "germany": {
      "countryName": "Germany",
-     "facilities": 280,
-     "operatorsTotal": 120,
+     "facilities": 283,
+     "operatorsTotal": 122,
      "page": "https://coloprice.com/companies/germany/",
      "operators": [
       {
@@ -3700,8 +3742,8 @@
     },
     "france": {
      "countryName": "France",
-     "facilities": 196,
-     "operatorsTotal": 69,
+     "facilities": 198,
+     "operatorsTotal": 70,
      "page": "https://coloprice.com/companies/france/",
      "operators": [
       {
@@ -3932,8 +3974,8 @@
     },
     "italy": {
      "countryName": "Italy",
-     "facilities": 121,
-     "operatorsTotal": 77,
+     "facilities": 122,
+     "operatorsTotal": 78,
      "page": "https://coloprice.com/companies/italy/",
      "operators": [
       {
@@ -7286,14 +7328,14 @@
     }
    },
    "facts": [
-    "Catalogue: 2316 operators, 6383 facilities in 184 countries (as of 2026-12-31)",
+    "Catalogue: 2321 operators, 6390 facilities in 184 countries (as of 2027-01-01)",
     "Largest by tracked facilities — #1 Equinix: 271 tracked facilities in 37 countries, 149 MW published (6 of 271 sites publish MW)",
     "Largest by tracked facilities — #2 Digital Realty: 227 tracked facilities in 28 countries, 304 MW published (14 of 227 sites publish MW)",
     "Largest by tracked facilities — #3 Cogent Communications: 171 tracked facilities in 7 countries",
     "Largest by tracked facilities — #4 NTT Global Data Centers: 81 tracked facilities in 17 countries, 1,756 MW published (64 of 81 sites publish MW)",
     "Largest by tracked facilities — #5 DataBank: 76 tracked facilities in 2 countries, 1,023 MW published (76 of 76 sites publish MW)",
     "Largest by tracked facilities — #6 EdgeConneX: 61 tracked facilities in 18 countries, 695 MW published (28 of 61 sites publish MW)",
-    "Largest by tracked facilities — #7 STACK Infrastructure: 49 tracked facilities in 11 countries, 5,673 MW published (48 of 49 sites publish MW)",
+    "Largest by tracked facilities — #7 STACK Infrastructure: 49 tracked facilities in 11 countries, 5,713 MW published (48 of 49 sites publish MW)",
     "Largest by tracked facilities — #8 Cologix: 49 tracked facilities in 2 countries, 150 MW published (11 of 49 sites publish MW)",
     "Largest by tracked facilities — #9 CyrusOne: 47 tracked facilities in 9 countries, 1,752 MW published (47 of 47 sites publish MW)",
     "Largest by tracked facilities — #10 QTS Data Centers: 46 tracked facilities in 2 countries, 2,513 MW published (25 of 46 sites publish MW)",
@@ -7302,26 +7344,26 @@
     "Largest by published MW — #3 Meta Platforms: 4 tracked facilities in 2 countries, 7,000 MW published (3 of 4 sites publish MW)",
     "Largest by published MW — #4 Humain: 1 tracked facilities in 1 country, 6,000 MW published (1 of 1 sites publish MW)",
     "Largest by published MW — #5 SpaceX: 1 tracked facilities in 1 country, 6,000 MW published (1 of 1 sites publish MW)",
-    "Largest by published MW — #6 STACK Infrastructure: 49 tracked facilities in 11 countries, 5,673 MW published (48 of 49 sites publish MW)",
+    "Largest by published MW — #6 STACK Infrastructure: 49 tracked facilities in 11 countries, 5,713 MW published (48 of 49 sites publish MW)",
     "Largest by published MW — #7 Vantage Data Centers: 42 tracked facilities in 14 countries, 5,544 MW published (39 of 42 sites publish MW)",
     "Largest by published MW — #8 IREN: 9 tracked facilities in 3 countries, 5,460 MW published (8 of 9 sites publish MW)",
     "Largest by published MW — #9 CloudHQ: 23 tracked facilities in 11 countries, 4,730 MW published (22 of 23 sites publish MW)",
     "Largest by published MW — #10 AirTrunk: 23 tracked facilities in 6 countries, 4,725 MW published (21 of 23 sites publish MW)",
-    "United States (1551 facilities, top 5) — #1 Cogent Communications: 148 tracked facilities in undefined countries",
-    "United States (1551 facilities, top 5) — #2 Digital Realty: 78 tracked facilities in undefined countries, 91 MW published (7 of 78 sites publish MW)",
-    "United States (1551 facilities, top 5) — #3 Equinix: 76 tracked facilities in undefined countries",
-    "United States (1551 facilities, top 5) — #4 DataBank: 75 tracked facilities in undefined countries, 1,020 MW published (75 of 75 sites publish MW)",
-    "United States (1551 facilities, top 5) — #5 Flexential: 45 tracked facilities in undefined countries, 408 MW published (42 of 45 sites publish MW)",
+    "United States (1552 facilities, top 5) — #1 Cogent Communications: 148 tracked facilities in undefined countries",
+    "United States (1552 facilities, top 5) — #2 Digital Realty: 78 tracked facilities in undefined countries, 91 MW published (7 of 78 sites publish MW)",
+    "United States (1552 facilities, top 5) — #3 Equinix: 76 tracked facilities in undefined countries",
+    "United States (1552 facilities, top 5) — #4 DataBank: 75 tracked facilities in undefined countries, 1,020 MW published (75 of 75 sites publish MW)",
+    "United States (1552 facilities, top 5) — #5 Flexential: 45 tracked facilities in undefined countries, 408 MW published (42 of 45 sites publish MW)",
     "India (310 facilities, top 5) — #1 ST Telemedia Global Data Centres: 34 tracked facilities in undefined countries, 685 MW published (32 of 34 sites publish MW)",
     "India (310 facilities, top 5) — #2 Nxtra Data: 26 tracked facilities in undefined countries, 234 MW published (19 of 26 sites publish MW)",
     "India (310 facilities, top 5) — #3 NTT Global Data Centers: 20 tracked facilities in undefined countries, 301 MW published (14 of 20 sites publish MW)",
     "India (310 facilities, top 5) — #4 Sify Technologies: 17 tracked facilities in undefined countries, 186 MW published (9 of 17 sites publish MW)",
     "India (310 facilities, top 5) — #5 CtrlS Datacenters: 16 tracked facilities in undefined countries, 402 MW published (11 of 16 sites publish MW)",
-    "Germany (280 facilities, top 5) — #1 Digital Realty: 28 tracked facilities in undefined countries",
-    "Germany (280 facilities, top 5) — #2 euNetworks Group: 17 tracked facilities in undefined countries",
-    "Germany (280 facilities, top 5) — #3 Equinix: 13 tracked facilities in undefined countries",
-    "Germany (280 facilities, top 5) — #4 NTT Global Data Centers: 9 tracked facilities in undefined countries, 196 MW published (8 of 9 sites publish MW)",
-    "Germany (280 facilities, top 5) — #5 Colt DCS: 8 tracked facilities in undefined countries, 174 MW published (4 of 8 sites publish MW)",
+    "Germany (283 facilities, top 5) — #1 Digital Realty: 28 tracked facilities in undefined countries",
+    "Germany (283 facilities, top 5) — #2 euNetworks Group: 17 tracked facilities in undefined countries",
+    "Germany (283 facilities, top 5) — #3 Equinix: 13 tracked facilities in undefined countries",
+    "Germany (283 facilities, top 5) — #4 NTT Global Data Centers: 9 tracked facilities in undefined countries, 196 MW published (8 of 9 sites publish MW)",
+    "Germany (283 facilities, top 5) — #5 Colt DCS: 8 tracked facilities in undefined countries, 174 MW published (4 of 8 sites publish MW)",
     "Brazil (246 facilities, top 5) — #1 Ascenty (Digital Realty): 30 tracked facilities in undefined countries, 475 MW published (28 of 30 sites publish MW)",
     "Brazil (246 facilities, top 5) — #2 Scala Data Centers: 20 tracked facilities in undefined countries, 254 MW published (17 of 20 sites publish MW)",
     "Brazil (246 facilities, top 5) — #3 BR.Digital: 12 tracked facilities in undefined countries",
@@ -7347,11 +7389,11 @@
     "China (198 facilities, top 5) — #3 VNET Group: 13 tracked facilities in undefined countries",
     "China (198 facilities, top 5) — #4 Tencent Cloud: 9 tracked facilities in undefined countries",
     "China (198 facilities, top 5) — #5 Chindata Group: 8 tracked facilities in undefined countries, 58 MW published (2 of 8 sites publish MW)",
-    "France (196 facilities, top 5) — #1 Digital Realty: 18 tracked facilities in undefined countries",
-    "France (196 facilities, top 5) — #2 Cogent Communications: 16 tracked facilities in undefined countries",
-    "France (196 facilities, top 5) — #3 ETIX Everywhere: 15 tracked facilities in undefined countries, 17 MW published (13 of 15 sites publish MW)",
-    "France (196 facilities, top 5) — #4 Equinix: 12 tracked facilities in undefined countries",
-    "France (196 facilities, top 5) — #5 UltraEdge: 10 tracked facilities in undefined countries",
+    "France (198 facilities, top 5) — #1 Digital Realty: 18 tracked facilities in undefined countries",
+    "France (198 facilities, top 5) — #2 Cogent Communications: 16 tracked facilities in undefined countries",
+    "France (198 facilities, top 5) — #3 ETIX Everywhere: 15 tracked facilities in undefined countries, 17 MW published (13 of 15 sites publish MW)",
+    "France (198 facilities, top 5) — #4 Equinix: 12 tracked facilities in undefined countries",
+    "France (198 facilities, top 5) — #5 UltraEdge: 10 tracked facilities in undefined countries",
     "Australia (172 facilities, top 5) — #1 NEXTDC: 25 tracked facilities in undefined countries, 1,726 MW published (25 of 25 sites publish MW)",
     "Australia (172 facilities, top 5) — #2 Equinix: 18 tracked facilities in undefined countries, 28 MW published (1 of 18 sites publish MW)",
     "Australia (172 facilities, top 5) — #3 CDC Data Centres: 14 tracked facilities in undefined countries, 3,210 MW published (10 of 14 sites publish MW)",
@@ -7367,11 +7409,11 @@
     "Netherlands (131 facilities, top 5) — #3 Equinix: 11 tracked facilities in undefined countries",
     "Netherlands (131 facilities, top 5) — #4 Eurofiber: 8 tracked facilities in undefined countries",
     "Netherlands (131 facilities, top 5) — #5 Cellnex Netherlands: 4 tracked facilities in undefined countries",
-    "Italy (121 facilities, top 5) — #1 STACK Infrastructure: 11 tracked facilities in undefined countries, 399 MW published (11 of 11 sites publish MW)",
-    "Italy (121 facilities, top 5) — #2 Retelit: 6 tracked facilities in undefined countries, 18 MW published (2 of 6 sites publish MW)",
-    "Italy (121 facilities, top 5) — #3 Colt DCS: 5 tracked facilities in undefined countries",
-    "Italy (121 facilities, top 5) — #4 Equinix: 4 tracked facilities in undefined countries",
-    "Italy (121 facilities, top 5) — #5 Aruba S.p.A.: 3 tracked facilities in undefined countries, 51 MW published (2 of 3 sites publish MW)",
+    "Italy (122 facilities, top 5) — #1 STACK Infrastructure: 11 tracked facilities in undefined countries, 399 MW published (11 of 11 sites publish MW)",
+    "Italy (122 facilities, top 5) — #2 Retelit: 6 tracked facilities in undefined countries, 18 MW published (2 of 6 sites publish MW)",
+    "Italy (122 facilities, top 5) — #3 Colt DCS: 5 tracked facilities in undefined countries",
+    "Italy (122 facilities, top 5) — #4 Equinix: 4 tracked facilities in undefined countries",
+    "Italy (122 facilities, top 5) — #5 Aruba S.p.A.: 3 tracked facilities in undefined countries, 51 MW published (2 of 3 sites publish MW)",
     "Spain (96 facilities, top 5) — #1 Templus: 9 tracked facilities in undefined countries, 40 MW published (9 of 9 sites publish MW)",
     "Spain (96 facilities, top 5) — #2 Iron Mountain: 8 tracked facilities in undefined countries, 151 MW published (8 of 8 sites publish MW)",
     "Spain (96 facilities, top 5) — #3 Equinix: 6 tracked facilities in undefined countries",
